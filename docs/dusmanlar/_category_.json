@@ -1,0 +1,10 @@
+{
+  "label": "Düşmanlar",
+  "position": 5,
+  "link": {
+    "type": "generated-index",
+    "slug": "/dusmanlar",
+    "title": "Düşmanlar",
+    "description": "Nuvereth'teki düşmanlar ve boss'lar."
+  }
+}

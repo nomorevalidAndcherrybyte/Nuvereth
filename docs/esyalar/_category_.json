@@ -1,0 +1,10 @@
+{
+  "label": "Eşyalar",
+  "position": 4,
+  "link": {
+    "type": "generated-index",
+    "slug": "/esyalar",
+    "title": "Eşyalar",
+    "description": "Silahlar, zırhlar, tüketilebilir eşyalar ve malzemeler."
+  }
+}

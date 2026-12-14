@@ -1,0 +1,10 @@
+{
+  "label": "Karakterler",
+  "position": 3,
+  "link": {
+    "type": "generated-index",
+    "slug": "/karakterler",
+    "title": "Karakterler",
+    "description": "Nuvereth'teki oynanabilir karakterler ve NPC'ler."
+  }
+}

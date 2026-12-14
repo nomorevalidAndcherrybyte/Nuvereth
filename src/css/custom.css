@@ -1,0 +1,32 @@
+/* Nuvereth Wiki renkleri. Oyunun renk paletine göre buradan değiştirilebilir. */
+
+:root {
+  --ifm-color-primary: #6d4fc2;
+  --ifm-color-primary-dark: #6243b3;
+  --ifm-color-primary-darker: #5d3fa9;
+  --ifm-color-primary-darkest: #4d348b;
+  --ifm-color-primary-light: #7c61c9;
+  --ifm-color-primary-lighter: #8469cc;
+  --ifm-color-primary-lightest: #9b85d6;
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #a68bf0;
+  --ifm-color-primary-dark: #9171ec;
+  --ifm-color-primary-darker: #8764ea;
+  --ifm-color-primary-darkest: #683ee4;
+  --ifm-color-primary-light: #bba5f4;
+  --ifm-color-primary-lighter: #c5b2f6;
+  --ifm-color-primary-lightest: #e5dcfb;
+  --ifm-background-color: #14121c;
+  --ifm-navbar-background-color: #1b1826;
+  --ifm-footer-background-color: #0f0d15;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
+
+/* Bilgi kutusu tablosu: sayfanın başındaki "Özellik | Değer" tablosu */
+.markdown table:first-of-type th {
+  text-align: left;
+}

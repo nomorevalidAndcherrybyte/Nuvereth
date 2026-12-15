@@ -1,0 +1,68 @@
+{
+  "sidebar.wikiSidebar.category.Oyun Hakkında": {
+    "message": "Il gioco"
+  },
+  "sidebar.wikiSidebar.category.Oyun Hakkında.link.generated-index.title": {
+    "message": "Il gioco"
+  },
+  "sidebar.wikiSidebar.category.Oyun Hakkında.link.generated-index.description": {
+    "message": "Nuvereth in breve: storia, comandi, impostazioni, accessibilità e stanze personalizzate."
+  },
+  "sidebar.wikiSidebar.category.Mekanikler": {
+    "message": "Meccaniche"
+  },
+  "sidebar.wikiSidebar.category.Mekanikler.link.generated-index.title": {
+    "message": "Meccaniche"
+  },
+  "sidebar.wikiSidebar.category.Mekanikler.link.generated-index.description": {
+    "message": "Le regole e i sistemi di Nuvereth: vita, fuoco, combattimento, incantesimi, poteri ed esplorazione."
+  },
+  "sidebar.wikiSidebar.category.Bölgeler": {
+    "message": "Regioni"
+  },
+  "sidebar.wikiSidebar.category.Düşmanlar": {
+    "message": "Nemici"
+  },
+  "sidebar.wikiSidebar.category.Düşmanlar.link.generated-index.title": {
+    "message": "Nemici"
+  },
+  "sidebar.wikiSidebar.category.Düşmanlar.link.generated-index.description": {
+    "message": "I custodi del regno e tutto ciò che vive nel buio."
+  },
+  "sidebar.wikiSidebar.category.Eşyalar": {
+    "message": "Oggetti"
+  },
+  "sidebar.wikiSidebar.category.Eşyalar.link.generated-index.title": {
+    "message": "Oggetti"
+  },
+  "sidebar.wikiSidebar.category.Eşyalar.link.generated-index.description": {
+    "message": "Oggetti da raccogliere e Wax Seal."
+  },
+  "sidebar.wikiSidebar.category.Karakterler": {
+    "message": "Personaggi"
+  },
+  "sidebar.wikiSidebar.category.Karakterler.link.generated-index.title": {
+    "message": "Personaggi"
+  },
+  "sidebar.wikiSidebar.category.Karakterler.link.generated-index.description": {
+    "message": "Il Wickling e gli altri personaggi che incontrerai nel regno."
+  },
+  "sidebar.wikiSidebar.category.Rehberler": {
+    "message": "Guide"
+  },
+  "sidebar.wikiSidebar.category.Rehberler.link.generated-index.title": {
+    "message": "Guide"
+  },
+  "sidebar.wikiSidebar.category.Rehberler.link.generated-index.description": {
+    "message": "Una guida per iniziare e le cose da sapere prima di scendere."
+  },
+  "sidebar.wikiSidebar.category.Katkı": {
+    "message": "Contribuire"
+  },
+  "sidebar.wikiSidebar.category.Katkı.link.generated-index.title": {
+    "message": "Contribuire"
+  },
+  "sidebar.wikiSidebar.category.Katkı.link.generated-index.description": {
+    "message": "Come puoi contribuire alla wiki."
+  }
+}

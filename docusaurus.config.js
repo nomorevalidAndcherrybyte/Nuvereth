@@ -1,5 +1,7 @@
 // @ts-check
 import fs from 'node:fs';
+import path from 'node:path';
+import {createRequire} from 'node:module';
 import {themes as prismThemes} from 'prism-react-renderer';
 
 const REPO_URL = 'https://github.com/nomorevalidAndcherrybyte/Nuvereth';
@@ -39,6 +41,27 @@ const SEARCH_LANGUAGES = {
   ja: ['ja', 'en'],
   'zh-Hans': ['en', 'zh'],
 };
+
+// Arama eklentisi Çince ayırıcıyı yalnızca ilk derlenen dilde hazırlıyor; bütün diller tek
+// işlemde derlendiği için Çince sırası geldiğinde ayırıcı eksik kalıyor. Burada elle hazırlanır.
+// Hazırlanamazsa Çince arama yalnızca İngilizce kurallarla çalışır ama derleme bozulmaz.
+function prepareChineseSearch() {
+  try {
+    const require = createRequire(import.meta.url);
+    const lunr = require('lunr');
+    if (lunr.zh) return true;
+    const utils = path.join(path.dirname(require.resolve('@easyops-cn/docusaurus-search-local')), 'utils');
+    const {tokenizer} = require(path.join(utils, 'tokenizer.js'));
+    require(path.join(utils, '../../shared/lunrLanguageZh.js')).lunrLanguageZh(lunr, tokenizer);
+    return Boolean(lunr.zh);
+  } catch (e) {
+    console.warn('[nuvereth] Çince arama ayırıcısı hazırlanamadı:', e.message);
+    return false;
+  }
+}
+
+const searchLanguages =
+  LOCALE === 'zh-Hans' && !prepareChineseSearch() ? ['en'] : SEARCH_LANGUAGES[LOCALE] ?? SEARCH_LANGUAGES.tr;
 
 // Ziyaretçinin hareket tercihini sayfa çizilmeden önce uygular (titreme ya da yanıp sönme olmasın).
 // Önce üst menüdeki "Animasyonları azalt" düğmesiyle kaydedilen seçim, yoksa sistem ayarı geçerlidir.
@@ -99,7 +122,7 @@ const config = {
       /** @type {import('@easyops-cn/docusaurus-search-local').PluginOptions} */
       ({
         hashed: true,
-        language: SEARCH_LANGUAGES[LOCALE] ?? SEARCH_LANGUAGES.tr,
+        language: searchLanguages,
         indexBlog: false,
         docsRouteBasePath: '/',
         highlightSearchTermsOnTargetPage: true,

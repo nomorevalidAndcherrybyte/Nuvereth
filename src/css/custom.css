@@ -176,6 +176,21 @@
   opacity: 0.95;
 }
 
+/* Açık temada alt bilgi de parşömen rengine döner */
+[data-theme='light'] .footer--dark {
+  --ifm-footer-background-color: #efe7d6;
+  --ifm-footer-color: #4a4132;
+  --ifm-footer-link-color: #4a4132;
+  --ifm-footer-link-hover-color: #8a6a2f;
+  --ifm-footer-title-color: #2f2a20;
+  border-top: 1px solid rgba(138, 106, 47, 0.22);
+}
+
+/* Altın logo açık zeminde okunsun diye bronza koyulaşır */
+[data-theme='light'] .footer__logo {
+  filter: brightness(0.5) saturate(1.4);
+}
+
 [data-theme='dark'] .footer {
   border-top: 1px solid rgba(229, 200, 140, 0.1);
 }

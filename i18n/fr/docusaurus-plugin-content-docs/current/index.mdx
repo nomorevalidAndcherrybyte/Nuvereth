@@ -4,13 +4,20 @@ sidebar_position: 1
 title: Accueil
 sidebar_label: Accueil
 description: Le wiki officiel de Nuvereth. Régions, gardiens, pouvoirs, mécaniques et guides.
+hide_title: true
+hide_table_of_contents: true
+displayed_sidebar: null
+pagination_prev: null
+pagination_next: null
 ---
 
-![Nuvereth](/img/marka/hero.webp)
+import {NvHero, NvStats, NvRegions} from '@site/src/components/NvHome';
+
+<NvHero />
+
+<NvStats />
 
 # Bienvenue sur le wiki de Nuvereth
-
-> _Éclaire ce que l'eau a oublié._
 
 **Nuvereth** est un jeu d'action-plateforme en 2D qui se déroule dans un royaume noyé. Tu es le **Wickling**, une petite bougie vivante. Toutes les autres lumières du royaume se sont éteintes ; seule la tienne brûle encore. Descends à travers neuf régions englouties, garde ta flamme en vie et porte-la jusqu'à la **Première Bougie**, au fond du royaume.
 
@@ -23,6 +30,8 @@ Nuvereth est disponible sur Windows, macOS, Linux et Steam Deck.
 - Perdu dans une région ? Jette un œil aux cartes dans [Régions](/bolgeler).
 - Bloqué face à un gardien ? Ils sont tous sur la page [Les Gardiens](/dusmanlar/bekciler).
 
+<NvRegions />
+
 ## Rubriques
 
 | Rubrique | Contenu |
@@ -34,17 +43,6 @@ Nuvereth est disponible sur Windows, macOS, Linux et Steam Deck.
 | [Objets](/esyalar) | Objets à collectionner et Wax Seals |
 | [Personnages](/karakterler) | Le Wickling et les autres personnages du royaume |
 | [Guides](/rehberler) | Un guide pour débuter et les conseils d'un allumeur |
-
-## Le royaume en un coup d'œil
-
-| | |
-| --- | --- |
-| **Régions** | 9 |
-| **Salles** | 81 |
-| **Altars** | 19 |
-| **Gardiens** | 10 |
-| **Wax Seals** | 8 |
-| **Langues** | 9 |
 
 ## Contribuer au wiki
 

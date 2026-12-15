@@ -26,6 +26,24 @@ const TAGLINES = {
   'zh-Hans': 'Nuvereth 官方 Wiki',
 };
 
+// Arama dizini her dil için o dilin kök bulma kurallarıyla oluşturulur. Oyundaki özel adlar
+// İngilizce kaldığı için İngilizce kurallar da eklenir.
+const SEARCH_LANGUAGES = {
+  tr: ['tr', 'en'],
+  en: ['en'],
+  de: ['de', 'en'],
+  es: ['es', 'en'],
+  fr: ['fr', 'en'],
+  it: ['it', 'en'],
+  'pt-BR': ['pt', 'en'],
+  ja: ['ja', 'en'],
+  'zh-Hans': ['zh', 'en'],
+};
+
+// Ziyaretçinin hareket tercihini sayfa çizilmeden önce uygular (titreme ya da yanıp sönme olmasın).
+// Önce üst menüdeki "Animasyonları azalt" düğmesiyle kaydedilen seçim, yoksa sistem ayarı geçerlidir.
+const MOTION_SCRIPT = `(function(){var s=null;try{s=localStorage.getItem('nv-motion')}catch(e){}var m=(s==='reduce'||s==='full')?s:(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches?'reduce':'full');document.documentElement.setAttribute('data-nv-motion',m)})();`;
+
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
@@ -58,7 +76,37 @@ const config = {
 
   // Başlıklar için Cormorant Garamond, "Nuvereth Wiki" yazısı için logoya uyan Cinzel
   stylesheets: [
-    'https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Cormorant+Garamond:wght@600;700&display=swap',
+    'https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&display=swap',
+  ],
+
+  // Mum ışığı imleç, sayfa geçişleri, kaydırınca belirme ve okuma çubuğu
+  clientModules: ['./src/clientModules/nvEffects.js'],
+
+  plugins: [
+    function nvMotionPreference() {
+      return {
+        name: 'nv-motion-preference',
+        injectHtmlTags() {
+          return {headTags: [{tagName: 'script', innerHTML: MOTION_SCRIPT}]};
+        },
+      };
+    },
+  ],
+
+  themes: [
+    [
+      '@easyops-cn/docusaurus-search-local',
+      /** @type {import('@easyops-cn/docusaurus-search-local').PluginOptions} */
+      ({
+        hashed: true,
+        language: SEARCH_LANGUAGES[LOCALE] ?? SEARCH_LANGUAGES.tr,
+        indexBlog: false,
+        docsRouteBasePath: '/',
+        highlightSearchTermsOnTargetPage: true,
+        explicitSearchResultPath: true,
+        searchResultLimits: 8,
+      }),
+    ],
   ],
 
   i18n: {
@@ -125,6 +173,8 @@ const config = {
           {to: '/mekanikler', label: 'Mekanikler', position: 'left'},
           {to: '/dusmanlar', label: 'Düşmanlar', position: 'left'},
           {to: '/rehberler', label: 'Rehberler', position: 'left'},
+          {type: 'search', position: 'right'},
+          {type: 'custom-motionToggle', position: 'right'},
           {type: 'localeDropdown', position: 'right'},
           {href: REPO_URL, label: 'GitHub', position: 'right'},
         ],

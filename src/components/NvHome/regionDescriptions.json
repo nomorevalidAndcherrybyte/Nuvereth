@@ -1,0 +1,101 @@
+{
+  "tr": {
+    "drowned-nave": "Yolculuğun başladığı su basmış katedral.",
+    "lanternrest": "Birkaç lambanın hâlâ yandığı son aydınlık sokaklar.",
+    "tallow-market": "Mumun satıldığı, artık sessiz pazar.",
+    "weeping-cistern": "Katedralin ağladığı drenajlar ve büyük su deposu.",
+    "silent-belfry": "Çanların sesini unuttuğu çan kulesi.",
+    "bellfounders-hall": "Çanların döküldüğü, hâlâ gürleyen dökümhane.",
+    "candle-gardens": "Mumların yabani büyüdüğü ay ışıklı bahçeler.",
+    "unlit-archive": "Işığın yasak olduğu karanlık kütüphane.",
+    "wickless-deep": "Her şeyin dibi. Fitillerin yanıp bittiği yer."
+  },
+  "en": {
+    "drowned-nave": "The flooded cathedral where every journey begins.",
+    "lanternrest": "The last lit streets, where a few lamps still burn.",
+    "tallow-market": "The silent market where the wax was sold.",
+    "weeping-cistern": "Long drains and a vast reservoir where the cathedral weeps.",
+    "silent-belfry": "The bell tower where the bells forgot their voice.",
+    "bellfounders-hall": "The forge beneath the towers, still roaring.",
+    "candle-gardens": "A moonlit garden where the wax grows wild.",
+    "unlit-archive": "A library without light, where the light is forbidden.",
+    "wickless-deep": "The bottom of everything, where the wicks burned out."
+  },
+  "de": {
+    "drowned-nave": "Die überflutete Kathedrale, in der jede Reise beginnt.",
+    "lanternrest": "Die letzten beleuchteten Straßen, in denen noch ein paar Lampen brennen.",
+    "tallow-market": "Der verstummte Markt, auf dem das Wachs verkauft wurde.",
+    "weeping-cistern": "Lange Kanäle und ein riesiges Becken, wo die Kathedrale weint.",
+    "silent-belfry": "Der Glockenturm, in dem die Glocken ihre Stimme vergaßen.",
+    "bellfounders-hall": "Die Schmiede unter den Türmen, die noch immer dröhnt.",
+    "candle-gardens": "Ein mondbeschienener Garten, in dem das Wachs wild wächst.",
+    "unlit-archive": "Eine Bibliothek ohne Licht, in der das Licht verboten ist.",
+    "wickless-deep": "Der Grund von allem, wo die Dochte verbrannten."
+  },
+  "es": {
+    "drowned-nave": "La catedral inundada donde empieza todo viaje.",
+    "lanternrest": "Las últimas calles iluminadas, donde aún arden unos cuantos faroles.",
+    "tallow-market": "El mercado enmudecido donde se vendía la cera.",
+    "weeping-cistern": "Largos desagües y un inmenso depósito donde llora la catedral.",
+    "silent-belfry": "El campanario donde las campanas olvidaron su voz.",
+    "bellfounders-hall": "La forja bajo las torres, que aún ruge.",
+    "candle-gardens": "Un jardín a la luz de la luna donde la cera crece salvaje.",
+    "unlit-archive": "Una biblioteca sin luz donde la luz está prohibida.",
+    "wickless-deep": "El fondo de todo, donde se consumieron las mechas."
+  },
+  "fr": {
+    "drowned-nave": "La cathédrale inondée où commence chaque voyage.",
+    "lanternrest": "Les dernières rues éclairées, où quelques lampes brûlent encore.",
+    "tallow-market": "Le marché silencieux où se vendait la cire.",
+    "weeping-cistern": "De longs égouts et un immense réservoir, là où pleure la cathédrale.",
+    "silent-belfry": "Le clocher où les cloches ont perdu la voix.",
+    "bellfounders-hall": "La forge sous les tours, qui gronde encore.",
+    "candle-gardens": "Un jardin sous la lune où la cire pousse à l'état sauvage.",
+    "unlit-archive": "Une bibliothèque sans lumière, là où la lumière est interdite.",
+    "wickless-deep": "Le fond de toute chose, là où les mèches se sont consumées."
+  },
+  "it": {
+    "drowned-nave": "La cattedrale allagata dove comincia ogni viaggio.",
+    "lanternrest": "Le ultime strade illuminate, dove ardono ancora alcune lampade.",
+    "tallow-market": "Il mercato ammutolito dove si vendeva la cera.",
+    "weeping-cistern": "Lunghi canali e un vasto bacino dove piange la cattedrale.",
+    "silent-belfry": "Il campanile dove le campane dimenticarono la voce.",
+    "bellfounders-hall": "La fucina sotto le torri, che ruggisce ancora.",
+    "candle-gardens": "Un giardino sotto la luna dove la cera cresce selvatica.",
+    "unlit-archive": "Una biblioteca senza luce, dove la luce è proibita.",
+    "wickless-deep": "Il fondo di ogni cosa, dove gli stoppini si consumarono."
+  },
+  "pt-BR": {
+    "drowned-nave": "A catedral inundada onde toda jornada começa.",
+    "lanternrest": "As últimas ruas iluminadas, onde algumas lamparinas ainda ardem.",
+    "tallow-market": "O mercado em silêncio onde a cera era vendida.",
+    "weeping-cistern": "Longos drenos e um vasto reservatório onde a catedral chora.",
+    "silent-belfry": "A torre onde os sinos esqueceram a própria voz.",
+    "bellfounders-hall": "A forja sob as torres, ainda rugindo.",
+    "candle-gardens": "Um jardim ao luar onde a cera cresce selvagem.",
+    "unlit-archive": "Uma biblioteca sem luz, onde a luz é proibida.",
+    "wickless-deep": "O fundo de tudo, onde os pavios se consumiram."
+  },
+  "ja": {
+    "drowned-nave": "すべての旅が始まる、水に沈んだ大聖堂。",
+    "lanternrest": "いくつかのランプがまだ燃えている、最後に灯る街並み。",
+    "tallow-market": "静まり返った、蝋が売られていた市場。",
+    "weeping-cistern": "長い排水路と広大な貯水槽。大聖堂が泣く場所。",
+    "silent-belfry": "鐘が声を忘れた鐘楼。",
+    "bellfounders-hall": "塔の下で今も轟く鍛冶場。",
+    "candle-gardens": "月明かりに照らされた、蝋が野に茂る庭。",
+    "unlit-archive": "光が禁じられた、光のない図書館。",
+    "wickless-deep": "すべての底。芯が燃え尽きた場所。"
+  },
+  "zh-Hans": {
+    "drowned-nave": "每段旅程开始的地方，一座被淹没的大教堂。",
+    "lanternrest": "最后亮着灯的街道，还有几盏灯在燃烧。",
+    "tallow-market": "曾经卖蜡、如今寂静的集市。",
+    "weeping-cistern": "漫长的排水道与巨大的蓄水池，大教堂哭泣之处。",
+    "silent-belfry": "钟忘记了自己声音的钟楼。",
+    "bellfounders-hall": "塔楼下方依旧轰鸣的锻造厂。",
+    "candle-gardens": "月光下蜡野蛮生长的花园。",
+    "unlit-archive": "一座没有光的图书馆，禁止光明之处。",
+    "wickless-deep": "万物之底，烛芯燃尽之处。"
+  }
+}

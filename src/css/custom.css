@@ -86,7 +86,7 @@
   border-radius: 7px;
 }
 
-/* Başlıklar: logodaki gibi Cinzel */
+/* Başlıklar: Cormorant Garamond (Türkçe i/İ doğru görünür) */
 .markdown h1,
 .markdown h2,
 .markdown h3,
@@ -108,9 +108,9 @@
   font-size: 1.45rem;
 }
 
-[data-theme='dark'] .markdown h2 {
+[data-theme='dark'] .markdown h2:not(.nv-h) {
   padding-bottom: 0.3rem;
-  border-bottom: 1px solid rgba(229, 200, 140, 0.18);
+  border-bottom: 1px solid rgba(229, 200, 140, 0.14);
 }
 
 /* Alıntılar (oyundan sözler) */
@@ -124,12 +124,12 @@
   color: #d8cdb4;
 }
 
-/* Görseller: yumuşak köşe, gölge */
-.markdown img {
+/* Görseller: yumuşak köşe, gölge (ana sayfa bileşenlerindeki .nv-img görselleri hariç) */
+.markdown img:not(.nv-img) {
   border-radius: 10px;
 }
 
-[data-theme='dark'] .markdown img {
+[data-theme='dark'] .markdown img:not(.nv-img) {
   border: 1px solid rgba(229, 200, 140, 0.12);
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
 }
@@ -189,16 +189,401 @@
   max-width: 300px;
 }
 
-/* Ana sayfa görseli: dar ekranda ortadaki sahneyi büyüterek göster */
 @media (max-width: 768px) {
-  .markdown img[src*='hero'] {
-    width: 100%;
-    height: 170px;
-    object-fit: cover;
-    object-position: center;
-  }
-
   .markdown h1 {
     font-size: 2.2rem;
+  }
+}
+
+/* ==================================================================== */
+/* "Mum Işığı": efektler, geçişler ve erişilebilirlik                    */
+/* ==================================================================== */
+
+:root {
+  --nv-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/* Yalnızca ekran okuyucuların okuduğu metin */
+.nv-sr-only {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Tam genişlikteki ana sayfa görseli yatay kaydırma çubuğu açmasın */
+.main-wrapper {
+  overflow-x: clip;
+}
+
+/* Klavyeyle gezinirken her zaman net görünen odak halkası */
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+[data-theme='dark'] :where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline-color: #f2de9d;
+  box-shadow: 0 0 0 5px rgba(229, 200, 140, 0.18);
+}
+
+/* ---------- Metin içi bağlantılar: her zaman altı çizili, üstüne gelince altın ---------- */
+
+.markdown a:not(.nv-btn):not(.hash-link):not(.card) {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+  text-decoration-color: color-mix(in srgb, currentColor, transparent 55%);
+  transition: color 0.25s, text-decoration-color 0.25s, text-shadow 0.35s;
+}
+
+.markdown a:not(.nv-btn):not(.hash-link):not(.card):hover {
+  text-decoration-color: currentColor;
+}
+
+[data-theme='dark'] .markdown a:not(.nv-btn):not(.hash-link):not(.card):hover {
+  color: #fff1c9;
+  text-shadow: 0 0 18px rgba(255, 196, 110, 0.45);
+}
+
+/* ---------- Üst menü ---------- */
+
+.navbar {
+  transition: background-color 0.5s ease, border-color 0.5s ease, box-shadow 0.5s ease;
+}
+
+/* Menü bağlantılarının altında soldan açılan ince altın çizgi */
+.navbar__items .navbar__link:not(.dropdown__link) {
+  position: relative;
+}
+
+.navbar__items .navbar__link:not(.dropdown__link)::after {
+  content: '';
+  position: absolute;
+  left: var(--ifm-navbar-item-padding-horizontal);
+  right: var(--ifm-navbar-item-padding-horizontal);
+  bottom: 0.15rem;
+  height: 1px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.45s var(--nv-ease);
+}
+
+.navbar__items .navbar__link:not(.dropdown__link):hover::after,
+.navbar__items .navbar__link--active:not(.dropdown__link)::after {
+  transform: scaleX(1);
+}
+
+.navbar__items .navbar__link[aria-haspopup]::after,
+.navbar__items .navbar__link.header-github-link::after {
+  display: none;
+}
+
+/* Menüdeki ikon mum gibi hafifçe parlar */
+[data-theme='dark'] .navbar__logo img {
+  animation: nv-candle 3.6s ease-in-out infinite;
+}
+
+/* Ana sayfada en üstteyken menü saydamdır; aşağı inince koyu cam olur */
+[data-theme='dark'].nv-at-top:has(.nv-hero) .navbar {
+  background-color: transparent;
+  border-bottom-color: transparent;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+/* Arama kutusu */
+[data-theme='dark'] {
+  --ifm-navbar-search-input-background-color: rgba(229, 200, 140, 0.07);
+  --ifm-navbar-search-input-placeholder-color: #a39a86;
+  --search-local-modal-background: #0f1514;
+  --search-local-hit-background: #141c1a;
+  --search-local-hit-color: #e6e1d6;
+  --search-local-hit-active-color: #0b1010;
+  --search-local-highlight-color: #e5c88c;
+  --search-local-muted-color: #a39a86;
+  --search-local-modal-shadow: 0 20px 60px rgba(0, 0, 0, 0.6), inset 0 0 0 1px rgba(229, 200, 140, 0.15);
+  --search-local-hit-shadow: inset 0 0 0 1px rgba(229, 200, 140, 0.1);
+}
+
+.navbar__search-input {
+  border: 1px solid transparent;
+  transition: border-color 0.35s, box-shadow 0.35s, background-color 0.35s;
+}
+
+[data-theme='dark'] .navbar__search-input {
+  border-color: rgba(229, 200, 140, 0.18);
+}
+
+[data-theme='dark'] .navbar__search-input:focus {
+  border-color: rgba(229, 200, 140, 0.75);
+  box-shadow: 0 0 0 1px rgba(229, 200, 140, 0.3), 0 0 32px rgba(229, 200, 140, 0.16);
+  outline: none;
+}
+
+/* "Animasyonları azalt" düğmesi */
+.nv-motion-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.2rem;
+  height: 2.2rem;
+  margin: 0 0.25rem;
+  border-radius: 50%;
+  color: var(--ifm-navbar-link-color);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.nv-motion-toggle:hover {
+  background: var(--ifm-color-emphasis-200);
+  color: var(--ifm-navbar-link-hover-color);
+}
+
+.nv-motion-toggle[aria-pressed='true'] {
+  color: var(--ifm-color-primary);
+}
+
+.nv-motion-icon {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.nv-motion-toggle--mobile {
+  width: 100%;
+  height: auto;
+  margin: 0;
+  gap: 0.6rem;
+  justify-content: flex-start;
+  border-radius: var(--ifm-menu-link-border-radius, 0.25rem);
+  font: inherit;
+  text-align: left;
+}
+
+/* ---------- Mum ışığı imleç ---------- */
+
+.nv-glow {
+  position: fixed;
+  top: -360px;
+  left: -360px;
+  z-index: 2;
+  width: 720px;
+  height: 720px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 196, 110, 0.085) 0%, rgba(255, 180, 90, 0.04) 32%, rgba(255, 170, 80, 0) 64%);
+  mix-blend-mode: screen;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.6s ease;
+  will-change: transform;
+}
+
+[data-theme='dark'][data-nv-motion='full'] .nv-glow--on {
+  opacity: 1;
+}
+
+/* ---------- Okuma çubuğu ---------- */
+
+.nv-progress {
+  position: fixed;
+  top: var(--ifm-navbar-height);
+  left: 0;
+  right: 0;
+  z-index: calc(var(--ifm-z-index-fixed) + 1);
+  height: 2px;
+  background: linear-gradient(90deg, rgba(229, 200, 140, 0.2), var(--ifm-color-primary) 70%, #fff0c4);
+  box-shadow: 0 0 10px rgba(229, 200, 140, 0.55);
+  transform: scaleX(0);
+  transform-origin: left;
+  opacity: 0;
+  transition: opacity 0.3s;
+  pointer-events: none;
+}
+
+.nv-progress--on {
+  opacity: 1;
+}
+
+/* ---------- Sayfa geçişi ve kaydırınca belirme ---------- */
+
+.nv-enter {
+  animation: nv-page-in 0.6s var(--nv-ease) both;
+}
+
+.nv-reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  filter: blur(6px);
+  transition: opacity 0.8s var(--nv-ease), transform 0.8s var(--nv-ease), filter 0.8s var(--nv-ease);
+}
+
+.nv-reveal.nv-in {
+  opacity: 1;
+  transform: none;
+  filter: none;
+}
+
+/* Bölüm başlıklarının altındaki altın çizgi soldan dolar */
+.markdown h2:not(.nv-h) {
+  position: relative;
+}
+
+[data-theme='dark'] .markdown h2:not(.nv-h)::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  width: min(180px, 40%);
+  height: 1px;
+  background: linear-gradient(90deg, #e5c88c, rgba(229, 200, 140, 0));
+  transform-origin: left;
+  transition: transform 1.2s var(--nv-ease) 0.25s;
+}
+
+.markdown h2.nv-reveal:not(.nv-in)::after {
+  transform: scaleX(0);
+}
+
+/* ---------- Kartlar, düğmeler, kenar menüsü ---------- */
+
+.button {
+  transition: transform 0.35s var(--nv-ease), box-shadow 0.35s var(--nv-ease), background-color 0.3s, border-color 0.3s;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+}
+
+[data-theme='dark'] .card {
+  transition: border-color 0.35s ease, transform 0.35s var(--nv-ease), box-shadow 0.35s ease, opacity 0.8s var(--nv-ease), filter 0.8s var(--nv-ease);
+}
+
+[data-theme='dark'] .card:hover {
+  box-shadow: 0 16px 44px rgba(0, 0, 0, 0.45), 0 0 34px rgba(229, 200, 140, 0.1);
+}
+
+[data-theme='dark'] .card.nv-reveal:not(.nv-in) {
+  transform: translateY(18px);
+}
+
+[data-theme='dark'] .pagination-nav__link {
+  border-color: rgba(229, 200, 140, 0.14);
+  transition: border-color 0.35s, box-shadow 0.35s, transform 0.35s var(--nv-ease);
+}
+
+[data-theme='dark'] .pagination-nav__link:hover {
+  border-color: rgba(229, 200, 140, 0.5);
+  box-shadow: 0 0 30px rgba(229, 200, 140, 0.08);
+  transform: translateY(-2px);
+}
+
+.menu__link {
+  transition: background-color 0.25s, color 0.25s, box-shadow 0.35s;
+}
+
+[data-theme='dark'] .menu__link--active:not(.menu__link--sublist) {
+  box-shadow: inset 2px 0 0 #e5c88c;
+}
+
+[data-theme='dark'] .table-of-contents__link--active {
+  text-shadow: 0 0 14px rgba(229, 200, 140, 0.4);
+}
+
+/* Alt bilgideki logo da mum gibi titrer */
+[data-theme='dark'] .footer__logo {
+  animation: nv-logo-glow 4.2s ease-in-out infinite;
+}
+
+/* ---------- Ana sayfa yerleşimi ---------- */
+
+/* Metinler rahat okunacak genişlikte, ortalı bir sütunda; bileşenler daha geniş */
+.markdown:has(.nv-hero) > :not(.nv-hero):not(.nv-wide) {
+  max-width: 860px;
+  margin-inline: auto;
+}
+
+.markdown:has(.nv-hero) > h1 {
+  margin-top: 0.5rem;
+}
+
+/* ---------- Animasyonlar ---------- */
+
+@keyframes nv-page-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+    filter: blur(5px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+}
+
+@keyframes nv-candle {
+  0%, 100% { filter: drop-shadow(0 0 3px rgba(255, 186, 90, 0.35)); }
+  45% { filter: drop-shadow(0 0 7px rgba(255, 186, 90, 0.7)); }
+  60% { filter: drop-shadow(0 0 2px rgba(255, 186, 90, 0.25)); }
+}
+
+@keyframes nv-logo-glow {
+  0%, 100% { filter: drop-shadow(0 0 10px rgba(255, 186, 90, 0.18)); }
+  45% { filter: drop-shadow(0 0 22px rgba(255, 186, 90, 0.4)); }
+  60% { filter: drop-shadow(0 0 8px rgba(255, 186, 90, 0.14)); }
+}
+
+/* ---------- Hareketi azalt ----------
+ * Sistemde "hareketi azalt" açıksa ya da üst menüdeki düğmeye basıldıysa her şey durur.
+ * JavaScript çalışmasa bile sistem ayarına uyulur. */
+
+html[data-nv-motion='reduce'] *,
+html[data-nv-motion='reduce'] *::before,
+html[data-nv-motion='reduce'] *::after {
+  animation-duration: 0.001ms !important;
+  animation-delay: 0s !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001ms !important;
+  transition-delay: 0s !important;
+  scroll-behavior: auto !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html:not([data-nv-motion='full']) *,
+  html:not([data-nv-motion='full']) *::before,
+  html:not([data-nv-motion='full']) *::after {
+    animation-duration: 0.001ms !important;
+    animation-delay: 0s !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    transition-delay: 0s !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+html[data-nv-motion='reduce'] .nv-glow {
+  display: none;
+}
+
+/* Yazdırırken her şey görünür olsun */
+@media print {
+  .nv-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    filter: none !important;
+  }
+
+  .nv-glow,
+  .nv-progress {
+    display: none !important;
   }
 }

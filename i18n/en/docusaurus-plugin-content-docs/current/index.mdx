@@ -4,13 +4,20 @@ sidebar_position: 1
 title: Home
 sidebar_label: Home
 description: The official Nuvereth wiki. Regions, keepers, powers, mechanics and guides.
+hide_title: true
+hide_table_of_contents: true
+displayed_sidebar: null
+pagination_prev: null
+pagination_next: null
 ---
 
-![Nuvereth](/img/marka/hero.webp)
+import {NvHero, NvStats, NvRegions} from '@site/src/components/NvHome';
+
+<NvHero />
+
+<NvStats />
 
 # Welcome to the Nuvereth Wiki
-
-> _Light what the water forgot._
 
 **Nuvereth** is a 2D action platformer set in a drowned kingdom. You are the **Wickling**, a small living candle. Every other light in the kingdom has gone out; only yours remains. Go down through nine drowned regions, keep your flame alive, and carry it to the **First Candle** at the bottom of the kingdom.
 
@@ -23,6 +30,8 @@ Nuvereth is available on Windows, macOS, Linux and Steam Deck.
 - Lost in a region? Check the maps under [Regions](/bolgeler).
 - Stuck on a keeper? They are all on the [Keepers](/dusmanlar/bekciler) page.
 
+<NvRegions />
+
 ## Sections
 
 | Section | Contents |
@@ -34,17 +43,6 @@ Nuvereth is available on Windows, macOS, Linux and Steam Deck.
 | [Items](/esyalar) | Collectibles and Wax Seals |
 | [Characters](/karakterler) | The Wickling and the other characters in the kingdom |
 | [Guides](/rehberler) | A beginner's guide and a Lamplighter's advice |
-
-## The kingdom at a glance
-
-| | |
-| --- | --- |
-| **Regions** | 9 |
-| **Rooms** | 81 |
-| **Altars** | 19 |
-| **Keepers** | 10 |
-| **Wax Seals** | 8 |
-| **Languages** | 9 |
 
 ## Contribute to the wiki
 

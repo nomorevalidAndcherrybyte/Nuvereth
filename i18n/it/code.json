@@ -1,0 +1,32 @@
+{
+  "theme.SearchBar.label": {
+    "message": "Cerca"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "Vedi tutti i risultati"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "Nessun risultato"
+  },
+  "theme.SearchBar.seeAllOutsideContext": {
+    "message": "Vedi tutti i risultati fuori da «{context}»"
+  },
+  "theme.SearchBar.searchInContext": {
+    "message": "Vedi tutti i risultati in «{context}»"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "Risultati di ricerca per «{query}»"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "Cerca nella wiki"
+  },
+  "theme.SearchPage.searchContext.everywhere": {
+    "message": "Ovunque"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "1 pagina trovata|{count} pagine trovate"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "Nessuna pagina trovata"
+  }
+}

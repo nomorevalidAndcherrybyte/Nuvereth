@@ -1,0 +1,32 @@
+{
+  "theme.SearchBar.label": {
+    "message": "Suche"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "Alle Ergebnisse anzeigen"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "Keine Ergebnisse"
+  },
+  "theme.SearchBar.seeAllOutsideContext": {
+    "message": "Alle Ergebnisse außerhalb von „{context}“ anzeigen"
+  },
+  "theme.SearchBar.searchInContext": {
+    "message": "Alle Ergebnisse in „{context}“ anzeigen"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "Suchergebnisse für „{query}“"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "Wiki durchsuchen"
+  },
+  "theme.SearchPage.searchContext.everywhere": {
+    "message": "Überall"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "1 Seite gefunden|{count} Seiten gefunden"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "Keine Seiten gefunden"
+  }
+}

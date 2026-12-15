@@ -37,6 +37,17 @@
   --page: #faf7f0;
 }
 
+/* Açık temada sahnenin alt kenarı parşömen zemine yumuşakça karışır */
+:global([data-theme='light']) .hero::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 0;
+  height: 180px;
+  z-index: -1;
+  background: linear-gradient(180deg, rgba(250, 247, 240, 0), #faf7f0);
+  pointer-events: none;
+}
+
 /* ------------------------------------------------------------------ */
 /* Hero                                                                 */
 /* ------------------------------------------------------------------ */
@@ -865,4 +876,12 @@
 @keyframes sheen {
   from { transform: translateX(-110%); }
   to { transform: translateX(110%); }
+}
+
+/* Japonca ve Çincede yapay italik okunaksız durur */
+.tagline:lang(ja),
+.tagline:lang(zh),
+.panelDesc:lang(ja),
+.panelDesc:lang(zh) {
+  font-style: normal;
 }

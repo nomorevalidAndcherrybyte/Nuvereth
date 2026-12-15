@@ -27,14 +27,16 @@ export default function MotionToggle({mobile, className}) {
   }, []);
 
   const toggle = () => {
-    const next = reduced ? 'full' : 'reduce';
+    // Durumu sayfadan oku: aynı anda iki düğme (masaüstü ve mobil menü) olabilir.
+    const isReduced = readReduced();
+    const next = isReduced ? 'full' : 'reduce';
     document.documentElement.dataset.nvMotion = next;
     try {
       localStorage.setItem(STORAGE_KEY, next);
     } catch (e) {
       // Depolama kapalıysa tercih yalnızca bu sayfada geçerli olur.
     }
-    setReduced(!reduced);
+    setReduced(!isReduced);
     window.dispatchEvent(new Event('nv-motion-change'));
   };
 

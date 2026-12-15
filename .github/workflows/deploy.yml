@@ -27,8 +27,26 @@ jobs:
       - name: Bağımlılıkları kur
         run: npm install --no-audit --no-fund
 
+      # Her dil ayrı bir işlemde derlenir. Arama eklentisi dil kurallarını işlem başına bir kez
+      # yüklediği için dilleri tek işlemde derlemek arama dizinlerini bozuyor.
       - name: Siteyi derle
-        run: npm run build
+        run: |
+          set -euo pipefail
+          rm -rf build out
+          for l in tr en de es fr it pt-BR ja zh-Hans; do
+            [ "$l" = tr ] || [ -d "i18n/$l" ] || continue
+            echo "::group::$l"
+            npx docusaurus build --locale "$l" --out-dir "out/$l"
+            echo "::endgroup::"
+            src="out/$l"
+            [ -f "out/$l/$l/index.html" ] && src="out/$l/$l"
+            if [ "$l" = tr ]; then dest=build; else dest="build/$l"; fi
+            mkdir -p "$dest"
+            cp -R "$src/." "$dest/"
+          done
+          ls build
+          test -f build/index.html
+          test -f build/search-index.json || ls build | grep -q search-index
 
       - uses: actions/upload-pages-artifact@v3
         with:

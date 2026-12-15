@@ -6,5 +6,6 @@
     "slug": "/karakterler",
     "title": "Karakterler",
     "description": "Wickling ve krallıkta karşılaşacağın diğer karakterler."
-  }
+  },
+  "className": "nv-cat nv-cat--kar"
 }

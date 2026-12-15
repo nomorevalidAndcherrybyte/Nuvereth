@@ -6,5 +6,6 @@
     "slug": "/mekanikler",
     "title": "Mekanikler",
     "description": "Nuvereth'in kuralları ve oyun sistemleri: can, alev, savaş, büyüler, güçler ve keşif."
-  }
+  },
+  "className": "nv-cat nv-cat--mek"
 }

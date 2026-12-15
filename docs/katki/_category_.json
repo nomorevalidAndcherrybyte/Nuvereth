@@ -7,5 +7,6 @@
     "slug": "/katki",
     "title": "Katkı",
     "description": "Wikiye nasıl katkı verebileceğin."
-  }
+  },
+  "className": "nv-cat nv-cat--kat"
 }

@@ -6,5 +6,6 @@
     "slug": "/esyalar",
     "title": "Eşyalar",
     "description": "Toplanabilir eşyalar ve Wax Seal'lar."
-  }
+  },
+  "className": "nv-cat nv-cat--esy"
 }

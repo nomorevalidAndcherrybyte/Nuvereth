@@ -25,6 +25,8 @@ const STRINGS = {
     sceneAlt: '{name} bölgesinden bir sahne',
     mapAlt: '{name} haritası',
     motion: 'Animasyonları azalt',
+    menuFilter: 'Menüde ara',
+    menuEmpty: 'Eşleşen sayfa yok',
   },
   en: {
     tagline: 'Light what the water forgot.',
@@ -48,6 +50,8 @@ const STRINGS = {
     sceneAlt: 'A scene from {name}',
     mapAlt: 'Map of {name}',
     motion: 'Reduce motion',
+    menuFilter: 'Filter the menu',
+    menuEmpty: 'No matching pages',
   },
   de: {
     tagline: 'Erhelle, was das Wasser vergaß.',
@@ -71,6 +75,8 @@ const STRINGS = {
     sceneAlt: 'Eine Szene aus {name}',
     mapAlt: 'Karte: {name}',
     motion: 'Animationen reduzieren',
+    menuFilter: 'Menü filtern',
+    menuEmpty: 'Keine passenden Seiten',
   },
   es: {
     tagline: 'Ilumina lo que el agua olvidó.',
@@ -94,6 +100,8 @@ const STRINGS = {
     sceneAlt: 'Una escena de {name}',
     mapAlt: 'Mapa de {name}',
     motion: 'Reducir animaciones',
+    menuFilter: 'Buscar en el menú',
+    menuEmpty: 'Ninguna página coincide',
   },
   fr: {
     tagline: "Éclaire ce que l'eau a oublié.",
@@ -117,6 +125,8 @@ const STRINGS = {
     sceneAlt: 'Une scène de {name}',
     mapAlt: 'Carte : {name}',
     motion: 'Réduire les animations',
+    menuFilter: 'Filtrer le menu',
+    menuEmpty: 'Aucune page correspondante',
   },
   it: {
     tagline: "Illumina ciò che l'acqua ha dimenticato.",
@@ -140,6 +150,8 @@ const STRINGS = {
     sceneAlt: 'Una scena da {name}',
     mapAlt: 'Mappa: {name}',
     motion: 'Riduci le animazioni',
+    menuFilter: 'Filtra il menu',
+    menuEmpty: 'Nessuna pagina corrispondente',
   },
   'pt-BR': {
     tagline: 'Ilumine o que a água esqueceu.',
@@ -163,6 +175,8 @@ const STRINGS = {
     sceneAlt: 'Uma cena de {name}',
     mapAlt: 'Mapa de {name}',
     motion: 'Reduzir animações',
+    menuFilter: 'Filtrar o menu',
+    menuEmpty: 'Nenhuma página encontrada',
   },
   ja: {
     tagline: '水が忘れたものを照らせ。',
@@ -186,6 +200,8 @@ const STRINGS = {
     sceneAlt: '{name} の一場面',
     mapAlt: '{name} のマップ',
     motion: 'アニメーションを減らす',
+    menuFilter: 'メニューを絞り込む',
+    menuEmpty: '一致するページはありません',
   },
   'zh-Hans': {
     tagline: '照亮流水遗忘之物。',
@@ -209,6 +225,8 @@ const STRINGS = {
     sceneAlt: '{name} 的场景',
     mapAlt: '{name} 地图',
     motion: '减少动画',
+    menuFilter: '筛选菜单',
+    menuEmpty: '没有匹配的页面',
   },
 };
 

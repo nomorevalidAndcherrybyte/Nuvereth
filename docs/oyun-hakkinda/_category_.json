@@ -6,5 +6,6 @@
     "slug": "/oyun-hakkinda",
     "title": "Oyun Hakkında",
     "description": "Nuvereth'in tanıtımı, hikâyesi, kontrolleri, ayarları, erişilebilirlik seçenekleri ve özel odalar."
-  }
+  },
+  "className": "nv-cat nv-cat--oyun"
 }

@@ -4,5 +4,6 @@
   "link": {
     "type": "doc",
     "id": "bolgeler/index"
-  }
+  },
+  "className": "nv-cat nv-cat--bol"
 }

@@ -6,5 +6,6 @@
     "slug": "/rehberler",
     "title": "Rehberler",
     "description": "Yeni başlayanlar için rehber ve yolculuktan önce bilinmesi gerekenler."
-  }
+  },
+  "className": "nv-cat nv-cat--reh"
 }

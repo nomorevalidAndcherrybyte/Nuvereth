@@ -6,5 +6,6 @@
     "slug": "/dusmanlar",
     "title": "Düşmanlar",
     "description": "Krallığın bekçileri ve karanlıkta yaşayan diğer şeyler."
-  }
+  },
+  "className": "nv-cat nv-cat--dus"
 }

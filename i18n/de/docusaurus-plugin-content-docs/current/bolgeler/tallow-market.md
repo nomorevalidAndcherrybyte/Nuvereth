@@ -2,17 +2,20 @@
 sidebar_position: 3
 title: "Tallow Market"
 description: "Der verstummte Markt, auf dem das Wachs verkauft wurde."
+image: /img/og/tallow-market.jpg
 ---
 
 # Tallow Market
 
 > _Where the wax is sold._ Wo das Wachs verkauft wurde.
 
+![Tallow Market](/img/ekran/tallow-market.webp)
+
 | Eigenschaft | Info |
 | --- | --- |
 | **Räume** | 6 |
 | **Altäre** | 1 |
-| **Hüter** | [The Waxwright](/dusmanlar/bekciler#the-waxwright) |
+| **Hüter** | [The Waxwright](/dusmanlar/bekciler/the-waxwright) |
 | **Verbunden mit** | [The Drowned Nave](/bolgeler/drowned-nave) |
 
 Stände, Tauchbottiche und Dochtböden, alle verstummt. In seinem Herzen bleibt die Tür der **Foundry** mit gehärtetem Wachs versiegelt, bis du dir den Weg hinein verdient hast.

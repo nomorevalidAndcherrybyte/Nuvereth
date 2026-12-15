@@ -2,6 +2,7 @@
 sidebar_position: 7
 title: "The Candle Gardens"
 description: "月光下蜡野蛮生长的花园。"
+image: /img/og/candle-gardens.jpg
 ---
 
 # The Candle Gardens
@@ -14,7 +15,7 @@ description: "月光下蜡野蛮生长的花园。"
 | --- | --- |
 | **房间** | 9 |
 | **Altar** | 2 |
-| **守护者** | [The Wickmother](/dusmanlar/bekciler#the-wickmother) |
+| **守护者** | [The Wickmother](/dusmanlar/bekciler/the-wickmother) |
 | **相连区域** | [Bellfounder's Hall](/bolgeler/bellfounders-hall), [The Unlit Archive](/bolgeler/unlit-archive) |
 
 月光下的一座蜡烛花园。蜡花苞会在 Flare 下绽放，宽大的叶片会被你的重量压沉，沉甸甸的蜡梨可以打落并攀爬。树篱之外，有个庞然大物正在沉睡。

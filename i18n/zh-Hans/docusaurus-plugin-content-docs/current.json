@@ -64,5 +64,9 @@
   },
   "sidebar.wikiSidebar.category.Katkı.link.generated-index.description": {
     "message": "如何为本 Wiki 出一份力。"
+  },
+  "sidebar.wikiSidebar.category.Bekçiler": {
+    "message": "守护者",
+    "description": "The label for category Bekçiler in sidebar wikiSidebar"
   }
 }

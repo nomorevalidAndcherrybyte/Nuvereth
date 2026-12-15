@@ -2,6 +2,7 @@
 sidebar_position: 4
 title: "The Weeping Cistern"
 description: "Lange Kanäle und ein riesiges Becken, wo die Kathedrale weint."
+image: /img/og/weeping-cistern.jpg
 ---
 
 # The Weeping Cistern
@@ -14,7 +15,7 @@ description: "Lange Kanäle und ein riesiges Becken, wo die Kathedrale weint."
 | --- | --- |
 | **Räume** | 8 |
 | **Altäre** | 2 |
-| **Hüter** | [The Mourner](/dusmanlar/bekciler#the-mourner) |
+| **Hüter** | [The Mourner](/dusmanlar/bekciler/the-mourner) |
 | **Verbunden mit** | [The Drowned Nave](/bolgeler/drowned-nave), [Bellfounder's Hall](/bolgeler/bellfounders-hall) |
 
 Lange Kanäle, ein riesiges Becken und Decken, die im Takt weinen. Etwas wartet unter dem Wasser. Ventile drehen sich, wenn man sie schlägt, und ein Schleusentor hält mehr zurück, als du denkst.

@@ -2,6 +2,7 @@
 sidebar_position: 1
 title: "The Drowned Nave"
 description: "The flooded cathedral where every journey begins."
+image: /img/og/drowned-nave.jpg
 ---
 
 # The Drowned Nave
@@ -15,7 +16,7 @@ description: "The flooded cathedral where every journey begins."
 | **Rooms** | 16 |
 | **Altars** | 4 |
 | **Vigil Flame** | 3 |
-| **Keeper** | [The Chandler](/dusmanlar/bekciler#the-chandler), [The Censer Trio](/dusmanlar/bekciler#the-censer-trio) |
+| **Keeper** | [The Chandler](/dusmanlar/bekciler/the-chandler), [The Censer Trio](/dusmanlar/bekciler/the-censer-trio) |
 | **Connects to** | [Lanternrest](/bolgeler/lanternrest), [Tallow Market](/bolgeler/tallow-market), [The Weeping Cistern](/bolgeler/weeping-cistern), [The Silent Belfry](/bolgeler/silent-belfry) |
 
 The flooded cathedral where your journey begins. Mind the drops clinging to the ceiling; they fall as you pass beneath. Its doors lead down into everything else.

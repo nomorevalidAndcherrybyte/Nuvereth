@@ -2,6 +2,7 @@
 sidebar_position: 5
 title: "The Silent Belfry"
 description: "钟忘记了自己声音的钟楼。"
+image: /img/og/silent-belfry.jpg
 ---
 
 # The Silent Belfry
@@ -14,7 +15,7 @@ description: "钟忘记了自己声音的钟楼。"
 | --- | --- |
 | **房间** | 9 |
 | **Altar** | 2 |
-| **守护者** | [The Bellwarden](/dusmanlar/bekciler#the-bellwarden) |
+| **守护者** | [The Bellwarden](/dusmanlar/bekciler/the-bellwarden) |
 | **相连区域** | [The Drowned Nave](/bolgeler/drowned-nave) |
 
 绳索大厅、破碎的地板，还有不肯鸣响的钟。只有坠落的火焰能唤醒它们。外侧走廊上寒风刺骨，等风停了再走。三口钟唱着同一首歌；石头记得顺序。

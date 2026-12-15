@@ -2,17 +2,20 @@
 sidebar_position: 2
 title: Lanternrest
 description: Birkaç lambanın hâlâ yandığı son aydınlık sokaklar.
+image: /img/og/lanternrest.jpg
 ---
 
 # Lanternrest
 
 > _The last lit streets._ Son aydınlık sokaklar.
 
+![Lanternrest](/img/ekran/lanternrest.webp)
+
 | Özellik | Bilgi |
 | --- | --- |
 | **Oda** | 6 |
 | **Altar** | 2 |
-| **Bekçi** | [The Lamplighter](/dusmanlar/bekciler#the-lamplighter) |
+| **Bekçi** | [The Lamplighter](/dusmanlar/bekciler/the-lamplighter) |
 | **Önemli** | [Sealwright](/karakterler/sealwright)'ın tezgâhı |
 | **Bağlantılar** | [The Drowned Nave](/bolgeler/drowned-nave) |
 

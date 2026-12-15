@@ -2,6 +2,7 @@
 sidebar_position: 1
 title: "The Drowned Nave"
 description: "每段旅程开始的地方，一座被淹没的大教堂。"
+image: /img/og/drowned-nave.jpg
 ---
 
 # The Drowned Nave
@@ -15,7 +16,7 @@ description: "每段旅程开始的地方，一座被淹没的大教堂。"
 | **房间** | 16 |
 | **Altar** | 4 |
 | **Vigil Flame** | 3 |
-| **守护者** | [The Chandler](/dusmanlar/bekciler#the-chandler), [The Censer Trio](/dusmanlar/bekciler#the-censer-trio) |
+| **守护者** | [The Chandler](/dusmanlar/bekciler/the-chandler), [The Censer Trio](/dusmanlar/bekciler/the-censer-trio) |
 | **相连区域** | [Lanternrest](/bolgeler/lanternrest), [Tallow Market](/bolgeler/tallow-market), [The Weeping Cistern](/bolgeler/weeping-cistern), [The Silent Belfry](/bolgeler/silent-belfry) |
 
 你旅程开始的地方，一座被淹没的大教堂。小心挂在天花板上的水滴，你从下面经过时它们会落下。它的门通往下方的一切。

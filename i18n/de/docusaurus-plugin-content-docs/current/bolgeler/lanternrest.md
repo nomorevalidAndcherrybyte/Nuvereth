@@ -2,17 +2,20 @@
 sidebar_position: 2
 title: "Lanternrest"
 description: "Die letzten beleuchteten Straßen, in denen noch ein paar Lampen brennen."
+image: /img/og/lanternrest.jpg
 ---
 
 # Lanternrest
 
 > _The last lit streets._ Die letzten beleuchteten Straßen.
 
+![Lanternrest](/img/ekran/lanternrest.webp)
+
 | Eigenschaft | Info |
 | --- | --- |
 | **Räume** | 6 |
 | **Altäre** | 2 |
-| **Hüter** | [The Lamplighter](/dusmanlar/bekciler#the-lamplighter) |
+| **Hüter** | [The Lamplighter](/dusmanlar/bekciler/the-lamplighter) |
 | **Besonderes** | Die Werkbank des Sealwright |
 | **Verbunden mit** | [The Drowned Nave](/bolgeler/drowned-nave) |
 

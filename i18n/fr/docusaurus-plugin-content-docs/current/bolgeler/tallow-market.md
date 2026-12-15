@@ -2,17 +2,20 @@
 sidebar_position: 3
 title: "Tallow Market"
 description: "Le marché silencieux où se vendait la cire."
+image: /img/og/tallow-market.jpg
 ---
 
 # Tallow Market
 
 > _Where the wax is sold._ Là où se vendait la cire.
 
+![Tallow Market](/img/ekran/tallow-market.webp)
+
 | Caractéristique | Infos |
 | --- | --- |
 | **Salles** | 6 |
 | **Altars** | 1 |
-| **Gardien** | [The Waxwright](/dusmanlar/bekciler#the-waxwright) |
+| **Gardien** | [The Waxwright](/dusmanlar/bekciler/the-waxwright) |
 | **Relié à** | [The Drowned Nave](/bolgeler/drowned-nave) |
 
 Étals, cuves de trempage et greniers à mèches, tous devenus silencieux. En son cœur, la porte de la **Foundry** reste scellée de cire durcie jusqu'à ce que tu aies mérité d'entrer.

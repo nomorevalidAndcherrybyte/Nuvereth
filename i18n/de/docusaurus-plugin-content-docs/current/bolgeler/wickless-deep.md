@@ -2,6 +2,7 @@
 sidebar_position: 9
 title: "The Wickless Deep"
 description: "Der Grund von allem, wo die Dochte verbrannten."
+image: /img/og/wickless-deep.jpg
 ---
 
 # The Wickless Deep

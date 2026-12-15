@@ -2,17 +2,20 @@
 sidebar_position: 2
 title: "Lanternrest"
 description: "いくつかのランプがまだ燃えている、最後に灯る街並み。"
+image: /img/og/lanternrest.jpg
 ---
 
 # Lanternrest
 
 > _The last lit streets._ 最後に灯る街並み。
 
+![Lanternrest](/img/ekran/lanternrest.webp)
+
 | 項目 | 内容 |
 | --- | --- |
 | **部屋** | 6 |
 | **Altar** | 2 |
-| **番人** | [The Lamplighter](/dusmanlar/bekciler#the-lamplighter) |
+| **番人** | [The Lamplighter](/dusmanlar/bekciler/the-lamplighter) |
 | **注目** | Sealwright の作業台 |
 | **つながる地域** | [The Drowned Nave](/bolgeler/drowned-nave) |
 

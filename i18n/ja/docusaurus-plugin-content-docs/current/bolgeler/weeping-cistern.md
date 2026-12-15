@@ -2,6 +2,7 @@
 sidebar_position: 4
 title: "The Weeping Cistern"
 description: "長い排水路と広大な貯水槽。大聖堂が泣く場所。"
+image: /img/og/weeping-cistern.jpg
 ---
 
 # The Weeping Cistern
@@ -14,7 +15,7 @@ description: "長い排水路と広大な貯水槽。大聖堂が泣く場所。
 | --- | --- |
 | **部屋** | 8 |
 | **Altar** | 2 |
-| **番人** | [The Mourner](/dusmanlar/bekciler#the-mourner) |
+| **番人** | [The Mourner](/dusmanlar/bekciler/the-mourner) |
 | **つながる地域** | [The Drowned Nave](/bolgeler/drowned-nave), [Bellfounder's Hall](/bolgeler/bellfounders-hall) |
 
 長い排水路、広大な貯水槽、そして一定のリズムで涙を落とす天井。水の下で何かが待っています。バルブは打つと回り、水門はあなたが思う以上のものをせき止めています。

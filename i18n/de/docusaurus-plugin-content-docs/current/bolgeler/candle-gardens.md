@@ -2,6 +2,7 @@
 sidebar_position: 7
 title: "The Candle Gardens"
 description: "Ein mondbeschienener Garten, in dem das Wachs wild wächst."
+image: /img/og/candle-gardens.jpg
 ---
 
 # The Candle Gardens
@@ -14,7 +15,7 @@ description: "Ein mondbeschienener Garten, in dem das Wachs wild wächst."
 | --- | --- |
 | **Räume** | 9 |
 | **Altäre** | 2 |
-| **Hüter** | [The Wickmother](/dusmanlar/bekciler#the-wickmother) |
+| **Hüter** | [The Wickmother](/dusmanlar/bekciler/the-wickmother) |
 | **Verbunden mit** | [Bellfounder's Hall](/bolgeler/bellfounders-hall), [The Unlit Archive](/bolgeler/unlit-archive) |
 
 Ein mondbeschienener Garten aus Kerzen. Wachsknospen öffnen sich einem Flare, breite Blätter sinken unter deinem Gewicht und schwere Wachsbirnen lassen sich herunterschlagen und erklimmen. Hinter der Hecke schläft etwas Gewaltiges.

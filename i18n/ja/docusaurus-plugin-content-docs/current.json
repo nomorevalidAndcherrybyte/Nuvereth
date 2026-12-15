@@ -64,5 +64,9 @@
   },
   "sidebar.wikiSidebar.category.Katkı.link.generated-index.description": {
     "message": "Wiki に協力する方法。"
+  },
+  "sidebar.wikiSidebar.category.Bekçiler": {
+    "message": "番人たち",
+    "description": "The label for category Bekçiler in sidebar wikiSidebar"
   }
 }

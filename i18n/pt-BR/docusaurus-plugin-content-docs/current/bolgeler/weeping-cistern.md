@@ -2,6 +2,7 @@
 sidebar_position: 4
 title: "The Weeping Cistern"
 description: "Longos drenos e um vasto reservatório onde a catedral chora."
+image: /img/og/weeping-cistern.jpg
 ---
 
 # The Weeping Cistern
@@ -14,7 +15,7 @@ description: "Longos drenos e um vasto reservatório onde a catedral chora."
 | --- | --- |
 | **Salas** | 8 |
 | **Altars** | 2 |
-| **Guardião** | [The Mourner](/dusmanlar/bekciler#the-mourner) |
+| **Guardião** | [The Mourner](/dusmanlar/bekciler/the-mourner) |
 | **Liga-se a** | [The Drowned Nave](/bolgeler/drowned-nave), [Bellfounder's Hall](/bolgeler/bellfounders-hall) |
 
 Longos drenos, um vasto reservatório e tetos que choram em ritmo. Algo espera debaixo d'água. As válvulas giram quando golpeadas, e uma comporta segura mais do que você imagina.

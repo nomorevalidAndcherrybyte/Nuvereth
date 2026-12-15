@@ -2,6 +2,7 @@
 sidebar_position: 5
 title: "The Silent Belfry"
 description: "The bell tower where the bells forgot their voice."
+image: /img/og/silent-belfry.jpg
 ---
 
 # The Silent Belfry
@@ -14,7 +15,7 @@ description: "The bell tower where the bells forgot their voice."
 | --- | --- |
 | **Rooms** | 9 |
 | **Altars** | 2 |
-| **Keeper** | [The Bellwarden](/dusmanlar/bekciler#the-bellwarden) |
+| **Keeper** | [The Bellwarden](/dusmanlar/bekciler/the-bellwarden) |
 | **Connects to** | [The Drowned Nave](/bolgeler/drowned-nave) |
 
 Rope halls, broken floors and bells that will not ring. Only a fall of fire wakes them. Up on the outer walk the wind bites, so wait for the lull. Three bells sing one song; the stone remembers the order.

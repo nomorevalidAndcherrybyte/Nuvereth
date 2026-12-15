@@ -2,6 +2,7 @@
 sidebar_position: 1
 title: "The Drowned Nave"
 description: "La cattedrale allagata dove comincia ogni viaggio."
+image: /img/og/drowned-nave.jpg
 ---
 
 # The Drowned Nave
@@ -15,7 +16,7 @@ description: "La cattedrale allagata dove comincia ogni viaggio."
 | **Stanze** | 16 |
 | **Altar** | 4 |
 | **Vigil Flame** | 3 |
-| **Custode** | [The Chandler](/dusmanlar/bekciler#the-chandler), [The Censer Trio](/dusmanlar/bekciler#the-censer-trio) |
+| **Custode** | [The Chandler](/dusmanlar/bekciler/the-chandler), [The Censer Trio](/dusmanlar/bekciler/the-censer-trio) |
 | **Collegata a** | [Lanternrest](/bolgeler/lanternrest), [Tallow Market](/bolgeler/tallow-market), [The Weeping Cistern](/bolgeler/weeping-cistern), [The Silent Belfry](/bolgeler/silent-belfry) |
 
 La cattedrale allagata dove inizia il tuo viaggio. Attento alle gocce aggrappate al soffitto: cadono quando ci passi sotto. Le sue porte portano giù verso tutto il resto.

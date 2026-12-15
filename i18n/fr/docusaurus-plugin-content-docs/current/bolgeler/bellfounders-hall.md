@@ -2,17 +2,20 @@
 sidebar_position: 6
 title: "Bellfounder's Hall"
 description: "La forge sous les tours, qui gronde encore."
+image: /img/og/bellfounders-hall.jpg
 ---
 
 # Bellfounder's Hall
 
 > _Where the bells were born._ Là où naquirent les cloches.
 
+![Bellfounder's Hall](/img/ekran/bellfounders-hall.webp)
+
 | Caractéristique | Infos |
 | --- | --- |
 | **Salles** | 9 |
 | **Altars** | 2 |
-| **Gardien** | [The Bellfounder](/dusmanlar/bekciler#the-bellfounder) |
+| **Gardien** | [The Bellfounder](/dusmanlar/bekciler/the-bellfounder) |
 | **Relié à** | [The Weeping Cistern](/bolgeler/weeping-cistern), [The Candle Gardens](/bolgeler/candle-gardens) |
 
 La forge sous les tours, qui gronde encore. Fosses à scories, poches de coulée sur un rail de grue, chaînes de trempe et moules qui ne sont pas tous vides.

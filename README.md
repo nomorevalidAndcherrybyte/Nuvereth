@@ -57,3 +57,21 @@ Node.js 20 veya üzeri gerekir.
 npm install
 npm start
 ```
+
+## Güncellemeler (yama notları)
+
+Yeni bir yama notu için `guncellemeler/` klasörüne `YYYY-AA-GG-kisa-ad.md` adında bir dosya ekle
+(örnek: `guncellemeler/2026-12-15-wiki-acildi.md`). Diğer dillerdeki karşılıkları
+`i18n/<dil>/docusaurus-plugin-content-blog/` altına aynı adla konur. Bir dilde karşılığı yoksa o dilde Türkçesi görünür.
+
+## Spoiler perdesi
+
+Sürpriz bilgileri bulanık bir kutuya koymak için:
+
+```md
+:::spoiler[Son bekçi]
+Gizli içerik burada.
+:::
+```
+
+Kutu tıklanınca açılır; kapalıyken ekran okuyucular ve klavye içeriğe girmez.

@@ -2,6 +2,7 @@
 sidebar_position: 1
 title: "The Drowned Nave"
 description: "すべての旅が始まる、水に沈んだ大聖堂。"
+image: /img/og/drowned-nave.jpg
 ---
 
 # The Drowned Nave
@@ -15,7 +16,7 @@ description: "すべての旅が始まる、水に沈んだ大聖堂。"
 | **部屋** | 16 |
 | **Altar** | 4 |
 | **Vigil Flame** | 3 |
-| **番人** | [The Chandler](/dusmanlar/bekciler#the-chandler), [The Censer Trio](/dusmanlar/bekciler#the-censer-trio) |
+| **番人** | [The Chandler](/dusmanlar/bekciler/the-chandler), [The Censer Trio](/dusmanlar/bekciler/the-censer-trio) |
 | **つながる地域** | [Lanternrest](/bolgeler/lanternrest), [Tallow Market](/bolgeler/tallow-market), [The Weeping Cistern](/bolgeler/weeping-cistern), [The Silent Belfry](/bolgeler/silent-belfry) |
 
 旅が始まる、水に沈んだ大聖堂。天井にしがみつく雫に注意。下を通ると落ちてきます。ここの扉は、ほかのすべての場所へと下ってゆきます。

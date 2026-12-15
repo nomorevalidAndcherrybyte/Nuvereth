@@ -2,6 +2,7 @@
 sidebar_position: 7
 title: The Candle Gardens
 description: Mumların yabani büyüdüğü ay ışıklı bahçeler.
+image: /img/og/candle-gardens.jpg
 ---
 
 # The Candle Gardens
@@ -14,7 +15,7 @@ description: Mumların yabani büyüdüğü ay ışıklı bahçeler.
 | --- | --- |
 | **Oda** | 9 |
 | **Altar** | 2 |
-| **Bekçi** | [The Wickmother](/dusmanlar/bekciler#the-wickmother) |
+| **Bekçi** | [The Wickmother](/dusmanlar/bekciler/the-wickmother) |
 | **Bağlantılar** | [Bellfounder's Hall](/bolgeler/bellfounders-hall), [The Unlit Archive](/bolgeler/unlit-archive) |
 
 Ay ışıklı bir mum bahçesi. Mum tomurcukları bir Flare'e açılır, geniş yapraklar ağırlığının altında batar, ağır mum armutları düşürülüp üzerlerine tırmanılabilir. Çitin ötesinde devasa bir şey uyuyor.

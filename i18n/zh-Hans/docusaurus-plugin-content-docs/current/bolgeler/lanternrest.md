@@ -2,17 +2,20 @@
 sidebar_position: 2
 title: "Lanternrest"
 description: "最后亮着灯的街道，还有几盏灯在燃烧。"
+image: /img/og/lanternrest.jpg
 ---
 
 # Lanternrest
 
 > _The last lit streets._ 最后亮着灯的街道。
 
+![Lanternrest](/img/ekran/lanternrest.webp)
+
 | 项目 | 内容 |
 | --- | --- |
 | **房间** | 6 |
 | **Altar** | 2 |
-| **守护者** | [The Lamplighter](/dusmanlar/bekciler#the-lamplighter) |
+| **守护者** | [The Lamplighter](/dusmanlar/bekciler/the-lamplighter) |
 | **特别之处** | Sealwright 工作台 |
 | **相连区域** | [The Drowned Nave](/bolgeler/drowned-nave) |
 

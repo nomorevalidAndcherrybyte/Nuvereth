@@ -2,6 +2,7 @@
 sidebar_position: 9
 title: "The Wickless Deep"
 description: "El fondo de todo, donde se consumieron las mechas."
+image: /img/og/wickless-deep.jpg
 ---
 
 # The Wickless Deep

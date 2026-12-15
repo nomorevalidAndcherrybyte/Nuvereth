@@ -2,6 +2,7 @@
 sidebar_position: 5
 title: "The Silent Belfry"
 description: "A torre onde os sinos esqueceram a própria voz."
+image: /img/og/silent-belfry.jpg
 ---
 
 # The Silent Belfry
@@ -14,7 +15,7 @@ description: "A torre onde os sinos esqueceram a própria voz."
 | --- | --- |
 | **Salas** | 9 |
 | **Altars** | 2 |
-| **Guardião** | [The Bellwarden](/dusmanlar/bekciler#the-bellwarden) |
+| **Guardião** | [The Bellwarden](/dusmanlar/bekciler/the-bellwarden) |
 | **Liga-se a** | [The Drowned Nave](/bolgeler/drowned-nave) |
 
 Salões de cordas, pisos quebrados e sinos que não querem tocar. Só uma queda de fogo os desperta. Lá em cima, na passarela externa, o vento morde; espere a calmaria. Três sinos cantam uma só canção; a pedra lembra a ordem.

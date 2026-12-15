@@ -2,17 +2,20 @@
 sidebar_position: 6
 title: "Bellfounder's Hall"
 description: "The forge beneath the towers, still roaring."
+image: /img/og/bellfounders-hall.jpg
 ---
 
 # Bellfounder's Hall
 
 > _Where the bells were born._
 
+![Bellfounder's Hall](/img/ekran/bellfounders-hall.webp)
+
 | Property | Info |
 | --- | --- |
 | **Rooms** | 9 |
 | **Altars** | 2 |
-| **Keeper** | [The Bellfounder](/dusmanlar/bekciler#the-bellfounder) |
+| **Keeper** | [The Bellfounder](/dusmanlar/bekciler/the-bellfounder) |
 | **Connects to** | [The Weeping Cistern](/bolgeler/weeping-cistern), [The Candle Gardens](/bolgeler/candle-gardens) |
 
 The forge beneath the towers, still roaring. Slag pits, ladles riding a crane rail, quench chains and moulds that are not all empty.

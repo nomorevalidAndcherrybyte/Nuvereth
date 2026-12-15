@@ -2,6 +2,7 @@
 sidebar_position: 9
 title: "The Wickless Deep"
 description: "すべての底。芯が燃え尽きた場所。"
+image: /img/og/wickless-deep.jpg
 ---
 
 # The Wickless Deep

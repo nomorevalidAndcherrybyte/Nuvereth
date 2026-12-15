@@ -1,0 +1,14 @@
+{
+  "title": {
+    "message": "アップデート",
+    "description": "The title for the blog used in SEO"
+  },
+  "description": {
+    "message": "Nuvereth のアップデート情報と Wiki のお知らせ。",
+    "description": "The description for the blog used in SEO"
+  },
+  "sidebar.title": {
+    "message": "最新のアップデート",
+    "description": "The label for the left sidebar"
+  }
+}

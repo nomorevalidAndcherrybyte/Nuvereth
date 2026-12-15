@@ -2,6 +2,7 @@
 sidebar_position: 5
 title: The Silent Belfry
 description: Çanların sesini unuttuğu çan kulesi.
+image: /img/og/silent-belfry.jpg
 ---
 
 # The Silent Belfry
@@ -14,7 +15,7 @@ description: Çanların sesini unuttuğu çan kulesi.
 | --- | --- |
 | **Oda** | 9 |
 | **Altar** | 2 |
-| **Bekçi** | [The Bellwarden](/dusmanlar/bekciler#the-bellwarden) |
+| **Bekçi** | [The Bellwarden](/dusmanlar/bekciler/the-bellwarden) |
 | **Bağlantılar** | [The Drowned Nave](/bolgeler/drowned-nave) (Bell Tower) |
 
 Halat salonları, kırık zeminler ve çalmayan çanlar. Onları yalnızca bir ateş düşüşü uyandırır. Dışarıdaki yürüyüş yolunda rüzgâr ısırır, o yüzden durgunluğu bekle. Üç çan tek bir şarkı söyler; taş sırayı hatırlar.

@@ -2,6 +2,7 @@
 sidebar_position: 5
 title: "The Silent Belfry"
 description: "Der Glockenturm, in dem die Glocken ihre Stimme vergaßen."
+image: /img/og/silent-belfry.jpg
 ---
 
 # The Silent Belfry
@@ -14,7 +15,7 @@ description: "Der Glockenturm, in dem die Glocken ihre Stimme vergaßen."
 | --- | --- |
 | **Räume** | 9 |
 | **Altäre** | 2 |
-| **Hüter** | [The Bellwarden](/dusmanlar/bekciler#the-bellwarden) |
+| **Hüter** | [The Bellwarden](/dusmanlar/bekciler/the-bellwarden) |
 | **Verbunden mit** | [The Drowned Nave](/bolgeler/drowned-nave) |
 
 Seilhallen, eingebrochene Böden und Glocken, die nicht läuten wollen. Nur ein Fall von Feuer weckt sie. Oben auf dem äußeren Gang beißt der Wind, also warte auf die Flaute. Drei Glocken singen ein Lied; der Stein kennt die Reihenfolge.

@@ -2,6 +2,7 @@
 sidebar_position: 8
 title: "The Unlit Archive"
 description: "一座没有光的图书馆，禁止光明之处。"
+image: /img/og/unlit-archive.jpg
 ---
 
 # The Unlit Archive
@@ -14,7 +15,7 @@ description: "一座没有光的图书馆，禁止光明之处。"
 | --- | --- |
 | **房间** | 9 |
 | **Altar** | 2 |
-| **守护者** | [The Archivist](/dusmanlar/bekciler#the-archivist) |
+| **守护者** | [The Archivist](/dusmanlar/bekciler/the-archivist) |
 | **相连区域** | [The Candle Gardens](/bolgeler/candle-gardens), [The Wickless Deep](/bolgeler/wickless-deep) |
 
 一座没有光的图书馆。你的火焰靠近时，书页会苏醒；移动梯被击中时会沿着轨道滑动；巨大的书只有在摊开时才会让你通过。

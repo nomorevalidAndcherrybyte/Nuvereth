@@ -147,6 +147,9 @@ export function NvHero() {
           <Link className={clsx('nv-btn', styles.btn, styles.btnGhost)} to="/bolgeler">
             {t.ctaMap}
           </Link>
+          <Link className={clsx('nv-btn', styles.btn, styles.btnGhost)} href={STEAM_URL}>
+            {t.ctaSteam}
+          </Link>
         </div>
       </div>
     </section>
@@ -156,6 +159,8 @@ export function NvHero() {
 /* ------------------------------------------------------------------ */
 /* İstatistik şeridi: sayılar görünür olunca sıfırdan sayar              */
 /* ------------------------------------------------------------------ */
+
+const STEAM_URL = 'https://store.steampowered.com/app/5829510/Nuvereth';
 
 const STAT_VALUES = [9, 81, 19, 10, 8, 9];
 

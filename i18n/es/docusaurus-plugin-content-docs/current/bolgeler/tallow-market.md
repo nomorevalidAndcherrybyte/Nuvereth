@@ -2,17 +2,20 @@
 sidebar_position: 3
 title: "Tallow Market"
 description: "El mercado enmudecido donde se vendía la cera."
+image: /img/og/tallow-market.jpg
 ---
 
 # Tallow Market
 
 > _Where the wax is sold._ Donde se vendía la cera.
 
+![Tallow Market](/img/ekran/tallow-market.webp)
+
 | Característica | Datos |
 | --- | --- |
 | **Salas** | 6 |
 | **Altars** | 1 |
-| **Guardián** | [The Waxwright](/dusmanlar/bekciler#the-waxwright) |
+| **Guardián** | [The Waxwright](/dusmanlar/bekciler/the-waxwright) |
 | **Conecta con** | [The Drowned Nave](/bolgeler/drowned-nave) |
 
 Puestos, tinas de inmersión y desvanes de mechas, todo enmudecido. En su corazón, la puerta de la **Foundry** sigue sellada con cera endurecida hasta que te hayas ganado el paso.

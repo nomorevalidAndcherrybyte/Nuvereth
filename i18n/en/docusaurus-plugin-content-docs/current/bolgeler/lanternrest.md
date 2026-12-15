@@ -2,17 +2,20 @@
 sidebar_position: 2
 title: "Lanternrest"
 description: "The last lit streets, where a few lamps still burn."
+image: /img/og/lanternrest.jpg
 ---
 
 # Lanternrest
 
 > _The last lit streets._
 
+![Lanternrest](/img/ekran/lanternrest.webp)
+
 | Property | Info |
 | --- | --- |
 | **Rooms** | 6 |
 | **Altars** | 2 |
-| **Keeper** | [The Lamplighter](/dusmanlar/bekciler#the-lamplighter) |
+| **Keeper** | [The Lamplighter](/dusmanlar/bekciler/the-lamplighter) |
 | **Notable** | The Sealwright's bench |
 | **Connects to** | [The Drowned Nave](/bolgeler/drowned-nave) |
 

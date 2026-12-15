@@ -2,6 +2,7 @@
 sidebar_position: 1
 title: "The Drowned Nave"
 description: "Die überflutete Kathedrale, in der jede Reise beginnt."
+image: /img/og/drowned-nave.jpg
 ---
 
 # The Drowned Nave
@@ -15,7 +16,7 @@ description: "Die überflutete Kathedrale, in der jede Reise beginnt."
 | **Räume** | 16 |
 | **Altäre** | 4 |
 | **Vigil Flame** | 3 |
-| **Hüter** | [The Chandler](/dusmanlar/bekciler#the-chandler), [The Censer Trio](/dusmanlar/bekciler#the-censer-trio) |
+| **Hüter** | [The Chandler](/dusmanlar/bekciler/the-chandler), [The Censer Trio](/dusmanlar/bekciler/the-censer-trio) |
 | **Verbunden mit** | [Lanternrest](/bolgeler/lanternrest), [Tallow Market](/bolgeler/tallow-market), [The Weeping Cistern](/bolgeler/weeping-cistern), [The Silent Belfry](/bolgeler/silent-belfry) |
 
 Die überflutete Kathedrale, in der deine Reise beginnt. Achte auf die Tropfen, die an der Decke hängen; sie fallen, wenn du darunter hindurchgehst. Ihre Türen führen hinab zu allem anderen.

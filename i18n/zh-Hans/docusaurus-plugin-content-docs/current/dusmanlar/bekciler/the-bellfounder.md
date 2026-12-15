@@ -1,0 +1,43 @@
+---
+sidebar_position: 7
+title: "The Bellfounder"
+description: "铸造沉默之钟者。Bellfounder's Hall 的守护者。"
+image: /img/og/the-bellfounder.jpg
+---
+
+# The Bellfounder
+
+> _Who Cast the Silent Bells_ · 铸造沉默之钟者
+
+![The Bellfounder](/img/bekci/the-bellfounder.webp)
+
+| 项目 | 内容 |
+| --- | --- |
+| **区域** | [Bellfounder's Hall](/bolgeler/bellfounders-hall) |
+| **房间** | The Founder's Heart |
+| **生命值** | 64 |
+| **护甲** | 有，被击中不会硬直 |
+
+## 攻击
+
+- **锤击:** 挥下巨锤，火舌沿地面向两侧接连奔涌。跳过去。
+- **长勺挥击:** 你靠近时，他会在身前浇出一道弧形青铜；地上留下燃烧几秒的熔池。
+- **添火:** 他不时走到中央的熔炉，烧得通红。通红时速度快，你的刀刃只有一半伤害。
+
+## 后半段
+
+_生命值降到一半后_
+
+锤击之后会再来第二道波。地面轮流从一侧被淹没，天花板上的坩埚朝你倾倒。
+
+## 攻略
+
+- 锁链会为他淬火。
+- 他通红时拉动水链：水浇到他身上，身体会裂开，他会踉跄，并在一段时间内受到双倍伤害。
+- 水链也能让被淹没的地面结壳。
+
+## 奖励
+
+Founder's Mark（下一个区域的钥匙）和封印 [Annealed Heart](/esyalar/wax-sealler)。
+
+[← 全部守护者](/dusmanlar/bekciler)

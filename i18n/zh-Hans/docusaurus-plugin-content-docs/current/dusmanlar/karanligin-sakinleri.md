@@ -34,6 +34,8 @@ description: 你会在 Nuvereth 中遇到的普通敌人。
 
 ## Censer Bearer
 
+![Censer Bearer](/img/dusman/censer-bearer.webp)
+
 保持距离，让房间充满烟雾。从远处攻击它，比如用 [Ember Shot](/mekanikler/buyuler#ember-shot)。
 
 ## Gloam Wisp
@@ -42,9 +44,13 @@ description: 你会在 Nuvereth 中遇到的普通敌人。
 
 ## Brine Leech
 
+![Brine Leech](/img/dusman/brine-leech.webp)
+
 藏在水下。它跃起之前会冒泡，留意观察。
 
 ## Ropewalker
+
+![Ropewalker](/img/dusman/ropewalker.webp)
 
 倒挂在钟绳上，落到从下面经过的人身上。
 

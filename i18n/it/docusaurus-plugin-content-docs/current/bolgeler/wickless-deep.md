@@ -2,6 +2,7 @@
 sidebar_position: 9
 title: "The Wickless Deep"
 description: "Il fondo di ogni cosa, dove gli stoppini si consumarono."
+image: /img/og/wickless-deep.jpg
 ---
 
 # The Wickless Deep

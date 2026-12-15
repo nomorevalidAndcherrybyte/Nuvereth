@@ -2,17 +2,20 @@
 sidebar_position: 6
 title: "Bellfounder's Hall"
 description: "塔の下で今も轟く鍛冶場。"
+image: /img/og/bellfounders-hall.jpg
 ---
 
 # Bellfounder's Hall
 
 > _Where the bells were born._ 鐘が生まれた場所。
 
+![Bellfounder's Hall](/img/ekran/bellfounders-hall.webp)
+
 | 項目 | 内容 |
 | --- | --- |
 | **部屋** | 9 |
 | **Altar** | 2 |
-| **番人** | [The Bellfounder](/dusmanlar/bekciler#the-bellfounder) |
+| **番人** | [The Bellfounder](/dusmanlar/bekciler/the-bellfounder) |
 | **つながる地域** | [The Weeping Cistern](/bolgeler/weeping-cistern), [The Candle Gardens](/bolgeler/candle-gardens) |
 
 塔の下で今も轟く鍛冶場。鉱滓の穴、クレーンのレールを進む取鍋、焼き入れの鎖、そして中身がすべて空とは限らない鋳型。

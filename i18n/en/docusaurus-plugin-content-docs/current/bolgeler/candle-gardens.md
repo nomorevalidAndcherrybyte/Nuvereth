@@ -2,6 +2,7 @@
 sidebar_position: 7
 title: "The Candle Gardens"
 description: "A moonlit garden where the wax grows wild."
+image: /img/og/candle-gardens.jpg
 ---
 
 # The Candle Gardens
@@ -14,7 +15,7 @@ description: "A moonlit garden where the wax grows wild."
 | --- | --- |
 | **Rooms** | 9 |
 | **Altars** | 2 |
-| **Keeper** | [The Wickmother](/dusmanlar/bekciler#the-wickmother) |
+| **Keeper** | [The Wickmother](/dusmanlar/bekciler/the-wickmother) |
 | **Connects to** | [Bellfounder's Hall](/bolgeler/bellfounders-hall), [The Unlit Archive](/bolgeler/unlit-archive) |
 
 A moonlit garden of candles. Wax buds open to a Flare, broad pads sink beneath your weight, and heavy wax pears can be knocked down and climbed. Beyond the hedge, something vast is sleeping.

@@ -34,6 +34,8 @@ Tavandaki bir mum damlası. Altından geçerken düşer ve peşinden sürünür.
 
 ## Censer Bearer
 
+![Censer Bearer](/img/dusman/censer-bearer.webp)
+
 Mesafesini korur ve odayı dumanla doldurur. Ona uzaktan vur, örneğin [Ember Shot](/mekanikler/buyuler#ember-shot) ile.
 
 ## Gloam Wisp
@@ -42,9 +44,13 @@ Karanlığın kendisinden yapılmış. Işığına dayanamaz; yaklaştığında 
 
 ## Brine Leech
 
+![Brine Leech](/img/dusman/brine-leech.webp)
+
 Suyun altında saklanır. Sıçramadan önce kabarcıklara dikkat et.
 
 ## Ropewalker
+
+![Ropewalker](/img/dusman/ropewalker.webp)
 
 Çan halatlarından baş aşağı sarkar ve altından kim geçerse üzerine düşer.
 

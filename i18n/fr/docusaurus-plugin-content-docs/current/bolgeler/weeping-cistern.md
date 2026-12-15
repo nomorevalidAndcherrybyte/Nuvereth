@@ -2,6 +2,7 @@
 sidebar_position: 4
 title: "The Weeping Cistern"
 description: "De longs égouts et un immense réservoir, là où pleure la cathédrale."
+image: /img/og/weeping-cistern.jpg
 ---
 
 # The Weeping Cistern
@@ -14,7 +15,7 @@ description: "De longs égouts et un immense réservoir, là où pleure la cath�
 | --- | --- |
 | **Salles** | 8 |
 | **Altars** | 2 |
-| **Gardien** | [The Mourner](/dusmanlar/bekciler#the-mourner) |
+| **Gardien** | [The Mourner](/dusmanlar/bekciler/the-mourner) |
 | **Relié à** | [The Drowned Nave](/bolgeler/drowned-nave), [Bellfounder's Hall](/bolgeler/bellfounders-hall) |
 
 De longs égouts, un immense réservoir et des plafonds qui pleurent en rythme. Quelque chose attend sous l'eau. Les vannes tournent quand on les frappe, et une écluse retient plus que tu ne le crois.

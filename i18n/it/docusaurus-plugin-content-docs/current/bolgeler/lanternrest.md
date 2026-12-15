@@ -2,17 +2,20 @@
 sidebar_position: 2
 title: "Lanternrest"
 description: "Le ultime strade illuminate, dove ardono ancora alcune lampade."
+image: /img/og/lanternrest.jpg
 ---
 
 # Lanternrest
 
 > _The last lit streets._ Le ultime strade illuminate.
 
+![Lanternrest](/img/ekran/lanternrest.webp)
+
 | Caratteristica | Info |
 | --- | --- |
 | **Stanze** | 6 |
 | **Altar** | 2 |
-| **Custode** | [The Lamplighter](/dusmanlar/bekciler#the-lamplighter) |
+| **Custode** | [The Lamplighter](/dusmanlar/bekciler/the-lamplighter) |
 | **Da sapere** | Il banco del Sealwright |
 | **Collegata a** | [The Drowned Nave](/bolgeler/drowned-nave) |
 

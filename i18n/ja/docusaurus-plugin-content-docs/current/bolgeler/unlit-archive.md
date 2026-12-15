@@ -2,6 +2,7 @@
 sidebar_position: 8
 title: "The Unlit Archive"
 description: "光が禁じられた、光のない図書館。"
+image: /img/og/unlit-archive.jpg
 ---
 
 # The Unlit Archive
@@ -14,7 +15,7 @@ description: "光が禁じられた、光のない図書館。"
 | --- | --- |
 | **部屋** | 9 |
 | **Altar** | 2 |
-| **番人** | [The Archivist](/dusmanlar/bekciler#the-archivist) |
+| **番人** | [The Archivist](/dusmanlar/bekciler/the-archivist) |
 | **つながる地域** | [The Candle Gardens](/bolgeler/candle-gardens), [The Wickless Deep](/bolgeler/wickless-deep) |
 
 光のない図書館。炎が近づくとページが目を覚まし、移動式のはしごは打つとレールを走り、大きな本は開いている間だけ渡らせてくれます。

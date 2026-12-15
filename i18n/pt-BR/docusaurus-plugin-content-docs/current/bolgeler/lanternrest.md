@@ -2,17 +2,20 @@
 sidebar_position: 2
 title: "Lanternrest"
 description: "As últimas ruas iluminadas, onde algumas lamparinas ainda ardem."
+image: /img/og/lanternrest.jpg
 ---
 
 # Lanternrest
 
 > _The last lit streets._ As últimas ruas iluminadas.
 
+![Lanternrest](/img/ekran/lanternrest.webp)
+
 | Característica | Informação |
 | --- | --- |
 | **Salas** | 6 |
 | **Altars** | 2 |
-| **Guardião** | [The Lamplighter](/dusmanlar/bekciler#the-lamplighter) |
+| **Guardião** | [The Lamplighter](/dusmanlar/bekciler/the-lamplighter) |
 | **Destaque** | A bancada do Sealwright |
 | **Liga-se a** | [The Drowned Nave](/bolgeler/drowned-nave) |
 

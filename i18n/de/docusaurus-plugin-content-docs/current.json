@@ -64,5 +64,9 @@
   },
   "sidebar.wikiSidebar.category.Katkı.link.generated-index.description": {
     "message": "Wie du zum Wiki beitragen kannst."
+  },
+  "sidebar.wikiSidebar.category.Bekçiler": {
+    "message": "Die Hüter",
+    "description": "The label for category Bekçiler in sidebar wikiSidebar"
   }
 }

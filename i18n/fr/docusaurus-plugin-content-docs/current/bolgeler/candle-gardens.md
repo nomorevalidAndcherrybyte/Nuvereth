@@ -2,6 +2,7 @@
 sidebar_position: 7
 title: "The Candle Gardens"
 description: "Un jardin sous la lune où la cire pousse à l'état sauvage."
+image: /img/og/candle-gardens.jpg
 ---
 
 # The Candle Gardens
@@ -14,7 +15,7 @@ description: "Un jardin sous la lune où la cire pousse à l'état sauvage."
 | --- | --- |
 | **Salles** | 9 |
 | **Altars** | 2 |
-| **Gardien** | [The Wickmother](/dusmanlar/bekciler#the-wickmother) |
+| **Gardien** | [The Wickmother](/dusmanlar/bekciler/the-wickmother) |
 | **Relié à** | [Bellfounder's Hall](/bolgeler/bellfounders-hall), [The Unlit Archive](/bolgeler/unlit-archive) |
 
 Un jardin de bougies sous la lune. Les bourgeons de cire s'ouvrent à un Flare, de larges feuilles s'enfoncent sous ton poids et de lourdes poires de cire peuvent être abattues puis escaladées. Derrière la haie, quelque chose d'immense dort.

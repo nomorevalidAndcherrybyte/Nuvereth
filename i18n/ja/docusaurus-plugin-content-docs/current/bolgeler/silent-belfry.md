@@ -2,6 +2,7 @@
 sidebar_position: 5
 title: "The Silent Belfry"
 description: "鐘が声を忘れた鐘楼。"
+image: /img/og/silent-belfry.jpg
 ---
 
 # The Silent Belfry
@@ -14,7 +15,7 @@ description: "鐘が声を忘れた鐘楼。"
 | --- | --- |
 | **部屋** | 9 |
 | **Altar** | 2 |
-| **番人** | [The Bellwarden](/dusmanlar/bekciler#the-bellwarden) |
+| **番人** | [The Bellwarden](/dusmanlar/bekciler/the-bellwarden) |
 | **つながる地域** | [The Drowned Nave](/bolgeler/drowned-nave) |
 
 綱の広間、崩れた床、鳴ろうとしない鐘。鐘を目覚めさせるのは、降りそそぐ炎だけ。外回廊では風が噛みつくので、風がやむのを待ちましょう。3つの鐘はひとつの歌を歌い、石がその順番を覚えています。

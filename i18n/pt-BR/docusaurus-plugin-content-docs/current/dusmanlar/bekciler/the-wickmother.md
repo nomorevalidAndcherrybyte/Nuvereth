@@ -1,0 +1,43 @@
+---
+sidebar_position: 8
+title: "The Wickmother"
+description: "Aquela que cuida dos jardins de velas. O guardião de The Candle Gardens."
+image: /img/og/the-wickmother.jpg
+---
+
+# The Wickmother
+
+> _Who Tends the Candle Gardens_ · Aquela que cuida dos jardins de velas
+
+![The Wickmother](/img/bekci/the-wickmother.webp)
+
+| Característica | Informação |
+| --- | --- |
+| **Região** | [The Candle Gardens](/bolgeler/candle-gardens) |
+| **Sala** | The Wickmother's Bower |
+| **Vida** | 72 |
+
+A coisa enorme que dorme além da sebe em The Candle Gardens.
+
+## Ataques
+
+- **Chicote de pavio:** Ela ergue um braço, uma linha de brasa acende nele e então estala no chão como um chicote. O braço caído no chão queima: pule por cima.
+- **Chuva de botões:** A coroa dela brilha e ela lança botões de cera em arco. Eles deixam poças que queimam por um instante.
+- **Enchente de cera quente:** Primeiro o chão avermelha, depois a cera fervente se espalha das raízes dela. Abra as flores-vela da arena com um Flare ou um golpe e suba nas pétalas.
+
+## Segunda metade
+
+_Quando a vida dele cai pela metade_
+
+Ela arranca as raízes e se arrasta pela arena. A coroa cresce, as chicotadas vêm aos pares, de longe ela lança um braço para puxar você e as enchentes ficam mais frequentes.
+
+## Tática
+
+- O corpo dela é cera grossa e a lâmina faz pouco dano. A verdadeira ferida é o coração de brasa no peito.
+- Quando um chicote ficar cravado no chão, acerte o meio desse braço três vezes: ele se parte, o peito se abre e o coração de brasa sofre muito mais dano por um tempo.
+
+## Recompensa
+
+[Wick Lash](/mekanikler/gucler#wick-lash).
+
+[← Todos os guardiões](/dusmanlar/bekciler)

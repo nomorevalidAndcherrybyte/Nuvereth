@@ -2,6 +2,7 @@
 sidebar_position: 5
 title: "The Silent Belfry"
 description: "Il campanile dove le campane dimenticarono la voce."
+image: /img/og/silent-belfry.jpg
 ---
 
 # The Silent Belfry
@@ -14,7 +15,7 @@ description: "Il campanile dove le campane dimenticarono la voce."
 | --- | --- |
 | **Stanze** | 9 |
 | **Altar** | 2 |
-| **Custode** | [The Bellwarden](/dusmanlar/bekciler#the-bellwarden) |
+| **Custode** | [The Bellwarden](/dusmanlar/bekciler/the-bellwarden) |
 | **Collegata a** | [The Drowned Nave](/bolgeler/drowned-nave) |
 
 Sale delle corde, pavimenti spezzati e campane che non vogliono suonare. Solo una caduta di fuoco le risveglia. Sul camminamento esterno il vento morde: aspetta la calma. Tre campane cantano un solo canto; la pietra ricorda l'ordine.

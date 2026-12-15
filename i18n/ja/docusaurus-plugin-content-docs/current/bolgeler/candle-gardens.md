@@ -2,6 +2,7 @@
 sidebar_position: 7
 title: "The Candle Gardens"
 description: "月明かりに照らされた、蝋が野に茂る庭。"
+image: /img/og/candle-gardens.jpg
 ---
 
 # The Candle Gardens
@@ -14,7 +15,7 @@ description: "月明かりに照らされた、蝋が野に茂る庭。"
 | --- | --- |
 | **部屋** | 9 |
 | **Altar** | 2 |
-| **番人** | [The Wickmother](/dusmanlar/bekciler#the-wickmother) |
+| **番人** | [The Wickmother](/dusmanlar/bekciler/the-wickmother) |
 | **つながる地域** | [Bellfounder's Hall](/bolgeler/bellfounders-hall), [The Unlit Archive](/bolgeler/unlit-archive) |
 
 月明かりに照らされた蝋燭の庭。蝋のつぼみは Flare で開き、大きな葉は体重で沈み、重い蝋の梨は打ち落として登れます。生け垣の向こうでは、何か巨大なものが眠っています。

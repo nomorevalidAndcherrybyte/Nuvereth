@@ -64,5 +64,9 @@
   },
   "sidebar.wikiSidebar.category.Katkı.link.generated-index.description": {
     "message": "Comment contribuer au wiki."
+  },
+  "sidebar.wikiSidebar.category.Bekçiler": {
+    "message": "Les Gardiens",
+    "description": "The label for category Bekçiler in sidebar wikiSidebar"
   }
 }

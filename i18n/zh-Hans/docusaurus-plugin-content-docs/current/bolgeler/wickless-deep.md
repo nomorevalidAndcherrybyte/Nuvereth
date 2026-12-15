@@ -2,6 +2,7 @@
 sidebar_position: 9
 title: "The Wickless Deep"
 description: "万物之底，烛芯燃尽之处。"
+image: /img/og/wickless-deep.jpg
 ---
 
 # The Wickless Deep

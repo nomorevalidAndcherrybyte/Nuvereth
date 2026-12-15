@@ -22,5 +22,13 @@
   },
   "link.item.label.GitHub": {
     "message": "GitHub"
+  },
+  "link.item.label.Güncellemeler": {
+    "message": "Mises à jour",
+    "description": "Güncellemeler"
+  },
+  "link.item.label.Steam": {
+    "message": "Steam",
+    "description": "Steam"
   }
 }

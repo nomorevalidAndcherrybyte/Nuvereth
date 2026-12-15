@@ -64,5 +64,9 @@
   },
   "sidebar.wikiSidebar.category.Katkı.link.generated-index.description": {
     "message": "Como você pode colaborar com a wiki."
+  },
+  "sidebar.wikiSidebar.category.Bekçiler": {
+    "message": "Os Guardiões",
+    "description": "The label for category Bekçiler in sidebar wikiSidebar"
   }
 }

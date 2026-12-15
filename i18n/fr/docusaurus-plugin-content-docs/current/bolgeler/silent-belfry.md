@@ -2,6 +2,7 @@
 sidebar_position: 5
 title: "The Silent Belfry"
 description: "Le clocher où les cloches ont perdu la voix."
+image: /img/og/silent-belfry.jpg
 ---
 
 # The Silent Belfry
@@ -14,7 +15,7 @@ description: "Le clocher où les cloches ont perdu la voix."
 | --- | --- |
 | **Salles** | 9 |
 | **Altars** | 2 |
-| **Gardien** | [The Bellwarden](/dusmanlar/bekciler#the-bellwarden) |
+| **Gardien** | [The Bellwarden](/dusmanlar/bekciler/the-bellwarden) |
 | **Relié à** | [The Drowned Nave](/bolgeler/drowned-nave) |
 
 Salles de cordes, planchers brisés et cloches qui refusent de sonner. Seule une chute de feu les réveille. Sur la coursive extérieure, le vent mord : attends l'accalmie. Trois cloches chantent un seul chant ; la pierre se souvient de l'ordre.

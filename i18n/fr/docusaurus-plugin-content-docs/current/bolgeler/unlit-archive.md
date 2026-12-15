@@ -2,6 +2,7 @@
 sidebar_position: 8
 title: "The Unlit Archive"
 description: "Une bibliothèque sans lumière, là où la lumière est interdite."
+image: /img/og/unlit-archive.jpg
 ---
 
 # The Unlit Archive
@@ -14,7 +15,7 @@ description: "Une bibliothèque sans lumière, là où la lumière est interdite
 | --- | --- |
 | **Salles** | 9 |
 | **Altars** | 2 |
-| **Gardien** | [The Archivist](/dusmanlar/bekciler#the-archivist) |
+| **Gardien** | [The Archivist](/dusmanlar/bekciler/the-archivist) |
 | **Relié à** | [The Candle Gardens](/bolgeler/candle-gardens), [The Wickless Deep](/bolgeler/wickless-deep) |
 
 Une bibliothèque sans lumière. Les pages s'éveillent à l'approche de ta flamme, les échelles roulantes glissent sur leurs rails quand on les frappe, et les grands livres ne te laissent passer que tant qu'ils restent ouverts.

@@ -2,6 +2,7 @@
 sidebar_position: 9
 title: "The Wickless Deep"
 description: "O fundo de tudo, onde os pavios se consumiram."
+image: /img/og/wickless-deep.jpg
 ---
 
 # The Wickless Deep

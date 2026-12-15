@@ -2,6 +2,7 @@
 sidebar_position: 4
 title: "The Weeping Cistern"
 description: "Largos desagües y un inmenso depósito donde llora la catedral."
+image: /img/og/weeping-cistern.jpg
 ---
 
 # The Weeping Cistern
@@ -14,7 +15,7 @@ description: "Largos desagües y un inmenso depósito donde llora la catedral."
 | --- | --- |
 | **Salas** | 8 |
 | **Altars** | 2 |
-| **Guardián** | [The Mourner](/dusmanlar/bekciler#the-mourner) |
+| **Guardián** | [The Mourner](/dusmanlar/bekciler/the-mourner) |
 | **Conecta con** | [The Drowned Nave](/bolgeler/drowned-nave), [Bellfounder's Hall](/bolgeler/bellfounders-hall) |
 
 Largos desagües, un inmenso depósito y techos que lloran con ritmo. Algo espera bajo el agua. Las válvulas giran al golpearlas, y una compuerta contiene más de lo que crees.

@@ -2,6 +2,7 @@
 sidebar_position: 1
 title: "The Drowned Nave"
 description: "La catedral inundada donde empieza todo viaje."
+image: /img/og/drowned-nave.jpg
 ---
 
 # The Drowned Nave
@@ -15,7 +16,7 @@ description: "La catedral inundada donde empieza todo viaje."
 | **Salas** | 16 |
 | **Altars** | 4 |
 | **Vigil Flame** | 3 |
-| **Guardián** | [The Chandler](/dusmanlar/bekciler#the-chandler), [The Censer Trio](/dusmanlar/bekciler#the-censer-trio) |
+| **Guardián** | [The Chandler](/dusmanlar/bekciler/the-chandler), [The Censer Trio](/dusmanlar/bekciler/the-censer-trio) |
 | **Conecta con** | [Lanternrest](/bolgeler/lanternrest), [Tallow Market](/bolgeler/tallow-market), [The Weeping Cistern](/bolgeler/weeping-cistern), [The Silent Belfry](/bolgeler/silent-belfry) |
 
 La catedral inundada donde empieza tu viaje. Ojo con las gotas pegadas al techo: caen cuando pasas por debajo. Sus puertas llevan hacia abajo, a todo lo demás.

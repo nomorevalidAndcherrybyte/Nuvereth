@@ -2,6 +2,7 @@
 sidebar_position: 9
 title: The Wickless Deep
 description: Her şeyin dibi. Fitillerin yanıp bittiği yer.
+image: /img/og/wickless-deep.jpg
 ---
 
 # The Wickless Deep

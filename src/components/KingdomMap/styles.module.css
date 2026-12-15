@@ -1,0 +1,135 @@
+.figure {
+  margin: 1.5rem 0 1rem;
+}
+
+.map {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid rgba(229, 200, 140, 0.18);
+  box-shadow: 0 16px 44px rgba(0, 0, 0, 0.45);
+  background: #0d1218;
+}
+
+.image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.area rect {
+  fill: rgba(229, 200, 140, 0);
+  stroke: transparent;
+  stroke-width: 2;
+  vector-effect: non-scaling-stroke;
+  transition: fill 0.3s, stroke 0.3s;
+  cursor: pointer;
+}
+
+/* Bir bölge seçilince geri kalan harita hafifçe kararır, seçilen bölge parlar */
+.hasActive .area:not(.active) rect {
+  fill: rgba(5, 8, 10, 0.45);
+}
+
+.active rect {
+  fill: rgba(229, 200, 140, 0.16);
+  stroke: #f2de9d;
+  filter: drop-shadow(0 0 10px rgba(255, 196, 110, 0.55));
+}
+
+.area:focus {
+  outline: none;
+}
+
+.area:focus-visible rect {
+  stroke: #fff3d0;
+  stroke-width: 3;
+}
+
+.tip {
+  position: absolute;
+  z-index: 2;
+  transform: translate(4px, calc(-100% - 6px));
+  padding: 0.3rem 0.65rem;
+  border-radius: 8px;
+  background: rgba(11, 16, 16, 0.92);
+  border: 1px solid rgba(229, 200, 140, 0.5);
+  color: #f2de9d;
+  font-size: 0.85rem;
+  font-weight: 600;
+  white-space: nowrap;
+  pointer-events: none;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
+  animation: tipIn 0.25s ease both;
+}
+
+.tip b {
+  margin-right: 0.3rem;
+  color: #e5c88c;
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.legend li {
+  margin: 0;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.3rem 0.8rem 0.3rem 0.35rem;
+  border-radius: 999px;
+  border: 1px solid var(--nv-menu-line);
+  color: var(--nv-menu-soft);
+  font-size: 0.88rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: border-color 0.3s, color 0.3s, background-color 0.3s, transform 0.3s;
+}
+
+.chip:hover,
+.chipOn {
+  border-color: var(--ifm-color-primary);
+  color: var(--nv-menu-strong);
+  background: var(--nv-menu-tile-on);
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+
+.no {
+  display: inline-grid;
+  place-items: center;
+  width: 1.45rem;
+  height: 1.45rem;
+  border-radius: 50%;
+  background: var(--nv-menu-tile-on);
+  color: var(--ifm-color-primary);
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+@keyframes tipIn {
+  from {
+    opacity: 0;
+    transform: translate(4px, calc(-100% - 2px));
+  }
+  to {
+    opacity: 1;
+    transform: translate(4px, calc(-100% - 6px));
+  }
+}

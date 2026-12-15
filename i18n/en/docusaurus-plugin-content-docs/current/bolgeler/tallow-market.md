@@ -2,17 +2,20 @@
 sidebar_position: 3
 title: "Tallow Market"
 description: "The silent market where the wax was sold."
+image: /img/og/tallow-market.jpg
 ---
 
 # Tallow Market
 
 > _Where the wax is sold._
 
+![Tallow Market](/img/ekran/tallow-market.webp)
+
 | Property | Info |
 | --- | --- |
 | **Rooms** | 6 |
 | **Altars** | 1 |
-| **Keeper** | [The Waxwright](/dusmanlar/bekciler#the-waxwright) |
+| **Keeper** | [The Waxwright](/dusmanlar/bekciler/the-waxwright) |
 | **Connects to** | [The Drowned Nave](/bolgeler/drowned-nave) |
 
 Stalls, dipping vats and wick lofts, all gone quiet. At its heart, the **Foundry** door stays sealed with hardened wax until you have earned the way in.

@@ -1,0 +1,14 @@
+{
+  "title": {
+    "message": "Aggiornamenti",
+    "description": "The title for the blog used in SEO"
+  },
+  "description": {
+    "message": "Note di aggiornamento di Nuvereth e annunci della wiki.",
+    "description": "The description for the blog used in SEO"
+  },
+  "sidebar.title": {
+    "message": "Ultimi aggiornamenti",
+    "description": "The label for the left sidebar"
+  }
+}

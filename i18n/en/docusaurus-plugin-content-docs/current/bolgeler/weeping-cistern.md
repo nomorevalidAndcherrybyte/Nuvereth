@@ -2,6 +2,7 @@
 sidebar_position: 4
 title: "The Weeping Cistern"
 description: "Long drains and a vast reservoir where the cathedral weeps."
+image: /img/og/weeping-cistern.jpg
 ---
 
 # The Weeping Cistern
@@ -14,7 +15,7 @@ description: "Long drains and a vast reservoir where the cathedral weeps."
 | --- | --- |
 | **Rooms** | 8 |
 | **Altars** | 2 |
-| **Keeper** | [The Mourner](/dusmanlar/bekciler#the-mourner) |
+| **Keeper** | [The Mourner](/dusmanlar/bekciler/the-mourner) |
 | **Connects to** | [The Drowned Nave](/bolgeler/drowned-nave), [Bellfounder's Hall](/bolgeler/bellfounders-hall) |
 
 Long drains, a vast reservoir and ceilings that weep in rhythm. Something waits under the water. Valves turn when struck, and a sluice gate holds back more than you think.

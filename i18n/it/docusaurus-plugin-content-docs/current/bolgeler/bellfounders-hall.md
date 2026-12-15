@@ -2,17 +2,20 @@
 sidebar_position: 6
 title: "Bellfounder's Hall"
 description: "La fucina sotto le torri, che ruggisce ancora."
+image: /img/og/bellfounders-hall.jpg
 ---
 
 # Bellfounder's Hall
 
 > _Where the bells were born._ Dove nacquero le campane.
 
+![Bellfounder's Hall](/img/ekran/bellfounders-hall.webp)
+
 | Caratteristica | Info |
 | --- | --- |
 | **Stanze** | 9 |
 | **Altar** | 2 |
-| **Custode** | [The Bellfounder](/dusmanlar/bekciler#the-bellfounder) |
+| **Custode** | [The Bellfounder](/dusmanlar/bekciler/the-bellfounder) |
 | **Collegata a** | [The Weeping Cistern](/bolgeler/weeping-cistern), [The Candle Gardens](/bolgeler/candle-gardens) |
 
 La fucina sotto le torri, che ruggisce ancora. Fosse di scorie, siviere su una rotaia da gru, catene di tempra e stampi non tutti vuoti.

@@ -2,6 +2,7 @@
 sidebar_position: 1
 title: The Drowned Nave
 description: Yolculuğun başladığı su basmış katedral.
+image: /img/og/drowned-nave.jpg
 ---
 
 # The Drowned Nave
@@ -15,7 +16,7 @@ description: Yolculuğun başladığı su basmış katedral.
 | **Oda** | 16 |
 | **Altar** | 4 |
 | **Vigil Flame** | 3 |
-| **Bekçi** | [The Chandler](/dusmanlar/bekciler#the-chandler), [The Censer Trio](/dusmanlar/bekciler#the-censer-trio) |
+| **Bekçi** | [The Chandler](/dusmanlar/bekciler/the-chandler), [The Censer Trio](/dusmanlar/bekciler/the-censer-trio) |
 | **Bağlantılar** | [Lanternrest](/bolgeler/lanternrest), [Tallow Market](/bolgeler/tallow-market), [The Weeping Cistern](/bolgeler/weeping-cistern), [The Silent Belfry](/bolgeler/silent-belfry) |
 
 Her yolculuğun başladığı su basmış katedral. Doğuya, [Chandler's Door](/mekanikler/harita-ve-kesif#vigil-flameler-ve-chandlers-door)'a doğru uzanır, sonra koroya ve çan kulesine tırmanır. Kapıları krallığın geri kalanına açılır.

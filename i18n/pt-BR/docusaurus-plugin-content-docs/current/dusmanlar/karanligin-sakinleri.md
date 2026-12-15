@@ -34,6 +34,8 @@ Uma gota de cera no teto. Cai quando você passa e rasteja atrás de você. Olhe
 
 ## Censer Bearer
 
+![Censer Bearer](/img/dusman/censer-bearer.webp)
+
 Mantém distância e enche a sala de fumaça. Acerte-o de longe, por exemplo com um [Ember Shot](/mekanikler/buyuler#ember-shot).
 
 ## Gloam Wisp
@@ -42,9 +44,13 @@ Feito da própria escuridão. Não suporta sua luz; inflame a chama ([Flare](/me
 
 ## Brine Leech
 
+![Brine Leech](/img/dusman/brine-leech.webp)
+
 Esconde-se debaixo d'água. Fique de olho nas bolhas antes do salto.
 
 ## Ropewalker
+
+![Ropewalker](/img/dusman/ropewalker.webp)
 
 Pendura-se de cabeça para baixo nas cordas dos sinos e cai sobre quem passar embaixo.
 

@@ -2,17 +2,20 @@
 sidebar_position: 6
 title: "Bellfounder's Hall"
 description: "A forja sob as torres, ainda rugindo."
+image: /img/og/bellfounders-hall.jpg
 ---
 
 # Bellfounder's Hall
 
 > _Where the bells were born._ Onde os sinos nasceram.
 
+![Bellfounder's Hall](/img/ekran/bellfounders-hall.webp)
+
 | Característica | Informação |
 | --- | --- |
 | **Salas** | 9 |
 | **Altars** | 2 |
-| **Guardião** | [The Bellfounder](/dusmanlar/bekciler#the-bellfounder) |
+| **Guardião** | [The Bellfounder](/dusmanlar/bekciler/the-bellfounder) |
 | **Liga-se a** | [The Weeping Cistern](/bolgeler/weeping-cistern), [The Candle Gardens](/bolgeler/candle-gardens) |
 
 A forja sob as torres, ainda rugindo. Poços de escória, caçambas correndo num trilho de guindaste, correntes de têmpera e moldes que nem todos estão vazios.

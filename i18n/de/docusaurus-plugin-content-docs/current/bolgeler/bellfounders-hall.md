@@ -2,17 +2,20 @@
 sidebar_position: 6
 title: "Bellfounder's Hall"
 description: "Die Schmiede unter den Türmen, die noch immer dröhnt."
+image: /img/og/bellfounders-hall.jpg
 ---
 
 # Bellfounder's Hall
 
 > _Where the bells were born._ Wo die Glocken geboren wurden.
 
+![Bellfounder's Hall](/img/ekran/bellfounders-hall.webp)
+
 | Eigenschaft | Info |
 | --- | --- |
 | **Räume** | 9 |
 | **Altäre** | 2 |
-| **Hüter** | [The Bellfounder](/dusmanlar/bekciler#the-bellfounder) |
+| **Hüter** | [The Bellfounder](/dusmanlar/bekciler/the-bellfounder) |
 | **Verbunden mit** | [The Weeping Cistern](/bolgeler/weeping-cistern), [The Candle Gardens](/bolgeler/candle-gardens) |
 
 Die Schmiede unter den Türmen, die noch immer dröhnt. Schlackegruben, Gießpfannen auf einer Kranschiene, Abschreckketten und Gussformen, die nicht alle leer sind.

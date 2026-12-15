@@ -34,6 +34,8 @@ Una goccia di cera sul soffitto. Cade al tuo passaggio e ti striscia dietro. Gua
 
 ## Censer Bearer
 
+![Censer Bearer](/img/dusman/censer-bearer.webp)
+
 Mantiene le distanze e riempie la stanza di fumo. Colpiscilo da lontano, per esempio con un [Ember Shot](/mekanikler/buyuler#ember-shot).
 
 ## Gloam Wisp
@@ -42,9 +44,13 @@ Fatto del buio stesso. Non sopporta la tua luce; fai divampare la fiamma ([Flare
 
 ## Brine Leech
 
+![Brine Leech](/img/dusman/brine-leech.webp)
+
 Si nasconde sott'acqua. Osserva le bolle prima che balzi.
 
 ## Ropewalker
+
+![Ropewalker](/img/dusman/ropewalker.webp)
 
 Pende a testa in giù dalle corde delle campane e piomba su chiunque passi sotto.
 

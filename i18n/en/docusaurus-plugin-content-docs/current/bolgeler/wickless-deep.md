@@ -2,6 +2,7 @@
 sidebar_position: 9
 title: "The Wickless Deep"
 description: "The bottom of everything, where the wicks burned out."
+image: /img/og/wickless-deep.jpg
 ---
 
 # The Wickless Deep

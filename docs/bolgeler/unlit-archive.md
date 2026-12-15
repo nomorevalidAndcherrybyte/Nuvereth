@@ -2,6 +2,7 @@
 sidebar_position: 8
 title: The Unlit Archive
 description: Işığın yasak olduğu karanlık kütüphane.
+image: /img/og/unlit-archive.jpg
 ---
 
 # The Unlit Archive
@@ -14,7 +15,7 @@ description: Işığın yasak olduğu karanlık kütüphane.
 | --- | --- |
 | **Oda** | 9 |
 | **Altar** | 2 |
-| **Bekçi** | [The Archivist](/dusmanlar/bekciler#the-archivist) |
+| **Bekçi** | [The Archivist](/dusmanlar/bekciler/the-archivist) |
 | **Bağlantılar** | [The Candle Gardens](/bolgeler/candle-gardens), [The Wickless Deep](/bolgeler/wickless-deep) |
 
 Işıksız bir kütüphane. Alevin yaklaştığında sayfalar uyanır, vurulunca yürüyen merdivenler raylarında kayar, büyük kitaplar ise yalnızca açık durdukları sürece üzerlerinden geçmene izin verir.

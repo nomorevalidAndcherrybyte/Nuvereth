@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import {themes as prismThemes} from 'prism-react-renderer';
 
 const REPO_URL = 'https://github.com/nomorevalidAndcherrybyte/Nuvereth';
+const STEAM_URL = 'https://store.steampowered.com/app/5829510/Nuvereth';
 
 // Kendi alan adını bağlarsan SITE_URL ve BASE_PATH değerlerini burada değiştir
 // (örnek: SITE_URL = 'https://wiki.nuvereth.com', BASE_PATH = '/').
@@ -104,7 +105,9 @@ const config = {
       ({
         hashed: true,
         language: searchLanguages,
-        indexBlog: false,
+        indexBlog: true,
+        blogRouteBasePath: 'guncellemeler',
+        blogDir: 'guncellemeler',
         docsRouteBasePath: '/',
         highlightSearchTermsOnTargetPage: true,
         explicitSearchResultPath: true,
@@ -145,8 +148,24 @@ const config = {
           editUrl: `${REPO_URL}/edit/main/`,
           // "Bu sayfayı düzenle" bağlantısı her dilde o dilin dosyasını açar.
           editLocalizedFiles: true,
+          // ":::spoiler[Başlık] ... :::" ile bulanık, tıklayınca açılan spoiler kutusu
+          admonitions: {keywords: ['spoiler'], extendDefaults: true},
         },
-        blog: false,
+        // Güncellemeler: yama notları ve duyurular (guncellemeler/ klasöründe)
+        blog: {
+          path: 'guncellemeler',
+          routeBasePath: 'guncellemeler',
+          blogTitle: 'Güncellemeler',
+          blogDescription: 'Nuvereth yama notları ve wiki duyuruları.',
+          blogSidebarTitle: 'Son güncellemeler',
+          blogSidebarCount: 'ALL',
+          showReadingTime: false,
+          editUrl: `${REPO_URL}/edit/main/`,
+          editLocalizedFiles: true,
+          onInlineAuthors: 'ignore',
+          onUntruncatedBlogPosts: 'ignore',
+          feedOptions: {type: 'all', copyright: `© ${new Date().getFullYear()} Nuvereth`},
+        },
         theme: {
           customCss: './src/css/custom.css',
         },
@@ -179,9 +198,11 @@ const config = {
           {to: '/mekanikler', label: 'Mekanikler', position: 'left'},
           {to: '/dusmanlar', label: 'Düşmanlar', position: 'left'},
           {to: '/rehberler', label: 'Rehberler', position: 'left'},
+          {to: '/guncellemeler', label: 'Güncellemeler', position: 'left'},
           {type: 'search', position: 'right'},
           {type: 'custom-motionToggle', position: 'right'},
           {type: 'localeDropdown', position: 'right'},
+          {href: STEAM_URL, label: 'Steam', position: 'right'},
           {href: REPO_URL, label: 'GitHub', position: 'right'},
         ],
       },
@@ -196,6 +217,8 @@ const config = {
               {label: 'Başlangıç Rehberi', to: '/rehberler/baslangic-rehberi'},
               {label: 'Kontroller', to: '/oyun-hakkinda/kontroller'},
               {label: 'Krallık Haritası', to: '/bolgeler'},
+              {label: 'Güncellemeler', to: '/guncellemeler'},
+              {label: 'Steam', href: STEAM_URL},
             ],
           },
           {

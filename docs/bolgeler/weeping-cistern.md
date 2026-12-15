@@ -2,6 +2,7 @@
 sidebar_position: 4
 title: The Weeping Cistern
 description: Katedralin ağladığı drenajlar ve büyük su deposu.
+image: /img/og/weeping-cistern.jpg
 ---
 
 # The Weeping Cistern
@@ -14,7 +15,7 @@ description: Katedralin ağladığı drenajlar ve büyük su deposu.
 | --- | --- |
 | **Oda** | 8 |
 | **Altar** | 2 |
-| **Bekçi** | [The Mourner](/dusmanlar/bekciler#the-mourner) |
+| **Bekçi** | [The Mourner](/dusmanlar/bekciler/the-mourner) |
 | **Bağlantılar** | [The Drowned Nave](/bolgeler/drowned-nave) (Flooded Aisle), [Bellfounder's Hall](/bolgeler/bellfounders-hall) |
 
 Uzun drenajlar, devasa bir su deposu ve ritimle ağlayan tavanlar. Suyun altında bir şey bekliyor. Vanalar vurulunca döner ve bir savak kapağı düşündüğünden fazlasını tutuyor.

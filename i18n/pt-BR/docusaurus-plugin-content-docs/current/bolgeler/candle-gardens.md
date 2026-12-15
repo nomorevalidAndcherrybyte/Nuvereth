@@ -2,6 +2,7 @@
 sidebar_position: 7
 title: "The Candle Gardens"
 description: "Um jardim ao luar onde a cera cresce selvagem."
+image: /img/og/candle-gardens.jpg
 ---
 
 # The Candle Gardens
@@ -14,7 +15,7 @@ description: "Um jardim ao luar onde a cera cresce selvagem."
 | --- | --- |
 | **Salas** | 9 |
 | **Altars** | 2 |
-| **Guardião** | [The Wickmother](/dusmanlar/bekciler#the-wickmother) |
+| **Guardião** | [The Wickmother](/dusmanlar/bekciler/the-wickmother) |
 | **Liga-se a** | [Bellfounder's Hall](/bolgeler/bellfounders-hall), [The Unlit Archive](/bolgeler/unlit-archive) |
 
 Um jardim de velas ao luar. Botões de cera se abrem a um Flare, folhas largas afundam sob seu peso e pesadas peras de cera podem ser derrubadas e escaladas. Além da sebe, algo enorme está dormindo.

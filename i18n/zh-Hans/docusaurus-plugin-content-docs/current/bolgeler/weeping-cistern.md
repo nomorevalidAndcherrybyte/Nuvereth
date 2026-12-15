@@ -2,6 +2,7 @@
 sidebar_position: 4
 title: "The Weeping Cistern"
 description: "漫长的排水道与巨大的蓄水池，大教堂哭泣之处。"
+image: /img/og/weeping-cistern.jpg
 ---
 
 # The Weeping Cistern
@@ -14,7 +15,7 @@ description: "漫长的排水道与巨大的蓄水池，大教堂哭泣之处。
 | --- | --- |
 | **房间** | 8 |
 | **Altar** | 2 |
-| **守护者** | [The Mourner](/dusmanlar/bekciler#the-mourner) |
+| **守护者** | [The Mourner](/dusmanlar/bekciler/the-mourner) |
 | **相连区域** | [The Drowned Nave](/bolgeler/drowned-nave), [Bellfounder's Hall](/bolgeler/bellfounders-hall) |
 
 漫长的排水道、巨大的蓄水池，还有按节奏落泪的天花板。水下有什么在等待。阀门被击中时会转动，而一道水闸挡住的东西比你想象的多。

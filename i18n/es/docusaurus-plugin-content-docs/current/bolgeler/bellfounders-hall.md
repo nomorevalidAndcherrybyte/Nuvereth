@@ -2,17 +2,20 @@
 sidebar_position: 6
 title: "Bellfounder's Hall"
 description: "La forja bajo las torres, que aún ruge."
+image: /img/og/bellfounders-hall.jpg
 ---
 
 # Bellfounder's Hall
 
 > _Where the bells were born._ Donde nacieron las campanas.
 
+![Bellfounder's Hall](/img/ekran/bellfounders-hall.webp)
+
 | Característica | Datos |
 | --- | --- |
 | **Salas** | 9 |
 | **Altars** | 2 |
-| **Guardián** | [The Bellfounder](/dusmanlar/bekciler#the-bellfounder) |
+| **Guardián** | [The Bellfounder](/dusmanlar/bekciler/the-bellfounder) |
 | **Conecta con** | [The Weeping Cistern](/bolgeler/weeping-cistern), [The Candle Gardens](/bolgeler/candle-gardens) |
 
 La forja bajo las torres, que aún ruge. Fosos de escoria, cucharas de colada sobre un raíl de grúa, cadenas de temple y moldes que no están todos vacíos.

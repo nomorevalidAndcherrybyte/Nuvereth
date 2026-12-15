@@ -2,6 +2,7 @@
 sidebar_position: 7
 title: "The Candle Gardens"
 description: "Un giardino sotto la luna dove la cera cresce selvatica."
+image: /img/og/candle-gardens.jpg
 ---
 
 # The Candle Gardens
@@ -14,7 +15,7 @@ description: "Un giardino sotto la luna dove la cera cresce selvatica."
 | --- | --- |
 | **Stanze** | 9 |
 | **Altar** | 2 |
-| **Custode** | [The Wickmother](/dusmanlar/bekciler#the-wickmother) |
+| **Custode** | [The Wickmother](/dusmanlar/bekciler/the-wickmother) |
 | **Collegata a** | [Bellfounder's Hall](/bolgeler/bellfounders-hall), [The Unlit Archive](/bolgeler/unlit-archive) |
 
 Un giardino di candele sotto la luna. I boccioli di cera si aprono a un Flare, larghe foglie affondano sotto il tuo peso e pesanti pere di cera si possono abbattere e scalare. Oltre la siepe dorme qualcosa di immenso.

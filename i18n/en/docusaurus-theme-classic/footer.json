@@ -1,0 +1,26 @@
+{
+  "link.title.Wiki": {
+    "message": "Wiki"
+  },
+  "link.title.Katkı": {
+    "message": "Contributing"
+  },
+  "link.item.label.Ana Sayfa": {
+    "message": "Home"
+  },
+  "link.item.label.Başlangıç Rehberi": {
+    "message": "Beginner's Guide"
+  },
+  "link.item.label.Kontroller": {
+    "message": "Controls"
+  },
+  "link.item.label.Krallık Haritası": {
+    "message": "Kingdom Map"
+  },
+  "link.item.label.Wikiye Nasıl Katkı Verilir?": {
+    "message": "How to Contribute"
+  },
+  "link.item.label.GitHub": {
+    "message": "GitHub"
+  }
+}

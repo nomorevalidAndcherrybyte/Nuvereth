@@ -37,7 +37,7 @@ const SEARCH_LANGUAGES = {
   it: ['it', 'en'],
   'pt-BR': ['pt', 'en'],
   ja: ['ja', 'en'],
-  'zh-Hans': ['zh', 'en'],
+  'zh-Hans': ['en', 'zh'],
 };
 
 // Ziyaretçinin hareket tercihini sayfa çizilmeden önce uygular (titreme ya da yanıp sönme olmasın).

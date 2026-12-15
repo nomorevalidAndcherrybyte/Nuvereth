@@ -9,7 +9,7 @@ image: /img/og/the-waxwright.jpg
 
 > _Master of the Foundry_ · Maître de la Fonderie
 
-![The Waxwright](/img/bekci/the-waxwright.webp)
+![The Waxwright](/img/bekci/bekci-the-waxwright.webp)
 
 | Caractéristique | Infos |
 | --- | --- |

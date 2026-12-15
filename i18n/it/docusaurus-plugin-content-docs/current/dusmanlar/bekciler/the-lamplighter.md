@@ -9,7 +9,7 @@ image: /img/og/the-lamplighter.jpg
 
 > _Keeper of the Last Light_ · Custode dell'Ultima Luce
 
-![The Lamplighter](/img/bekci/the-lamplighter.webp)
+![The Lamplighter](/img/bekci/bekci-the-lamplighter.webp)
 
 | Caratteristica | Info |
 | --- | --- |

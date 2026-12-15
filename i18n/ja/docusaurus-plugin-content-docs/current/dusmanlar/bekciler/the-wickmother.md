@@ -9,7 +9,7 @@ image: /img/og/the-wickmother.jpg
 
 > _Who Tends the Candle Gardens_ · 燭の庭を守る者
 
-![The Wickmother](/img/bekci/the-wickmother.webp)
+![The Wickmother](/img/bekci/bekci-the-wickmother.webp)
 
 | 項目 | 内容 |
 | --- | --- |

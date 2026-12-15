@@ -12,15 +12,15 @@ image: /img/og/the-chandler.jpg
 
 | | 守护者 | 称号 | 区域 | 房间 | 生命值 |
 | --- | --- | --- | --- | --- | --- |
-| ![The Chandler](/img/bekci/the-chandler.webp) | [The Chandler](/dusmanlar/bekciler/the-chandler) | 溺烛的守望者 | [The Drowned Nave](/bolgeler/drowned-nave) | The Apse | 50 |
-| ![The Censer Trio](/img/bekci/the-censer-trio.webp) | [The Censer Trio](/dusmanlar/bekciler/the-censer-trio) | 溺烟唱诗班 | [The Drowned Nave](/bolgeler/drowned-nave) | Choir Balcony | 3 × 18 |
-| ![The Lamplighter](/img/bekci/the-lamplighter.webp) | [The Lamplighter](/dusmanlar/bekciler/the-lamplighter) | 最后之光的守护者 | [Lanternrest](/bolgeler/lanternrest) | The Lantern Room | 34 |
-| ![The Waxwright](/img/bekci/the-waxwright.webp) | [The Waxwright](/dusmanlar/bekciler/the-waxwright) | 铸造坊之主 | [Tallow Market](/bolgeler/tallow-market) | The Foundry | 44 |
-| ![The Mourner](/img/bekci/the-mourner.webp) | [The Mourner](/dusmanlar/bekciler/the-mourner) | 为溺亡者哭泣之人 | [The Weeping Cistern](/bolgeler/weeping-cistern) | The Weeping Apse | 52 |
-| ![The Bellwarden](/img/bekci/the-bellwarden.webp) | [The Bellwarden](/dusmanlar/bekciler/the-bellwarden) | 沉默之钟的守护者 | [The Silent Belfry](/bolgeler/silent-belfry) | The Great Bell Chamber | 56 |
-| ![The Bellfounder](/img/bekci/the-bellfounder.webp) | [The Bellfounder](/dusmanlar/bekciler/the-bellfounder) | 铸造沉默之钟者 | [Bellfounder's Hall](/bolgeler/bellfounders-hall) | The Founder's Heart | 64 |
-| ![The Wickmother](/img/bekci/the-wickmother.webp) | [The Wickmother](/dusmanlar/bekciler/the-wickmother) | 照料烛之花园者 | [The Candle Gardens](/bolgeler/candle-gardens) | The Wickmother's Bower | 72 |
-| ![The Archivist](/img/bekci/the-archivist.webp) | [The Archivist](/dusmanlar/bekciler/the-archivist) | 无光书架的守护者 | [The Unlit Archive](/bolgeler/unlit-archive) | The Archivist's Hall | 80 |
+| ![The Chandler](/img/bekci/bekci-the-chandler.webp) | [The Chandler](/dusmanlar/bekciler/the-chandler) | 溺烛的守望者 | [The Drowned Nave](/bolgeler/drowned-nave) | The Apse | 50 |
+| ![The Censer Trio](/img/bekci/bekci-the-censer-trio.webp) | [The Censer Trio](/dusmanlar/bekciler/the-censer-trio) | 溺烟唱诗班 | [The Drowned Nave](/bolgeler/drowned-nave) | Choir Balcony | 3 × 18 |
+| ![The Lamplighter](/img/bekci/bekci-the-lamplighter.webp) | [The Lamplighter](/dusmanlar/bekciler/the-lamplighter) | 最后之光的守护者 | [Lanternrest](/bolgeler/lanternrest) | The Lantern Room | 34 |
+| ![The Waxwright](/img/bekci/bekci-the-waxwright.webp) | [The Waxwright](/dusmanlar/bekciler/the-waxwright) | 铸造坊之主 | [Tallow Market](/bolgeler/tallow-market) | The Foundry | 44 |
+| ![The Mourner](/img/bekci/bekci-the-mourner.webp) | [The Mourner](/dusmanlar/bekciler/the-mourner) | 为溺亡者哭泣之人 | [The Weeping Cistern](/bolgeler/weeping-cistern) | The Weeping Apse | 52 |
+| ![The Bellwarden](/img/bekci/bekci-the-bellwarden.webp) | [The Bellwarden](/dusmanlar/bekciler/the-bellwarden) | 沉默之钟的守护者 | [The Silent Belfry](/bolgeler/silent-belfry) | The Great Bell Chamber | 56 |
+| ![The Bellfounder](/img/bekci/bekci-the-bellfounder.webp) | [The Bellfounder](/dusmanlar/bekciler/the-bellfounder) | 铸造沉默之钟者 | [Bellfounder's Hall](/bolgeler/bellfounders-hall) | The Founder's Heart | 64 |
+| ![The Wickmother](/img/bekci/bekci-the-wickmother.webp) | [The Wickmother](/dusmanlar/bekciler/the-wickmother) | 照料烛之花园者 | [The Candle Gardens](/bolgeler/candle-gardens) | The Wickmother's Bower | 72 |
+| ![The Archivist](/img/bekci/bekci-the-archivist.webp) | [The Archivist](/dusmanlar/bekciler/the-archivist) | 无光书架的守护者 | [The Unlit Archive](/bolgeler/unlit-archive) | The Archivist's Hall | 80 |
 | | ? | ? | [The Wickless Deep](/bolgeler/wickless-deep) | The First Candle's Pyre | ? |
 
 :::tip 适用于每位守护者
@@ -35,7 +35,7 @@ The Wickless Deep 的底部有什么在等待，你得亲眼去看。
 
 :::spoiler[最后的守护者]
 
-![The First Candle](/img/bekci/son-bekci.webp)
+![The First Candle](/img/bekci/bekci-son.webp)
 
 **The First Candle**，随后是 **The Wickless** · 生命值 140，过半后战斗形态改变。
 

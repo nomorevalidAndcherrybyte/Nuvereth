@@ -9,7 +9,7 @@ image: /img/og/the-waxwright.jpg
 
 > _Master of the Foundry_ · 铸造坊之主
 
-![The Waxwright](/img/bekci/the-waxwright.webp)
+![The Waxwright](/img/bekci/bekci-the-waxwright.webp)
 
 | 项目 | 内容 |
 | --- | --- |

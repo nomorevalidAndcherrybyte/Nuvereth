@@ -9,7 +9,7 @@ image: /img/og/the-chandler.jpg
 
 > _Keeper of the Drowned Candles_ · 沈みし蝋燭の番人
 
-![The Chandler](/img/bekci/the-chandler.webp)
+![The Chandler](/img/bekci/bekci-the-chandler.webp)
 
 | 項目 | 内容 |
 | --- | --- |

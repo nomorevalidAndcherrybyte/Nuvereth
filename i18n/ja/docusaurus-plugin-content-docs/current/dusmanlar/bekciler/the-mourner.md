@@ -9,7 +9,7 @@ image: /img/og/the-mourner.jpg
 
 > _She Who Weeps for the Drowned_ · 溺れし者のために泣く者
 
-![The Mourner](/img/bekci/the-mourner.webp)
+![The Mourner](/img/bekci/bekci-the-mourner.webp)
 
 | 項目 | 内容 |
 | --- | --- |

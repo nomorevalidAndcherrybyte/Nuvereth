@@ -9,7 +9,7 @@ image: /img/og/the-lamplighter.jpg
 
 > _Keeper of the Last Light_ · Gardien de la Dernière Lumière
 
-![The Lamplighter](/img/bekci/the-lamplighter.webp)
+![The Lamplighter](/img/bekci/bekci-the-lamplighter.webp)
 
 | Caractéristique | Infos |
 | --- | --- |

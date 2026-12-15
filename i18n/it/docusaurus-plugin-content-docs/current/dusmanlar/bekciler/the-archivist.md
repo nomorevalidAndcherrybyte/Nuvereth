@@ -9,7 +9,7 @@ image: /img/og/the-archivist.jpg
 
 > _Keeper of the Unlit Stacks_ · Custode degli scaffali senza luce
 
-![The Archivist](/img/bekci/the-archivist.webp)
+![The Archivist](/img/bekci/bekci-the-archivist.webp)
 
 | Caratteristica | Info |
 | --- | --- |

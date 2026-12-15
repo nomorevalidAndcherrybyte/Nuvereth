@@ -9,7 +9,7 @@ image: /img/og/the-archivist.jpg
 
 > _Keeper of the Unlit Stacks_ · Işıksız Rafların Bekçisi
 
-![The Archivist](/img/bekci/the-archivist.webp)
+![The Archivist](/img/bekci/bekci-the-archivist.webp)
 
 | Özellik | Bilgi |
 | --- | --- |

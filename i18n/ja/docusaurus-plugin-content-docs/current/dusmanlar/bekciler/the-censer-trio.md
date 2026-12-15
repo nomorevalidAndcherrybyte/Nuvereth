@@ -9,7 +9,7 @@ image: /img/og/the-censer-trio.jpg
 
 > _Choir of the Drowned Smoke_ · 沈みし煙の聖歌隊
 
-![The Censer Trio](/img/bekci/the-censer-trio.webp)
+![The Censer Trio](/img/bekci/bekci-the-censer-trio.webp)
 
 | 項目 | 内容 |
 | --- | --- |

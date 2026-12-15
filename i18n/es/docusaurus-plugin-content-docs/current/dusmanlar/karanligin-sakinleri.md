@@ -34,7 +34,7 @@ Una gota de cera en el techo. Cae cuando pasas y se arrastra tras de ti. Mira ar
 
 ## Censer Bearer
 
-![Censer Bearer](/img/dusman/censer-bearer.webp)
+![Censer Bearer](/img/dusman/dusman-censer-bearer.webp)
 
 Guarda las distancias y llena la sala de humo. Golpéalo desde lejos, por ejemplo con un [Ember Shot](/mekanikler/buyuler#ember-shot).
 
@@ -44,13 +44,13 @@ Hecho de la propia oscuridad. No soporta tu luz; aviva la llama ([Flare](/mekani
 
 ## Brine Leech
 
-![Brine Leech](/img/dusman/brine-leech.webp)
+![Brine Leech](/img/dusman/dusman-brine-leech.webp)
 
 Se esconde bajo el agua. Fíjate en las burbujas antes de que salte.
 
 ## Ropewalker
 
-![Ropewalker](/img/dusman/ropewalker.webp)
+![Ropewalker](/img/dusman/dusman-ropewalker.webp)
 
 Cuelga boca abajo de las cuerdas de las campanas y cae sobre quien pase por debajo.
 

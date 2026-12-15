@@ -9,7 +9,7 @@ image: /img/og/the-mourner.jpg
 
 > _She Who Weeps for the Drowned_ · Batıklar İçin Ağlayan
 
-![The Mourner](/img/bekci/the-mourner.webp)
+![The Mourner](/img/bekci/bekci-the-mourner.webp)
 
 | Özellik | Bilgi |
 | --- | --- |

@@ -9,7 +9,7 @@ image: /img/og/the-archivist.jpg
 
 > _Keeper of the Unlit Stacks_ · 无光书架的守护者
 
-![The Archivist](/img/bekci/the-archivist.webp)
+![The Archivist](/img/bekci/bekci-the-archivist.webp)
 
 | 项目 | 内容 |
 | --- | --- |

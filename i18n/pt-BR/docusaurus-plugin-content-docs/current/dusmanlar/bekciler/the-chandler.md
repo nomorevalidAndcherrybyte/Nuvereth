@@ -9,7 +9,7 @@ image: /img/og/the-chandler.jpg
 
 > _Keeper of the Drowned Candles_ · Guardião das Velas Afogadas
 
-![The Chandler](/img/bekci/the-chandler.webp)
+![The Chandler](/img/bekci/bekci-the-chandler.webp)
 
 | Característica | Informação |
 | --- | --- |

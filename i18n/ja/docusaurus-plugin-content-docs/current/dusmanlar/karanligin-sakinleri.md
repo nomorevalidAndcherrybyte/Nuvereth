@@ -34,7 +34,7 @@ description: Nuvereth で出会うふつうの敵たち。
 
 ## Censer Bearer
 
-![Censer Bearer](/img/dusman/censer-bearer.webp)
+![Censer Bearer](/img/dusman/dusman-censer-bearer.webp)
 
 距離をとり、部屋を煙で満たす。遠くから打とう。たとえば [Ember Shot](/mekanikler/buyuler#ember-shot) で。
 
@@ -44,13 +44,13 @@ description: Nuvereth で出会うふつうの敵たち。
 
 ## Brine Leech
 
-![Brine Leech](/img/dusman/brine-leech.webp)
+![Brine Leech](/img/dusman/dusman-brine-leech.webp)
 
 水の中に潜む。跳びかかる前の泡を見逃すな。
 
 ## Ropewalker
 
-![Ropewalker](/img/dusman/ropewalker.webp)
+![Ropewalker](/img/dusman/dusman-ropewalker.webp)
 
 鐘の綱に逆さにぶら下がり、下を通る者の上に落ちてくる。
 

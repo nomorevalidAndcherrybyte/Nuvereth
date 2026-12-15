@@ -9,7 +9,7 @@ image: /img/og/the-bellwarden.jpg
 
 > _Keeper of the Silent Bells_ · Gardien des cloches muettes
 
-![The Bellwarden](/img/bekci/the-bellwarden.webp)
+![The Bellwarden](/img/bekci/bekci-the-bellwarden.webp)
 
 | Caractéristique | Infos |
 | --- | --- |

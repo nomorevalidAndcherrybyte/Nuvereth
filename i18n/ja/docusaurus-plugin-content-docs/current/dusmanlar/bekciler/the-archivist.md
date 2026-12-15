@@ -9,7 +9,7 @@ image: /img/og/the-archivist.jpg
 
 > _Keeper of the Unlit Stacks_ · 灯なき書架の番人
 
-![The Archivist](/img/bekci/the-archivist.webp)
+![The Archivist](/img/bekci/bekci-the-archivist.webp)
 
 | 項目 | 内容 |
 | --- | --- |

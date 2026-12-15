@@ -9,7 +9,7 @@ image: /img/og/the-bellfounder.jpg
 
 > _Who Cast the Silent Bells_ · Aquele que fundiu os sinos silenciosos
 
-![The Bellfounder](/img/bekci/the-bellfounder.webp)
+![The Bellfounder](/img/bekci/bekci-the-bellfounder.webp)
 
 | Característica | Informação |
 | --- | --- |

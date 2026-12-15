@@ -9,7 +9,7 @@ image: /img/og/the-bellfounder.jpg
 
 > _Who Cast the Silent Bells_ · Celui qui fondit les cloches muettes
 
-![The Bellfounder](/img/bekci/the-bellfounder.webp)
+![The Bellfounder](/img/bekci/bekci-the-bellfounder.webp)
 
 | Caractéristique | Infos |
 | --- | --- |

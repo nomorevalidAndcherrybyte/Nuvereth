@@ -9,7 +9,7 @@ image: /img/og/the-bellwarden.jpg
 
 > _Keeper of the Silent Bells_ · 沈黙の鐘の番人
 
-![The Bellwarden](/img/bekci/the-bellwarden.webp)
+![The Bellwarden](/img/bekci/bekci-the-bellwarden.webp)
 
 | 項目 | 内容 |
 | --- | --- |

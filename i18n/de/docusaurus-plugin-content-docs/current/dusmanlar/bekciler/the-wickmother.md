@@ -9,7 +9,7 @@ image: /img/og/the-wickmother.jpg
 
 > _Who Tends the Candle Gardens_ · Die die Kerzengärten hegt
 
-![The Wickmother](/img/bekci/the-wickmother.webp)
+![The Wickmother](/img/bekci/bekci-the-wickmother.webp)
 
 | Eigenschaft | Info |
 | --- | --- |

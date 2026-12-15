@@ -9,7 +9,7 @@ image: /img/og/the-lamplighter.jpg
 
 > _Keeper of the Last Light_ · 最後の灯の守り手
 
-![The Lamplighter](/img/bekci/the-lamplighter.webp)
+![The Lamplighter](/img/bekci/bekci-the-lamplighter.webp)
 
 | 項目 | 内容 |
 | --- | --- |

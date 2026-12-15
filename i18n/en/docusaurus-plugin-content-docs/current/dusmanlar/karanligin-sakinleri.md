@@ -34,7 +34,7 @@ A drop of wax on the ceiling. It falls as you pass and crawls after you. Look up
 
 ## Censer Bearer
 
-![Censer Bearer](/img/dusman/censer-bearer.webp)
+![Censer Bearer](/img/dusman/dusman-censer-bearer.webp)
 
 Keeps its distance and fills the room with smoke. Strike it from afar, for example with an [Ember Shot](/mekanikler/buyuler#ember-shot).
 
@@ -44,13 +44,13 @@ Made of the dark itself. It cannot stand your light; [flare](/mekanikler/wax-ve-
 
 ## Brine Leech
 
-![Brine Leech](/img/dusman/brine-leech.webp)
+![Brine Leech](/img/dusman/dusman-brine-leech.webp)
 
 Hides under the water. Watch for bubbles before it leaps.
 
 ## Ropewalker
 
-![Ropewalker](/img/dusman/ropewalker.webp)
+![Ropewalker](/img/dusman/dusman-ropewalker.webp)
 
 Hangs upside down from bell ropes and drops on whoever walks beneath.
 

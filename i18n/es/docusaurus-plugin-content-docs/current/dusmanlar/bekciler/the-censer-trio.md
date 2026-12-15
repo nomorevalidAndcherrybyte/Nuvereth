@@ -9,7 +9,7 @@ image: /img/og/the-censer-trio.jpg
 
 > _Choir of the Drowned Smoke_ · Coro del Humo Ahogado
 
-![The Censer Trio](/img/bekci/the-censer-trio.webp)
+![The Censer Trio](/img/bekci/bekci-the-censer-trio.webp)
 
 | Característica | Datos |
 | --- | --- |

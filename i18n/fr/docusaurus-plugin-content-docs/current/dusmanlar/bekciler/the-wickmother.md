@@ -9,7 +9,7 @@ image: /img/og/the-wickmother.jpg
 
 > _Who Tends the Candle Gardens_ · Celle qui veille sur les jardins de bougies
 
-![The Wickmother](/img/bekci/the-wickmother.webp)
+![The Wickmother](/img/bekci/bekci-the-wickmother.webp)
 
 | Caractéristique | Infos |
 | --- | --- |

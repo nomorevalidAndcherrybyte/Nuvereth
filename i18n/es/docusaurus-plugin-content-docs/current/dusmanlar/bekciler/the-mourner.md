@@ -9,7 +9,7 @@ image: /img/og/the-mourner.jpg
 
 > _She Who Weeps for the Drowned_ · La que llora por los ahogados
 
-![The Mourner](/img/bekci/the-mourner.webp)
+![The Mourner](/img/bekci/bekci-the-mourner.webp)
 
 | Característica | Datos |
 | --- | --- |

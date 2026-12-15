@@ -34,7 +34,7 @@ Ein Wachstropfen an der Decke. Er fällt, wenn du vorbeigehst, und kriecht dir n
 
 ## Censer Bearer
 
-![Censer Bearer](/img/dusman/censer-bearer.webp)
+![Censer Bearer](/img/dusman/dusman-censer-bearer.webp)
 
 Hält Abstand und füllt den Raum mit Rauch. Triff ihn aus der Ferne, zum Beispiel mit einem [Ember Shot](/mekanikler/buyuler#ember-shot).
 
@@ -44,13 +44,13 @@ Aus der Dunkelheit selbst gemacht. Es erträgt dein Licht nicht; lodere auf ([Fl
 
 ## Brine Leech
 
-![Brine Leech](/img/dusman/brine-leech.webp)
+![Brine Leech](/img/dusman/dusman-brine-leech.webp)
 
 Versteckt sich unter Wasser. Achte auf Blasen, bevor er springt.
 
 ## Ropewalker
 
-![Ropewalker](/img/dusman/ropewalker.webp)
+![Ropewalker](/img/dusman/dusman-ropewalker.webp)
 
 Hängt kopfüber an Glockenseilen und fällt auf jeden, der darunter geht.
 

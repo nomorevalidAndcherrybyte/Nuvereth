@@ -374,6 +374,13 @@
   padding: 0 0.15em;
 }
 
+/* Masaüstünde menü kalabalıklaşınca "Nuvereth Wiki" yazısı gizlenir, simge kalır */
+@media (min-width: 997px) and (max-width: 1360px) {
+  .navbar__title {
+    display: none;
+  }
+}
+
 /* Dar telefonlarda menüdeki başlık sığsın */
 @media (max-width: 420px) {
   .navbar__title {
@@ -920,7 +927,7 @@
 /* ==================================================================== */
 
 /* Bekçi sayfasının portresi: arkasında hafif bir mum ışığı */
-.markdown > p > img[src*='/img/bekci/'] {
+.markdown > p > img[src*='bekci-'] {
   display: block;
   width: auto;
   max-width: min(100%, 420px);
@@ -934,13 +941,13 @@
   filter: drop-shadow(0 14px 24px rgba(0, 0, 0, 0.55));
 }
 
-[data-theme='light'] .markdown > p > img[src*='/img/bekci/'] {
+[data-theme='light'] .markdown > p > img[src*='bekci-'] {
   background: radial-gradient(closest-side, rgba(138, 106, 47, 0.14), rgba(138, 106, 47, 0) 85%);
   filter: drop-shadow(0 10px 18px rgba(60, 40, 10, 0.25));
 }
 
 /* Genel bakış tablosundaki küçük portreler */
-.markdown td img[src*='/img/bekci/'] {
+.markdown td img[src*='bekci-'] {
   display: block;
   width: auto;
   max-width: 64px;
@@ -952,7 +959,7 @@
 }
 
 /* Düşman portreleri (küçük çizimler) */
-.markdown img[src*='/img/dusman/'] {
+.markdown img[src*='dusman-'] {
   display: block;
   width: auto;
   max-height: 140px;

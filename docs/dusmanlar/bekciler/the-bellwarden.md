@@ -9,7 +9,7 @@ image: /img/og/the-bellwarden.jpg
 
 > _Keeper of the Silent Bells_ · Sessiz Çanların Bekçisi
 
-![The Bellwarden](/img/bekci/the-bellwarden.webp)
+![The Bellwarden](/img/bekci/bekci-the-bellwarden.webp)
 
 | Özellik | Bilgi |
 | --- | --- |

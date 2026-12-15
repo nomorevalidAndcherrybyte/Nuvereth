@@ -34,7 +34,7 @@ Une goutte de cire au plafond. Elle tombe à ton passage et rampe à ta poursuit
 
 ## Censer Bearer
 
-![Censer Bearer](/img/dusman/censer-bearer.webp)
+![Censer Bearer](/img/dusman/dusman-censer-bearer.webp)
 
 Garde ses distances et emplit la salle de fumée. Frappe-le de loin, par exemple avec un [Ember Shot](/mekanikler/buyuler#ember-shot).
 
@@ -44,13 +44,13 @@ Fait de l'obscurité elle-même. Il ne supporte pas ta lumière ; fais flamboyer
 
 ## Brine Leech
 
-![Brine Leech](/img/dusman/brine-leech.webp)
+![Brine Leech](/img/dusman/dusman-brine-leech.webp)
 
 Se cache sous l'eau. Guette les bulles avant qu'elle ne bondisse.
 
 ## Ropewalker
 
-![Ropewalker](/img/dusman/ropewalker.webp)
+![Ropewalker](/img/dusman/dusman-ropewalker.webp)
 
 Pend la tête en bas aux cordes des cloches et tombe sur quiconque passe dessous.
 

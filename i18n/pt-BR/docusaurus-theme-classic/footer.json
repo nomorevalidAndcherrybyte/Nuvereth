@@ -1,0 +1,26 @@
+{
+  "link.title.Wiki": {
+    "message": "Wiki"
+  },
+  "link.title.Katkı": {
+    "message": "Colaborar"
+  },
+  "link.item.label.Ana Sayfa": {
+    "message": "Início"
+  },
+  "link.item.label.Başlangıç Rehberi": {
+    "message": "Guia para começar"
+  },
+  "link.item.label.Kontroller": {
+    "message": "Controles"
+  },
+  "link.item.label.Krallık Haritası": {
+    "message": "Mapa do reino"
+  },
+  "link.item.label.Wikiye Nasıl Katkı Verilir?": {
+    "message": "Como colaborar"
+  },
+  "link.item.label.GitHub": {
+    "message": "GitHub"
+  }
+}

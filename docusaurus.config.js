@@ -22,6 +22,8 @@ const TAGLINES = {
   fr: 'Le wiki officiel de Nuvereth',
   it: 'La wiki ufficiale di Nuvereth',
   ja: 'Nuvereth 公式 Wiki',
+  'pt-BR': 'A wiki oficial de Nuvereth',
+  'zh-Hans': 'Nuvereth 官方 Wiki',
 };
 
 const MADE_WITH = {
@@ -32,6 +34,8 @@ const MADE_WITH = {
   fr: 'Réalisé avec Docusaurus.',
   it: 'Realizzato con Docusaurus.',
   ja: 'Docusaurus で作成。',
+  'pt-BR': 'Feito com Docusaurus.',
+  'zh-Hans': '使用 Docusaurus 构建。',
 };
 
 /** @type {import('@docusaurus/types').Config} */
@@ -58,7 +62,7 @@ const config = {
   i18n: {
     defaultLocale: 'tr',
     // Yalnızca i18n/ altında çeviri klasörü olan diller yayınlanır.
-    locales: ['tr', 'en', 'de', 'es', 'fr', 'it', 'ja'].filter(
+    locales: ['tr', 'en', 'de', 'es', 'fr', 'it', 'pt-BR', 'ja', 'zh-Hans'].filter(
       (l) => l === 'tr' || fs.existsSync(`i18n/${l}`),
     ),
     localeConfigs: {
@@ -68,7 +72,9 @@ const config = {
       es: {label: 'Español', htmlLang: 'es'},
       fr: {label: 'Français', htmlLang: 'fr'},
       it: {label: 'Italiano', htmlLang: 'it'},
+      'pt-BR': {label: 'Português (Brasil)', htmlLang: 'pt-BR'},
       ja: {label: '日本語', htmlLang: 'ja'},
+      'zh-Hans': {label: '简体中文', htmlLang: 'zh-Hans'},
     },
   },
 

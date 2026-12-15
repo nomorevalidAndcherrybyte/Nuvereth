@@ -74,6 +74,17 @@
   box-shadow: none;
 }
 
+/* Telefonda menü açıkken bulanıklık kapanır: açık kalırsa açılır menüyü
+   üst çubuğun yüksekliğine hapsediyor ve menü içeriği görünmüyor. */
+.navbar.navbar-sidebar--show {
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+.navbar-sidebar {
+  background-color: var(--ifm-background-color);
+}
+
 .navbar__title {
   font-family: var(--nv-logo-font);
   font-weight: 600;

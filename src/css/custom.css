@@ -759,6 +759,14 @@
   font-weight: 600;
   line-height: 1.6;
   color: var(--nv-menu-muted);
+  /* Docusaurus bu öğeye açılıp kapanan bir ok çiziyor; sayı dönmesin diye onu sıfırla */
+  width: auto;
+  min-width: 0;
+  height: auto;
+  background: none;
+  filter: none;
+  transform: none !important;
+  transition: none;
 }
 
 .nv-n1 > .menu__list-item-collapsible > .menu__link::after { content: '1'; }

@@ -6,7 +6,7 @@ description: The small living candle you play as.
 
 # The Wickling
 
-![The Wickling in the dark cathedral](/img/ekran/kapak.webp)
+![The Wickling in the dark cathedral](/img/marka/wickling.webp)
 
 | Property | Info |
 | --- | --- |

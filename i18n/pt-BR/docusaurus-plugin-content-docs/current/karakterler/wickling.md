@@ -6,7 +6,7 @@ description: A pequena vela viva que você controla.
 
 # O Wickling
 
-![O Wickling na catedral escura](/img/ekran/kapak.webp)
+![O Wickling na catedral escura](/img/marka/wickling.webp)
 
 | Característica | Informação |
 | --- | --- |

@@ -6,9 +6,9 @@ sidebar_label: 首页
 description: Nuvereth 官方 Wiki。区域、守护者、力量、游戏机制与指南。
 ---
 
-# 欢迎来到 Nuvereth Wiki
+![Nuvereth](/img/marka/hero.webp)
 
-![Nuvereth](/img/ekran/kapak.webp)
+# 欢迎来到 Nuvereth Wiki
 
 > _照亮流水遗忘之物。_
 

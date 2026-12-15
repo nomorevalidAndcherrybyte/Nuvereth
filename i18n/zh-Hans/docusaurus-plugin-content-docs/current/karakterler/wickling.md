@@ -6,7 +6,7 @@ description: 你所操控的那支小小的活蜡烛。
 
 # Wickling
 
-![昏暗大教堂中的 Wickling](/img/ekran/kapak.webp)
+![昏暗大教堂中的 Wickling](/img/marka/wickling.webp)
 
 | 项目 | 内容 |
 | --- | --- |

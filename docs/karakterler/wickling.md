@@ -6,7 +6,7 @@ description: Oyuncunun yönettiği yaşayan küçük mum.
 
 # Wickling
 
-![Wickling, karanlık katedralde](/img/ekran/kapak.webp)
+![Wickling, karanlık katedralde](/img/marka/wickling.webp)
 
 | Özellik | Bilgi |
 | --- | --- |

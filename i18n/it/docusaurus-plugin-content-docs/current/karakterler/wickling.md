@@ -6,7 +6,7 @@ description: La piccola candela vivente che interpreti.
 
 # Il Wickling
 
-![Il Wickling nella cattedrale buia](/img/ekran/kapak.webp)
+![Il Wickling nella cattedrale buia](/img/marka/wickling.webp)
 
 | Caratteristica | Info |
 | --- | --- |

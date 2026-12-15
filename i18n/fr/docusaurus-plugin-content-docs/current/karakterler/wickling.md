@@ -6,7 +6,7 @@ description: La petite bougie vivante que tu incarnes.
 
 # Le Wickling
 
-![Le Wickling dans la cathédrale obscure](/img/ekran/kapak.webp)
+![Le Wickling dans la cathédrale obscure](/img/marka/wickling.webp)
 
 | Caractéristique | Infos |
 | --- | --- |

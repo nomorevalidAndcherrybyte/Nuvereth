@@ -6,9 +6,9 @@ sidebar_label: Home
 description: La wiki ufficiale di Nuvereth. Regioni, custodi, poteri, meccaniche e guide.
 ---
 
-# Benvenuto nella wiki di Nuvereth
+![Nuvereth](/img/marka/hero.webp)
 
-![Nuvereth](/img/ekran/kapak.webp)
+# Benvenuto nella wiki di Nuvereth
 
 > _Illumina ciò che l'acqua ha dimenticato._
 

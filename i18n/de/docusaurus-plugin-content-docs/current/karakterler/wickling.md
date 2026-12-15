@@ -6,7 +6,7 @@ description: Die kleine lebendige Kerze, die du spielst.
 
 # Der Wickling
 
-![Der Wickling in der dunklen Kathedrale](/img/ekran/kapak.webp)
+![Der Wickling in der dunklen Kathedrale](/img/marka/wickling.webp)
 
 | Eigenschaft | Info |
 | --- | --- |

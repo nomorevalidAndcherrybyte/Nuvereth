@@ -1,32 +1,169 @@
-/* Nuvereth Wiki renkleri. Oyunun renk paletine göre buradan değiştirilebilir. */
+/*
+ * Nuvereth Wiki teması
+ * Renkler oyunun logosundan (altın) ve sanat çalışmalarından (koyu teal) alınmıştır.
+ */
 
 :root {
-  --ifm-color-primary: #6d4fc2;
-  --ifm-color-primary-dark: #6243b3;
-  --ifm-color-primary-darker: #5d3fa9;
-  --ifm-color-primary-darkest: #4d348b;
-  --ifm-color-primary-light: #7c61c9;
-  --ifm-color-primary-lighter: #8469cc;
-  --ifm-color-primary-lightest: #9b85d6;
+  --nv-gold: #e5c88c;
+  --nv-gold-light: #f2de9d;
+  --nv-gold-deep: #cfa672;
+  --nv-ink: #0b1010;
+  --nv-heading-font: 'Cinzel', 'Trajan Pro', 'Times New Roman', serif;
+
+  /* Açık tema (isteyen için): parşömen zemin, bronz vurgu */
+  --ifm-color-primary: #8a6a2f;
+  --ifm-color-primary-dark: #7c5f2a;
+  --ifm-color-primary-darker: #755a28;
+  --ifm-color-primary-darkest: #614a21;
+  --ifm-color-primary-light: #987534;
+  --ifm-color-primary-lighter: #9f7a36;
+  --ifm-color-primary-lightest: #b38a3e;
+  --ifm-background-color: #faf7f0;
   --ifm-code-font-size: 95%;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
 }
 
 [data-theme='dark'] {
-  --ifm-color-primary: #a68bf0;
-  --ifm-color-primary-dark: #9171ec;
-  --ifm-color-primary-darker: #8764ea;
-  --ifm-color-primary-darkest: #683ee4;
-  --ifm-color-primary-light: #bba5f4;
-  --ifm-color-primary-lighter: #c5b2f6;
-  --ifm-color-primary-lightest: #e5dcfb;
-  --ifm-background-color: #14121c;
-  --ifm-navbar-background-color: #1b1826;
-  --ifm-footer-background-color: #0f0d15;
+  --ifm-color-primary: #e5c88c;
+  --ifm-color-primary-dark: #ddb96f;
+  --ifm-color-primary-darker: #d9b261;
+  --ifm-color-primary-darkest: #cc9c3a;
+  --ifm-color-primary-light: #edd7a9;
+  --ifm-color-primary-lighter: #f1deb7;
+  --ifm-color-primary-lightest: #fbf3e2;
+
+  --ifm-background-color: var(--nv-ink);
+  --ifm-background-surface-color: #0f1514;
+  --ifm-navbar-background-color: rgba(9, 14, 14, 0.82);
+  --ifm-footer-background-color: #070c0c;
+  --ifm-font-color-base: #e6e1d6;
+  --ifm-heading-color: var(--nv-gold-light);
+  --ifm-hr-background-color: rgba(229, 200, 140, 0.15);
+  --ifm-toc-border-color: rgba(229, 200, 140, 0.12);
+  --ifm-table-border-color: rgba(229, 200, 140, 0.14);
+  --ifm-table-stripe-background: rgba(229, 200, 140, 0.03);
+  --ifm-menu-color-background-active: rgba(229, 200, 140, 0.09);
+  --ifm-menu-color-background-hover: rgba(229, 200, 140, 0.06);
+  --ifm-card-background-color: rgba(15, 21, 20, 0.85);
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
 }
 
-/* Bilgi kutusu tablosu: sayfanın başındaki "Özellik | Değer" tablosu */
-.markdown table:first-of-type th {
+/* Sayfa arka planı: batık katedral, üstünde okunabilirlik için koyu bir perde */
+[data-theme='dark'] body {
+  background:
+    linear-gradient(rgba(8, 12, 12, 0.88), rgba(8, 12, 12, 0.94)),
+    url('../../static/img/marka/arkaplan.webp') center top / cover fixed,
+    var(--nv-ink);
+}
+
+[data-theme='dark'] .main-wrapper {
+  background: transparent;
+}
+
+/* Üst menü: hafif saydam, altın çizgili */
+.navbar {
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+[data-theme='dark'] .navbar {
+  border-bottom: 1px solid rgba(229, 200, 140, 0.12);
+  box-shadow: none;
+}
+
+.navbar__title {
+  font-family: var(--nv-heading-font);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+}
+
+.navbar__logo img {
+  border-radius: 7px;
+}
+
+/* Başlıklar: logodaki gibi Cinzel */
+.markdown h1,
+.markdown h2,
+.footer__title {
+  font-family: var(--nv-heading-font);
+  letter-spacing: 0.03em;
+}
+
+.markdown h1 {
+  font-weight: 600;
+}
+
+[data-theme='dark'] .markdown h2 {
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid rgba(229, 200, 140, 0.18);
+}
+
+/* Alıntılar (oyundan sözler) */
+.markdown blockquote {
+  border-left-color: var(--ifm-color-primary);
+  font-style: italic;
+}
+
+[data-theme='dark'] .markdown blockquote {
+  background: rgba(229, 200, 140, 0.05);
+  color: #d8cdb4;
+}
+
+/* Görseller: yumuşak köşe, gölge */
+.markdown img {
+  border-radius: 10px;
+}
+
+[data-theme='dark'] .markdown img {
+  border: 1px solid rgba(229, 200, 140, 0.12);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+}
+
+/* Tablolar */
+[data-theme='dark'] .markdown table thead tr {
+  background: rgba(229, 200, 140, 0.08);
+}
+
+[data-theme='dark'] .markdown table th {
+  color: var(--nv-gold);
+}
+
+.markdown table th {
   text-align: left;
+}
+
+/* Kategori kartları */
+[data-theme='dark'] .card {
+  border: 1px solid rgba(229, 200, 140, 0.12);
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+[data-theme='dark'] .card:hover {
+  border-color: rgba(229, 200, 140, 0.45);
+  transform: translateY(-2px);
+}
+
+/* Alt bilgi */
+.footer__logo {
+  max-width: 280px;
+  margin-bottom: 0.5rem;
+  opacity: 0.95;
+}
+
+[data-theme='dark'] .footer {
+  border-top: 1px solid rgba(229, 200, 140, 0.1);
+}
+
+/* Seçili metin ve kaydırma çubuğu */
+[data-theme='dark'] ::selection {
+  background: rgba(229, 200, 140, 0.3);
+}
+
+[data-theme='dark'] {
+  scrollbar-color: #2a3230 #0b1010;
+}
+
+/* Wickling portresi sayfada çok büyük görünmesin */
+.markdown img[src*='wickling'] {
+  max-width: 300px;
 }

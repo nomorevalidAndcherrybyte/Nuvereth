@@ -6,7 +6,7 @@ description: La pequeña vela viva con la que juegas.
 
 # El Wickling
 
-![El Wickling en la catedral a oscuras](/img/ekran/kapak.webp)
+![El Wickling en la catedral a oscuras](/img/marka/wickling.webp)
 
 | Característica | Datos |
 | --- | --- |

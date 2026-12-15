@@ -6,7 +6,7 @@ description: あなたが操作する、小さな生きた蝋燭。
 
 # Wickling
 
-![暗い大聖堂の Wickling](/img/ekran/kapak.webp)
+![暗い大聖堂の Wickling](/img/marka/wickling.webp)
 
 | 項目 | 内容 |
 | --- | --- |

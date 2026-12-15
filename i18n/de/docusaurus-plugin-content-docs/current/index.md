@@ -6,9 +6,9 @@ sidebar_label: Startseite
 description: Das offizielle Nuvereth-Wiki. Regionen, Hüter, Kräfte, Spielmechanik und Ratgeber.
 ---
 
-# Willkommen im Nuvereth-Wiki
+![Nuvereth](/img/marka/hero.webp)
 
-![Nuvereth](/img/ekran/kapak.webp)
+# Willkommen im Nuvereth-Wiki
 
 > _Erhelle, was das Wasser vergaß._
 

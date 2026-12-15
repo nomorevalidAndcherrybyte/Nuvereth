@@ -6,9 +6,9 @@ sidebar_label: ホーム
 description: Nuvereth 公式 Wiki。地域、番人、力、システム、ガイド。
 ---
 
-# Nuvereth Wiki へようこそ
+![Nuvereth](/img/marka/hero.webp)
 
-![Nuvereth](/img/ekran/kapak.webp)
+# Nuvereth Wiki へようこそ
 
 > _水が忘れたものを照らせ。_
 

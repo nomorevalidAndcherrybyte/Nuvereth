@@ -43,6 +43,8 @@ const config = {
   title: 'Nuvereth Wiki',
   tagline: TAGLINES[LOCALE] ?? TAGLINES.tr,
 
+  favicon: 'img/favicon.png',
+
   url: SITE_URL,
   baseUrl: BASE_PATH,
   organizationName: 'nomorevalidAndcherrybyte',
@@ -58,6 +60,17 @@ const config = {
       onBrokenMarkdownLinks: 'warn',
     },
   },
+
+  headTags: [
+    {tagName: 'link', attributes: {rel: 'apple-touch-icon', href: `${BASE_PATH}img/apple-touch-icon.png`}},
+    {tagName: 'link', attributes: {rel: 'preconnect', href: 'https://fonts.googleapis.com'}},
+    {tagName: 'link', attributes: {rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: 'anonymous'}},
+  ],
+
+  // Başlıklarda kullanılan, oyunun logosuna uyan serif yazı tipi
+  stylesheets: [
+    'https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&display=swap',
+  ],
 
   i18n: {
     defaultLocale: 'tr',
@@ -101,9 +114,13 @@ const config = {
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
+      // Link paylaşıldığında (Discord, X, WhatsApp...) görünen görsel
+      image: 'img/marka/sosyal.jpg',
+      metadata: [{name: 'theme-color', content: '#0b1010'}],
       colorMode: {
+        // Site her zaman koyu temayla açılır; ziyaretçi isterse açık temaya geçebilir.
         defaultMode: 'dark',
-        respectPrefersColorScheme: true,
+        respectPrefersColorScheme: false,
       },
       docs: {
         sidebar: {
@@ -113,6 +130,7 @@ const config = {
       },
       navbar: {
         title: 'Nuvereth Wiki',
+        logo: {alt: 'Nuvereth', src: 'img/marka/ikon.png'},
         items: [
           {to: '/bolgeler', label: 'Bölgeler', position: 'left'},
           {to: '/mekanikler', label: 'Mekanikler', position: 'left'},
@@ -124,6 +142,7 @@ const config = {
       },
       footer: {
         style: 'dark',
+        logo: {alt: 'Nuvereth', src: 'img/marka/logo.webp', width: 280},
         links: [
           {
             title: 'Wiki',

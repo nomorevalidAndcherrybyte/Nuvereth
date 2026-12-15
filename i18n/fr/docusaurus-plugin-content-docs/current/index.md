@@ -6,9 +6,9 @@ sidebar_label: Accueil
 description: Le wiki officiel de Nuvereth. Régions, gardiens, pouvoirs, mécaniques et guides.
 ---
 
-# Bienvenue sur le wiki de Nuvereth
+![Nuvereth](/img/marka/hero.webp)
 
-![Nuvereth](/img/ekran/kapak.webp)
+# Bienvenue sur le wiki de Nuvereth
 
 > _Éclaire ce que l'eau a oublié._
 

@@ -6,9 +6,9 @@ sidebar_label: Ana Sayfa
 description: Nuvereth'in resmi wikisi. Bölgeler, bekçiler, güçler, mekanikler ve rehberler.
 ---
 
-# Nuvereth Wiki'ye hoş geldin
+![Nuvereth](/img/marka/hero.webp)
 
-![Nuvereth](/img/ekran/kapak.webp)
+# Nuvereth Wiki'ye hoş geldin
 
 > _Light what the water forgot._ (Suyun unuttuğunu aydınlat.)
 

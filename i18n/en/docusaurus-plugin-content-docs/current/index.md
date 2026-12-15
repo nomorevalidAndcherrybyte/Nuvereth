@@ -6,9 +6,9 @@ sidebar_label: Home
 description: The official Nuvereth wiki. Regions, keepers, powers, mechanics and guides.
 ---
 
-# Welcome to the Nuvereth Wiki
+![Nuvereth](/img/marka/hero.webp)
 
-![Nuvereth](/img/ekran/kapak.webp)
+# Welcome to the Nuvereth Wiki
 
 > _Light what the water forgot._
 

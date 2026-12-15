@@ -1,0 +1,68 @@
+{
+  "sidebar.wikiSidebar.category.Oyun Hakkında": {
+    "message": "关于游戏"
+  },
+  "sidebar.wikiSidebar.category.Oyun Hakkında.link.generated-index.title": {
+    "message": "关于游戏"
+  },
+  "sidebar.wikiSidebar.category.Oyun Hakkında.link.generated-index.description": {
+    "message": "Nuvereth 概览：故事、操作、设置、辅助功能和自定义房间。"
+  },
+  "sidebar.wikiSidebar.category.Mekanikler": {
+    "message": "游戏机制"
+  },
+  "sidebar.wikiSidebar.category.Mekanikler.link.generated-index.title": {
+    "message": "游戏机制"
+  },
+  "sidebar.wikiSidebar.category.Mekanikler.link.generated-index.description": {
+    "message": "Nuvereth 的规则与系统：生命、火焰、战斗、法术、力量与探索。"
+  },
+  "sidebar.wikiSidebar.category.Bölgeler": {
+    "message": "区域"
+  },
+  "sidebar.wikiSidebar.category.Düşmanlar": {
+    "message": "敌人"
+  },
+  "sidebar.wikiSidebar.category.Düşmanlar.link.generated-index.title": {
+    "message": "敌人"
+  },
+  "sidebar.wikiSidebar.category.Düşmanlar.link.generated-index.description": {
+    "message": "王国的守护者，以及住在黑暗中的其他东西。"
+  },
+  "sidebar.wikiSidebar.category.Eşyalar": {
+    "message": "物品"
+  },
+  "sidebar.wikiSidebar.category.Eşyalar.link.generated-index.title": {
+    "message": "物品"
+  },
+  "sidebar.wikiSidebar.category.Eşyalar.link.generated-index.description": {
+    "message": "收集品与 Wax Seal。"
+  },
+  "sidebar.wikiSidebar.category.Karakterler": {
+    "message": "角色"
+  },
+  "sidebar.wikiSidebar.category.Karakterler.link.generated-index.title": {
+    "message": "角色"
+  },
+  "sidebar.wikiSidebar.category.Karakterler.link.generated-index.description": {
+    "message": "Wickling 以及你会在王国中遇到的其他角色。"
+  },
+  "sidebar.wikiSidebar.category.Rehberler": {
+    "message": "指南"
+  },
+  "sidebar.wikiSidebar.category.Rehberler.link.generated-index.title": {
+    "message": "指南"
+  },
+  "sidebar.wikiSidebar.category.Rehberler.link.generated-index.description": {
+    "message": "新手指南，以及下行之前值得知道的事。"
+  },
+  "sidebar.wikiSidebar.category.Katkı": {
+    "message": "参与贡献"
+  },
+  "sidebar.wikiSidebar.category.Katkı.link.generated-index.title": {
+    "message": "参与贡献"
+  },
+  "sidebar.wikiSidebar.category.Katkı.link.generated-index.description": {
+    "message": "如何为本 Wiki 出一份力。"
+  }
+}

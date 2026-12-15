@@ -16,7 +16,9 @@ Türkçe ana dildir ve kök adreste açılır. Diğer diller kendi adreslerinde 
 | Español | `/Nuvereth/es/` | `i18n/es/` |
 | Français | `/Nuvereth/fr/` | `i18n/fr/` |
 | Italiano | `/Nuvereth/it/` | `i18n/it/` |
+| Português (Brasil) | `/Nuvereth/pt-BR/` | `i18n/pt-BR/` |
 | 日本語 | `/Nuvereth/ja/` | `i18n/ja/` |
+| 简体中文 | `/Nuvereth/zh-Hans/` | `i18n/zh-Hans/` |
 
 Her dilin sayfaları `i18n/<dil>/docusaurus-plugin-content-docs/current/` altında, `docs/` ile aynı klasör yapısındadır. Kenar menüsü kategorileri `current.json`, üst menü ve alt bilgi `docusaurus-theme-classic/` dosyalarında çevrilir. Yeni bir dil eklemek için `docusaurus.config.js` içindeki dil listesine ekleyip `i18n/<dil>/` klasörünü oluşturmak yeterli.
 

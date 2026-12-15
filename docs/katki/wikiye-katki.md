@@ -16,7 +16,7 @@ Nuvereth Wiki'nin tüm sayfaları GitHub'da tutulur. Katkı vermek için bir Git
 
 ## Diller
 
-Wiki yedi dilde yayınlanır: Türkçe (ana dil), İngilizce, Almanca, İspanyolca, Fransızca, İtalyanca ve Japonca. Türkçe sayfalar depodaki `docs/` klasöründe, diğer dillerinkiler `i18n/<dil kodu>/docusaurus-plugin-content-docs/current/` klasöründedir (örnek: İngilizce için `i18n/en/...`). "Bu sayfayı düzenle" bağlantısı her zaman okuduğun dilin dosyasını açar.
+Wiki oyunun desteklediği dokuz dilin hepsinde yayınlanır: Türkçe (ana dil), İngilizce, Almanca, İspanyolca, Fransızca, İtalyanca, Brezilya Portekizcesi, Japonca ve Basitleştirilmiş Çince. Türkçe sayfalar depodaki `docs/` klasöründe, diğer dillerinkiler `i18n/<dil kodu>/docusaurus-plugin-content-docs/current/` klasöründedir (örnek: İngilizce için `i18n/en/...`). "Bu sayfayı düzenle" bağlantısı her zaman okuduğun dilin dosyasını açar.
 
 Bir sayfayı Türkçe'de değiştirirsen, aynı değişikliği diğer dillere de yansıtmayı unutma. Çevirisi olmayan bir sayfa o dilde Türkçe olarak görünür.
 

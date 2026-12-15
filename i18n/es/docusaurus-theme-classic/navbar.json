@@ -1,0 +1,20 @@
+{
+  "title": {
+    "message": "Nuvereth Wiki"
+  },
+  "item.label.Bölgeler": {
+    "message": "Regiones"
+  },
+  "item.label.Mekanikler": {
+    "message": "Mecánicas"
+  },
+  "item.label.Düşmanlar": {
+    "message": "Enemigos"
+  },
+  "item.label.Rehberler": {
+    "message": "Guías"
+  },
+  "item.label.GitHub": {
+    "message": "GitHub"
+  }
+}

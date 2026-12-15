@@ -4,10 +4,27 @@ Nuvereth oyununun resmi wikisi. [Docusaurus](https://docusaurus.io) ile yapıld�
 
 **Site:** https://nomorevalidandcherrybyte.github.io/Nuvereth/
 
+## Diller
+
+Türkçe ana dildir ve kök adreste açılır. Diğer diller kendi adreslerinde yayınlanır ve sağ üstteki dil menüsünden seçilir:
+
+| Dil | Adres | Dosyalar |
+| --- | --- | --- |
+| Türkçe | `/Nuvereth/` | `docs/` |
+| English | `/Nuvereth/en/` | `i18n/en/` |
+| Deutsch | `/Nuvereth/de/` | `i18n/de/` |
+| Español | `/Nuvereth/es/` | `i18n/es/` |
+| Français | `/Nuvereth/fr/` | `i18n/fr/` |
+| Italiano | `/Nuvereth/it/` | `i18n/it/` |
+| 日本語 | `/Nuvereth/ja/` | `i18n/ja/` |
+
+Her dilin sayfaları `i18n/<dil>/docusaurus-plugin-content-docs/current/` altında, `docs/` ile aynı klasör yapısındadır. Kenar menüsü kategorileri `current.json`, üst menü ve alt bilgi `docusaurus-theme-classic/` dosyalarında çevrilir. Yeni bir dil eklemek için `docusaurus.config.js` içindeki dil listesine ekleyip `i18n/<dil>/` klasörünü oluşturmak yeterli.
+
 ## Klasör yapısı
 
 ```
-docs/                 Wiki sayfaları (her .md dosyası bir sayfa)
+docs/                 Türkçe wiki sayfaları (her .md dosyası bir sayfa)
+i18n/                 Diğer dillerin çevirileri
   index.md            Ana sayfa
   oyun-hakkinda/      Genel bakış, hikâye, kontroller
   karakterler/        Karakter sayfaları

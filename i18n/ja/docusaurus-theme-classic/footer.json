@@ -1,0 +1,26 @@
+{
+  "link.title.Wiki": {
+    "message": "Wiki"
+  },
+  "link.title.Katkı": {
+    "message": "協力する"
+  },
+  "link.item.label.Ana Sayfa": {
+    "message": "ホーム"
+  },
+  "link.item.label.Başlangıç Rehberi": {
+    "message": "はじめてガイド"
+  },
+  "link.item.label.Kontroller": {
+    "message": "操作方法"
+  },
+  "link.item.label.Krallık Haritası": {
+    "message": "王国の地図"
+  },
+  "link.item.label.Wikiye Nasıl Katkı Verilir?": {
+    "message": "協力のしかた"
+  },
+  "link.item.label.GitHub": {
+    "message": "GitHub"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "sidebar.wikiSidebar.category.Oyun Hakkında": {
+    "message": "ゲームについて"
+  },
+  "sidebar.wikiSidebar.category.Oyun Hakkında.link.generated-index.title": {
+    "message": "ゲームについて"
+  },
+  "sidebar.wikiSidebar.category.Oyun Hakkında.link.generated-index.description": {
+    "message": "Nuvereth の概要：物語、操作方法、設定、アクセシビリティ、カスタムルーム。"
+  },
+  "sidebar.wikiSidebar.category.Mekanikler": {
+    "message": "システム"
+  },
+  "sidebar.wikiSidebar.category.Mekanikler.link.generated-index.title": {
+    "message": "システム"
+  },
+  "sidebar.wikiSidebar.category.Mekanikler.link.generated-index.description": {
+    "message": "Nuvereth のルールと仕組み：命、炎、戦闘、術、力、探索。"
+  },
+  "sidebar.wikiSidebar.category.Bölgeler": {
+    "message": "地域"
+  },
+  "sidebar.wikiSidebar.category.Düşmanlar": {
+    "message": "敵"
+  },
+  "sidebar.wikiSidebar.category.Düşmanlar.link.generated-index.title": {
+    "message": "敵"
+  },
+  "sidebar.wikiSidebar.category.Düşmanlar.link.generated-index.description": {
+    "message": "王国の番人たちと、闇に住むそのほかのもの。"
+  },
+  "sidebar.wikiSidebar.category.Eşyalar": {
+    "message": "アイテム"
+  },
+  "sidebar.wikiSidebar.category.Eşyalar.link.generated-index.title": {
+    "message": "アイテム"
+  },
+  "sidebar.wikiSidebar.category.Eşyalar.link.generated-index.description": {
+    "message": "収集アイテムと Wax Seal。"
+  },
+  "sidebar.wikiSidebar.category.Karakterler": {
+    "message": "キャラクター"
+  },
+  "sidebar.wikiSidebar.category.Karakterler.link.generated-index.title": {
+    "message": "キャラクター"
+  },
+  "sidebar.wikiSidebar.category.Karakterler.link.generated-index.description": {
+    "message": "Wickling と、王国で出会うそのほかのキャラクター。"
+  },
+  "sidebar.wikiSidebar.category.Rehberler": {
+    "message": "ガイド"
+  },
+  "sidebar.wikiSidebar.category.Rehberler.link.generated-index.title": {
+    "message": "ガイド"
+  },
+  "sidebar.wikiSidebar.category.Rehberler.link.generated-index.description": {
+    "message": "はじめての人向けのガイドと、降りてゆく前に知っておきたいこと。"
+  },
+  "sidebar.wikiSidebar.category.Katkı": {
+    "message": "協力する"
+  },
+  "sidebar.wikiSidebar.category.Katkı.link.generated-index.title": {
+    "message": "協力する"
+  },
+  "sidebar.wikiSidebar.category.Katkı.link.generated-index.description": {
+    "message": "Wiki に協力する方法。"
+  }
+}

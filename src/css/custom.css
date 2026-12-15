@@ -8,7 +8,10 @@
   --nv-gold-light: #f2de9d;
   --nv-gold-deep: #cfa672;
   --nv-ink: #0b1010;
-  --nv-heading-font: 'Cinzel', 'Trajan Pro', 'Times New Roman', serif;
+  /* Cinzel küçük harfleri büyük harf gibi çizdiği için yalnızca İngilizce logo yazısında kullanılır;
+     Türkçe 'i/İ' ayrımı bozulmasın diye başlıklarda gerçek küçük harfli Cormorant Garamond var. */
+  --nv-logo-font: 'Cinzel', 'Trajan Pro', 'Times New Roman', serif;
+  --nv-heading-font: 'Cormorant Garamond', 'Garamond', 'Times New Roman', serif;
 
   /* Açık tema (isteyen için): parşömen zemin, bronz vurgu */
   --ifm-color-primary: #8a6a2f;
@@ -72,9 +75,11 @@
 }
 
 .navbar__title {
-  font-family: var(--nv-heading-font);
+  font-family: var(--nv-logo-font);
   font-weight: 600;
   letter-spacing: 0.08em;
+  /* İngilizce ad: Türkçe sayfada 'i' noktalı 'İ' olmasın */
+  font-feature-settings: 'locl' 0;
 }
 
 .navbar__logo img {
@@ -84,13 +89,23 @@
 /* Başlıklar: logodaki gibi Cinzel */
 .markdown h1,
 .markdown h2,
+.markdown h3,
 .footer__title {
   font-family: var(--nv-heading-font);
-  letter-spacing: 0.03em;
+  font-weight: 700;
+  letter-spacing: 0.01em;
 }
 
 .markdown h1 {
-  font-weight: 600;
+  font-size: 2.9rem;
+}
+
+.markdown h2 {
+  font-size: 2rem;
+}
+
+.markdown h3 {
+  font-size: 1.45rem;
 }
 
 [data-theme='dark'] .markdown h2 {
@@ -144,7 +159,13 @@
 }
 
 /* Alt bilgi */
+.footer--dark {
+  --ifm-footer-background-color: #070c0c;
+}
+
 .footer__logo {
+  width: min(280px, 80vw);
+  height: auto;
   max-width: 280px;
   margin-bottom: 0.5rem;
   opacity: 0.95;
@@ -166,4 +187,18 @@
 /* Wickling portresi sayfada çok büyük görünmesin */
 .markdown img[src*='wickling'] {
   max-width: 300px;
+}
+
+/* Ana sayfa görseli: dar ekranda ortadaki sahneyi büyüterek göster */
+@media (max-width: 768px) {
+  .markdown img[src*='hero'] {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  .markdown h1 {
+    font-size: 2.2rem;
+  }
 }

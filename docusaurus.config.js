@@ -67,9 +67,9 @@ const config = {
     {tagName: 'link', attributes: {rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: 'anonymous'}},
   ],
 
-  // Başlıklarda kullanılan, oyunun logosuna uyan serif yazı tipi
+  // Başlıklar için Cormorant Garamond, "Nuvereth Wiki" yazısı için logoya uyan Cinzel
   stylesheets: [
-    'https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&display=swap',
+    'https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Cormorant+Garamond:wght@600;700&display=swap',
   ],
 
   i18n: {

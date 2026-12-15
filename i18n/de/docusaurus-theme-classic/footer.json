@@ -1,0 +1,26 @@
+{
+  "link.title.Wiki": {
+    "message": "Wiki"
+  },
+  "link.title.Katkı": {
+    "message": "Mitmachen"
+  },
+  "link.item.label.Ana Sayfa": {
+    "message": "Startseite"
+  },
+  "link.item.label.Başlangıç Rehberi": {
+    "message": "Einsteigerratgeber"
+  },
+  "link.item.label.Kontroller": {
+    "message": "Steuerung"
+  },
+  "link.item.label.Krallık Haritası": {
+    "message": "Karte des Königreichs"
+  },
+  "link.item.label.Wikiye Nasıl Katkı Verilir?": {
+    "message": "So kannst du mitmachen"
+  },
+  "link.item.label.GitHub": {
+    "message": "GitHub"
+  }
+}

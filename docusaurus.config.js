@@ -14,6 +14,12 @@ const BASE_PATH = '/Nuvereth/';
 // Çeviriler i18n/<dil>/ klasörlerindedir.
 const LOCALE = process.env.DOCUSAURUS_CURRENT_LOCALE ?? 'tr';
 
+// Yayın sırasında her dil ayrı derlenir (docusaurus build --locale <dil>). Bu durumda Docusaurus
+// adrese dil kodunu kendisi eklemediği için burada eklenir. Yerelde tüm diller birlikte
+// derlenirken (npm run build) NV_SINGLE_LOCALE ayarlı değildir ve Docusaurus bunu kendisi yapar.
+const SITE_BASE_URL =
+  process.env.NV_SINGLE_LOCALE && LOCALE !== 'tr' ? `${BASE_PATH}${LOCALE}/` : BASE_PATH;
+
 const TAGLINES = {
   tr: 'Nuvereth oyununun resmi wikisi',
   en: 'The official wiki of Nuvereth',
@@ -56,7 +62,7 @@ const config = {
   favicon: 'img/favicon.png',
 
   url: SITE_URL,
-  baseUrl: BASE_PATH,
+  baseUrl: SITE_BASE_URL,
   organizationName: 'nomorevalidAndcherrybyte',
   projectName: 'Nuvereth',
   trailingSlash: false,

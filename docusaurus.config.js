@@ -7,7 +7,7 @@ const STEAM_URL = 'https://store.steampowered.com/app/5829510/Nuvereth';
 
 // Kendi alan adını bağlarsan SITE_URL ve BASE_PATH değerlerini burada değiştir
 // (örnek: SITE_URL = 'https://wiki.nuvereth.com', BASE_PATH = '/').
-const SITE_URL = 'https://nomorevalidandcherrybyte.github.io';
+const SITE_URL = 'https://wiki.nomorevalid.com';
 const BASE_PATH = '/Nuvereth/';
 
 // Sitenin dilleri. Türkçe varsayılan dildir ve kök adreste (/Nuvereth/) açılır,

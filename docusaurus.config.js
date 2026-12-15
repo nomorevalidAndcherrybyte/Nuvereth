@@ -14,11 +14,6 @@ const BASE_PATH = '/Nuvereth/';
 // Çeviriler i18n/<dil>/ klasörlerindedir.
 const LOCALE = process.env.DOCUSAURUS_CURRENT_LOCALE ?? 'tr';
 
-// Yayın sırasında her dil ayrı derlenir (docusaurus build --locale <dil>). Bu durumda Docusaurus
-// adrese dil kodunu kendisi eklemediği için burada eklenir. Yerelde tüm diller birlikte
-// derlenirken (npm run build) NV_SINGLE_LOCALE ayarlı değildir ve Docusaurus bunu kendisi yapar.
-const SITE_BASE_URL =
-  process.env.NV_SINGLE_LOCALE && LOCALE !== 'tr' ? `${BASE_PATH}${LOCALE}/` : BASE_PATH;
 
 const TAGLINES = {
   tr: 'Nuvereth oyununun resmi wikisi',
@@ -62,7 +57,7 @@ const config = {
   favicon: 'img/favicon.png',
 
   url: SITE_URL,
-  baseUrl: SITE_BASE_URL,
+  baseUrl: BASE_PATH,
   organizationName: 'nomorevalidAndcherrybyte',
   projectName: 'Nuvereth',
   trailingSlash: false,
@@ -124,16 +119,18 @@ const config = {
     locales: ['tr', 'en', 'de', 'es', 'fr', 'it', 'pt-BR', 'ja', 'zh-Hans'].filter(
       (l) => l === 'tr' || fs.existsSync(`i18n/${l}`),
     ),
+    // Her dilin adresi açıkça yazılır. Yayında diller ayrı ayrı derlendiği için
+    // (docusaurus build --locale <dil>) Docusaurus bunları kendisi çıkaramıyor.
     localeConfigs: {
-      tr: {label: 'Türkçe', htmlLang: 'tr'},
-      en: {label: 'English', htmlLang: 'en'},
-      de: {label: 'Deutsch', htmlLang: 'de'},
-      es: {label: 'Español', htmlLang: 'es'},
-      fr: {label: 'Français', htmlLang: 'fr'},
-      it: {label: 'Italiano', htmlLang: 'it'},
-      'pt-BR': {label: 'Português (Brasil)', htmlLang: 'pt-BR'},
-      ja: {label: '日本語', htmlLang: 'ja'},
-      'zh-Hans': {label: '简体中文', htmlLang: 'zh-Hans'},
+      tr: {label: 'Türkçe', htmlLang: 'tr', baseUrl: BASE_PATH},
+      en: {label: 'English', htmlLang: 'en', baseUrl: `${BASE_PATH}en/`},
+      de: {label: 'Deutsch', htmlLang: 'de', baseUrl: `${BASE_PATH}de/`},
+      es: {label: 'Español', htmlLang: 'es', baseUrl: `${BASE_PATH}es/`},
+      fr: {label: 'Français', htmlLang: 'fr', baseUrl: `${BASE_PATH}fr/`},
+      it: {label: 'Italiano', htmlLang: 'it', baseUrl: `${BASE_PATH}it/`},
+      'pt-BR': {label: 'Português (Brasil)', htmlLang: 'pt-BR', baseUrl: `${BASE_PATH}pt-BR/`},
+      ja: {label: '日本語', htmlLang: 'ja', baseUrl: `${BASE_PATH}ja/`},
+      'zh-Hans': {label: '简体中文', htmlLang: 'zh-Hans', baseUrl: `${BASE_PATH}zh-Hans/`},
     },
   },
 

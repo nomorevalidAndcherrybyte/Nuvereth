@@ -36,7 +36,7 @@ jobs:
           for l in tr en de es fr it pt-BR ja zh-Hans; do
             [ "$l" = tr ] || [ -d "i18n/$l" ] || continue
             echo "::group::$l"
-            NV_SINGLE_LOCALE=1 npx docusaurus build --locale "$l" --out-dir "out/$l"
+            npx docusaurus build --locale "$l" --out-dir "out/$l"
             echo "::endgroup::"
             src="out/$l"
             [ -f "out/$l/$l/index.html" ] && src="out/$l/$l"
@@ -50,6 +50,9 @@ jobs:
           for l in en de es fr it pt-BR ja zh-Hans; do
             grep -q "/Nuvereth/$l/assets/js/main" "build/$l/index.html" || { echo "$l yanlış adresle derlendi"; exit 1; }
           done
+          # Dil menüsü diğer dillere gitmeli
+          grep -q 'href="/Nuvereth/ja/' build/en/index.html || { echo "dil menüsü bağlantıları yanlış"; exit 1; }
+          grep -q 'href="/Nuvereth/en/' build/index.html || { echo "dil menüsü bağlantıları yanlış"; exit 1; }
           test -f build/search-index.json || ls build | grep -q search-index
 
       - uses: actions/upload-pages-artifact@v3

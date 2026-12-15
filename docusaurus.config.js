@@ -26,17 +26,6 @@ const TAGLINES = {
   'zh-Hans': 'Nuvereth 官方 Wiki',
 };
 
-const MADE_WITH = {
-  tr: 'Docusaurus ile yapıldı.',
-  en: 'Built with Docusaurus.',
-  de: 'Erstellt mit Docusaurus.',
-  es: 'Hecho con Docusaurus.',
-  fr: 'Réalisé avec Docusaurus.',
-  it: 'Realizzato con Docusaurus.',
-  ja: 'Docusaurus で作成。',
-  'pt-BR': 'Feito com Docusaurus.',
-  'zh-Hans': '使用 Docusaurus 构建。',
-};
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
@@ -161,7 +150,7 @@ const config = {
             ],
           },
         ],
-        copyright: `© ${new Date().getFullYear()} Nuvereth. ${MADE_WITH[LOCALE] ?? MADE_WITH.tr}`,
+        copyright: `© ${new Date().getFullYear()} Nuvereth`,
       },
       prism: {
         theme: prismThemes.github,

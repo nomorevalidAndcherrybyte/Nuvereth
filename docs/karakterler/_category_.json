@@ -1,10 +1,10 @@
 {
   "label": "Karakterler",
-  "position": 3,
+  "position": 7,
   "link": {
     "type": "generated-index",
     "slug": "/karakterler",
     "title": "Karakterler",
-    "description": "Nuvereth'teki oynanabilir karakterler ve NPC'ler."
+    "description": "Wickling ve krallıkta karşılaşacağın diğer karakterler."
   }
 }

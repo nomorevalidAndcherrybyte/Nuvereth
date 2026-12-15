@@ -1,10 +1,10 @@
 {
   "label": "Mekanikler",
-  "position": 6,
+  "position": 3,
   "link": {
     "type": "generated-index",
     "slug": "/mekanikler",
     "title": "Mekanikler",
-    "description": "Nuvereth'in kuralları ve oyun sistemleri."
+    "description": "Nuvereth'in kuralları ve oyun sistemleri: can, alev, savaş, büyüler, güçler ve keşif."
   }
 }

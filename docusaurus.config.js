@@ -68,8 +68,8 @@ const config = {
       navbar: {
         title: 'Nuvereth Wiki',
         items: [
-          {to: '/karakterler', label: 'Karakterler', position: 'left'},
-          {to: '/esyalar', label: 'Eşyalar', position: 'left'},
+          {to: '/bolgeler', label: 'Bölgeler', position: 'left'},
+          {to: '/mekanikler', label: 'Mekanikler', position: 'left'},
           {to: '/dusmanlar', label: 'Düşmanlar', position: 'left'},
           {to: '/rehberler', label: 'Rehberler', position: 'left'},
           {href: REPO_URL, label: 'GitHub', position: 'right'},
@@ -83,6 +83,8 @@ const config = {
             items: [
               {label: 'Ana Sayfa', to: '/'},
               {label: 'Başlangıç Rehberi', to: '/rehberler/baslangic-rehberi'},
+              {label: 'Kontroller', to: '/oyun-hakkinda/kontroller'},
+              {label: 'Krallık Haritası', to: '/bolgeler'},
             ],
           },
           {

@@ -2,8 +2,9 @@
 import fs from 'node:fs';
 import {themes as prismThemes} from 'prism-react-renderer';
 
-const REPO_URL = 'https://github.com/nomorevalidAndcherrybyte/Nuvereth';
 const STEAM_URL = 'https://store.steampowered.com/app/5829510/Nuvereth';
+// Alt bilgideki yıl. Oyun 2027'de çıkıyor; sonraki yıllarda kendiliğinden ilerler.
+const YIL = Math.max(2027, new Date().getFullYear());
 
 // Kendi alan adını bağlarsan SITE_URL ve BASE_PATH değerlerini burada değiştir
 // (örnek: SITE_URL = 'https://wiki.nuvereth.com', BASE_PATH = '/').
@@ -59,8 +60,6 @@ const config = {
 
   url: SITE_URL,
   baseUrl: BASE_PATH,
-  organizationName: 'nomorevalidAndcherrybyte',
-  projectName: 'Nuvereth',
   trailingSlash: false,
 
   onBrokenLinks: 'warn',
@@ -145,9 +144,8 @@ const config = {
         docs: {
           routeBasePath: '/',
           sidebarPath: './sidebars.js',
-          editUrl: `${REPO_URL}/edit/main/`,
-          // "Bu sayfayı düzenle" bağlantısı her dilde o dilin dosyasını açar.
-          editLocalizedFiles: true,
+          // Katkı rehberi sitede yayınlanmaz. Diğer satırlar Docusaurus'un kendi varsayılanları.
+          exclude: ['katki/**', '**/_*.{js,jsx,ts,tsx,md,mdx}', '**/_*/**', '**/*.test.{js,jsx,ts,tsx}', '**/__tests__/**'],
           // ":::spoiler[Başlık] ... :::" ile bulanık, tıklayınca açılan spoiler kutusu
           admonitions: {keywords: ['spoiler'], extendDefaults: true},
         },
@@ -160,11 +158,9 @@ const config = {
           blogSidebarTitle: 'Son güncellemeler',
           blogSidebarCount: 'ALL',
           showReadingTime: false,
-          editUrl: `${REPO_URL}/edit/main/`,
-          editLocalizedFiles: true,
           onInlineAuthors: 'ignore',
           onUntruncatedBlogPosts: 'ignore',
-          feedOptions: {type: 'all', copyright: `© ${new Date().getFullYear()} Nuvereth`},
+          feedOptions: {type: 'all', copyright: `© ${YIL} Nuvereth`},
         },
         theme: {
           customCss: './src/css/custom.css',
@@ -180,8 +176,9 @@ const config = {
       image: 'img/marka/sosyal.jpg',
       metadata: [{name: 'theme-color', content: '#060a16'}],
       colorMode: {
-        // Site her zaman koyu temayla açılır; ziyaretçi isterse açık temaya geçebilir.
+        // Site yalnız koyu temadadır, tema düğmesi yoktur.
         defaultMode: 'dark',
+        disableSwitch: true,
         respectPrefersColorScheme: false,
       },
       docs: {
@@ -204,7 +201,6 @@ const config = {
           {type: 'custom-motionToggle', position: 'right'},
           {type: 'localeDropdown', position: 'right'},
           {href: STEAM_URL, label: 'Steam', position: 'right'},
-          {href: REPO_URL, label: 'GitHub', position: 'right'},
         ],
       },
       footer: {
@@ -218,19 +214,17 @@ const config = {
               {label: 'Başlangıç Rehberi', to: '/rehberler/baslangic-rehberi'},
               {label: 'Kontroller', to: '/oyun-hakkinda/kontroller'},
               {label: 'Krallık Haritası', to: '/bolgeler'},
+            ],
+          },
+          {
+            title: 'Nuvereth',
+            items: [
               {label: 'Güncellemeler', to: '/guncellemeler'},
               {label: 'Steam', href: STEAM_URL},
             ],
           },
-          {
-            title: 'Katkı',
-            items: [
-              {label: 'Wikiye Nasıl Katkı Verilir?', to: '/katki/wikiye-katki'},
-              {label: 'GitHub', href: REPO_URL},
-            ],
-          },
         ],
-        copyright: `© ${new Date().getFullYear()} Nuvereth`,
+        copyright: `© ${YIL} Nuvereth`,
       },
       prism: {
         theme: prismThemes.github,

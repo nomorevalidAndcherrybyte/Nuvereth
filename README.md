@@ -34,7 +34,7 @@ i18n/                 Diğer dillerin çevirileri
   dusmanlar/          Düşman ve boss sayfaları
   mekanikler/         Oyun sistemleri
   rehberler/          Rehberler
-  katki/              Katkı rehberi
+  katki/              Katkı rehberi (sitede yayınlanmaz)
 sablonlar/            Yeni sayfa açmak için boş şablonlar
 static/img/           Görseller (sayfalarda /img/dosya.png olarak kullanılır)
 src/css/custom.css    Renkler ve stil

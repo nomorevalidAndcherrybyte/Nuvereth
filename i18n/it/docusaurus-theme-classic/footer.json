@@ -2,8 +2,8 @@
   "link.title.Wiki": {
     "message": "Wiki"
   },
-  "link.title.Katkı": {
-    "message": "Contribuire"
+  "link.title.Nuvereth": {
+    "message": "Nuvereth"
   },
   "link.item.label.Ana Sayfa": {
     "message": "Home"
@@ -16,12 +16,6 @@
   },
   "link.item.label.Krallık Haritası": {
     "message": "Mappa del regno"
-  },
-  "link.item.label.Wikiye Nasıl Katkı Verilir?": {
-    "message": "Come contribuire"
-  },
-  "link.item.label.GitHub": {
-    "message": "GitHub"
   },
   "link.item.label.Güncellemeler": {
     "message": "Aggiornamenti",

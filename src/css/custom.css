@@ -331,8 +331,7 @@ html[data-theme='dark'] {
   transform: scaleX(1);
 }
 
-.navbar__items .navbar__link[aria-haspopup]::after,
-.navbar__items .navbar__link.header-github-link::after {
+.navbar__items .navbar__link[aria-haspopup]::after {
   display: none;
 }
 
@@ -436,7 +435,7 @@ html[data-theme='dark'] {
 }
 
 @media (min-width: 997px) and (max-width: 1160px) {
-  /* Steam ve GitHub bağlantıları alt bilgide de var */
+  /* Steam bağlantısı alt bilgide de var */
   .navbar__items--right > a.navbar__link {
     display: none;
   }
@@ -489,6 +488,17 @@ html[data-theme='dark'] {
   border-radius: var(--ifm-menu-link-border-radius, 0.25rem);
   font: inherit;
   text-align: left;
+  border: 0;
+  background: none;
+  color: var(--ifm-menu-color);
+  cursor: pointer;
+}
+
+/* Telefonda bu düğme açılan menüdedir; üst çubuktaki arama simgesinin altına binmesin */
+@media (max-width: 996px) {
+  .navbar__items--right > .nv-motion-toggle {
+    display: none;
+  }
 }
 
 /* ---------- Mum ışığı imleç ---------- */

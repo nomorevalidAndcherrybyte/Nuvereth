@@ -18,5 +18,3 @@ Le wiki officiel de Nuvereth ouvre aujourd'hui en neuf langues : Türkçe, Engli
 ## La suite
 
 Les notes de mise à jour du jeu et les annonces du wiki seront publiées ici.
-
-Tu as repéré une erreur ou tu veux ajouter quelque chose ? Consulte [Comment contribuer](/katki/wikiye-katki).

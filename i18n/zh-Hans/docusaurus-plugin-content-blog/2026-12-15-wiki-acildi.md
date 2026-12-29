@@ -18,5 +18,3 @@ Nuvereth 官方 Wiki 今天正式上线，提供九种语言：Türkçe, English
 ## 接下来
 
 游戏的更新说明和 Wiki 公告将在这里发布。
-
-发现了错误，或者想补充些什么？请看 [如何参与贡献](/katki/wikiye-katki)。

@@ -18,5 +18,3 @@ Nuvereth'in resmi wikisi bugün dokuz dilde açıldı: Türkçe, English, Deutsc
 ## Bundan sonra
 
 Oyunun yama notları ve wiki duyuruları bu sayfada yayımlanacak.
-
-Bir hata görürsen ya da eklemek istediğin bir bilgi varsa [katkı sayfasına](/katki/wikiye-katki) göz at.

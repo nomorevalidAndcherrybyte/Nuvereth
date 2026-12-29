@@ -3,45 +3,46 @@ sidebar_position: 5
 title: "The Silent Belfry"
 description: "Le clocher où les cloches ont perdu la voix."
 image: /img/og/silent-belfry.jpg
+hide_title: true
+hide_table_of_contents: true
+displayed_sidebar: null
+pagination_prev: null
+pagination_next: null
+mdx:
+  format: mdx
 ---
 
-# The Silent Belfry
+import {Bolge} from '@site/src/components/Gece';
+import defter from '@site/src/data/defter/fr.json';
 
-> _Where the bells forgot their voice._ Là où les cloches ont perdu la voix.
+<Bolge
+  slug="silent-belfry"
+  soz={"Là où les cloches ont perdu la voix."}
+  notlar={{"1": "La montée depuis la Bell Tower.", "5": "Venteux. Attends l'accalmie."}}
+  baglantilar={"[The Drowned Nave](/bolgeler/drowned-nave)"}
+  veri={defter}>
 
-![The Silent Belfry](/img/ekran/silent-belfry.webp)
-
-| Caractéristique | Infos |
-| --- | --- |
-| **Salles** | 9 |
-| **Altars** | 2 |
-| **Gardien** | [The Bellwarden](/dusmanlar/bekciler/the-bellwarden) |
-| **Relié à** | [The Drowned Nave](/bolgeler/drowned-nave) |
+<div className="nv-iki">
+<div className="nv-anlati">
 
 Salles de cordes, planchers brisés et cloches qui refusent de sonner. Seule une chute de feu les réveille. Sur la coursive extérieure, le vent mord : attends l'accalmie. Trois cloches chantent un seul chant ; la pierre se souvient de l'ordre.
 
 On y monte depuis la Bell Tower. Une longue chaîne de salles vers l'est : le Rope Hall, les planchers brisés, la First Bell, l'Outer Walk balayé par le vent, les carillons et enfin la Great Bell Chamber.
 
-## Carte
-
-![Carte : The Silent Belfry](/img/harita/silent-belfry.webp)
-
-## Salles
-
-| # | Salle | Remarque |
-| --- | --- | --- |
-| 1 | Bell Stair | La montée depuis la Bell Tower |
-| 2 | The Rope Hall |  |
-| 3 | Broken Floors |  |
-| 4 | The First Bell | Altar |
-| 5 | The Outer Walk | Venteux. Attends l'accalmie. |
-| 6 | Chime Loft |  |
-| 7 | Counterweight Shaft |  |
-| 8 | Ringer's Landing | Altar |
-| 9 | The Great Bell Chamber | Gardien |
+</div>
+<div className="nv-ipucu">
 
 ## Conseils
 
 - Réveille les cloches muettes avec [Cinder Rain](/mekanikler/buyuler#cinder-rain).
 - Trois cloches chantent un seul chant. La pierre se souvient de l'ordre.
 - Méfie-toi de ce qui pend la tête en bas aux cordes des cloches (voir [Ropewalker](/dusmanlar/karanligin-sakinleri#ropewalker)).
+
+</div>
+</div>
+
+## Carte
+
+![Carte : The Silent Belfry](/img/harita/silent-belfry.webp)
+
+</Bolge>

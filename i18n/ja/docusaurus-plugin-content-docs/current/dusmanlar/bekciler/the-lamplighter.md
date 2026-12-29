@@ -3,34 +3,37 @@ sidebar_position: 3
 title: "The Lamplighter"
 description: "最後の灯の守り手。Lanternrest の番人。"
 image: /img/og/the-lamplighter.jpg
+hide_title: true
+hide_table_of_contents: true
+displayed_sidebar: null
+pagination_prev: null
+pagination_next: null
+mdx:
+  format: mdx
 ---
 
-# The Lamplighter
+import {Bekci} from '@site/src/components/Gece';
+import defter from '@site/src/data/defter/ja.json';
 
-> _Keeper of the Last Light_ · 最後の灯の守り手
+<Bekci
+  slug="the-lamplighter"
+  unvan={"最後の灯の守り手"}
+  bilgiler={[["部屋", "The Lantern Room"], ["装甲", "あり。攻撃を受けてもひるまない"]]}
+  giris={"塔の頂にいる。"}
+  saldirilar={[["鉤の振り", "近くにいると竿を後ろに引き、前方の広い範囲を薙ぎ払う。"], ["ランタン投げ", "離れていると、ランタンを掲げて三つの熱い残り火を投げる。"], ["跳躍", "およそ三回に一回、こちらへ飛びかかり、着地点が揺れる。ジャンプでかわそう。"], ["残り火の波", "離れていると、ときおり竿を地面に打ちつけ、炎が床を走る。跳び越えよう。"]]}
+  veri={defter}>
 
-![The Lamplighter](/img/bekci/bekci-the-lamplighter.webp)
-
-| 項目 | 内容 |
-| --- | --- |
-| **地域** | [Lanternrest](/bolgeler/lanternrest) |
-| **部屋** | The Lantern Room |
-| **体力** | 34 |
-| **装甲** | あり。攻撃を受けてもひるまない |
-
-塔の頂にいる。
-
-## 攻撃
-
-- **鉤の振り:** 近くにいると竿を後ろに引き、前方の広い範囲を薙ぎ払う。
-- **ランタン投げ:** 離れていると、ランタンを掲げて三つの熱い残り火を投げる。
-- **跳躍:** およそ三回に一回、こちらへ飛びかかり、着地点が揺れる。ジャンプでかわそう。
+<div className="nv-iki">
+<div>
 
 ## 後半
 
 _体力が半分になると_
 
 速くなり、ランタン投げの残り火が五つになる。ときどきランタンを高く掲げると部屋が暗くなり、八つの残り火を扇状にばらまく。
+
+</div>
+<div>
 
 ## 攻略
 
@@ -40,4 +43,7 @@ _体力が半分になると_
 
 Wax Seal の枠がひとつ増える。Lanternrest の最後の灯がともる。
 
-[← 番人たち一覧](/dusmanlar/bekciler)
+</div>
+</div>
+
+</Bekci>

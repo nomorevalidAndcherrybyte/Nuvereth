@@ -3,33 +3,37 @@ sidebar_position: 8
 title: "The Wickmother"
 description: "Quien cuida los jardines de velas. El guardián de The Candle Gardens."
 image: /img/og/the-wickmother.jpg
+hide_title: true
+hide_table_of_contents: true
+displayed_sidebar: null
+pagination_prev: null
+pagination_next: null
+mdx:
+  format: mdx
 ---
 
-# The Wickmother
+import {Bekci} from '@site/src/components/Gece';
+import defter from '@site/src/data/defter/es.json';
 
-> _Who Tends the Candle Gardens_ · Quien cuida los jardines de velas
+<Bekci
+  slug="the-wickmother"
+  unvan={"Quien cuida los jardines de velas"}
+  bilgiler={[["Sala", "The Wickmother's Bower"]]}
+  giris={"Lo enorme que duerme más allá del seto en The Candle Gardens."}
+  saldirilar={[["Látigo de mecha", "Alza un brazo, una línea de brasa se enciende en él y luego restalla contra el suelo como un látigo. El brazo tendido en el suelo quema: sáltalo."], ["Lluvia de capullos", "Su corona brilla y lanza capullos de cera en arco. Dejan charcos que arden un momento."], ["Riada de cera caliente", "Primero el suelo enrojece y luego la cera hirviendo se extiende desde sus raíces. Abre las flores de vela de la arena con un Flare o un golpe y súbete a sus pétalos."]]}
+  veri={defter}>
 
-![The Wickmother](/img/bekci/bekci-the-wickmother.webp)
-
-| Característica | Datos |
-| --- | --- |
-| **Región** | [The Candle Gardens](/bolgeler/candle-gardens) |
-| **Sala** | The Wickmother's Bower |
-| **Vida** | 72 |
-
-Lo enorme que duerme más allá del seto en The Candle Gardens.
-
-## Ataques
-
-- **Látigo de mecha:** Alza un brazo, una línea de brasa se enciende en él y luego restalla contra el suelo como un látigo. El brazo tendido en el suelo quema: sáltalo.
-- **Lluvia de capullos:** Su corona brilla y lanza capullos de cera en arco. Dejan charcos que arden un momento.
-- **Riada de cera caliente:** Primero el suelo enrojece y luego la cera hirviendo se extiende desde sus raíces. Abre las flores de vela de la arena con un Flare o un golpe y súbete a sus pétalos.
+<div className="nv-iki">
+<div>
 
 ## Segunda mitad
 
 _Cuando su vida baja a la mitad_
 
-Se arranca las raíces y se arrastra por la arena. Su corona crece, los latigazos llegan de dos en dos, a distancia lanza un brazo para atraerte y las riadas llegan más a menudo.
+Se libera de sus raíces, se eleva y flota por la arena. Su corona crece, los latigazos llegan de dos en dos, a distancia lanza un brazo para atraerte y las riadas llegan más a menudo.
+
+</div>
+<div>
 
 ## Táctica
 
@@ -40,4 +44,7 @@ Se arranca las raíces y se arrastra por la arena. Su corona crece, los latigazo
 
 [Wick Lash](/mekanikler/gucler#wick-lash).
 
-[← Todos los guardianes](/dusmanlar/bekciler)
+</div>
+</div>
+
+</Bekci>

@@ -3,32 +3,35 @@ sidebar_position: 2
 title: "The Censer Trio"
 description: "Coro del Humo Ahogado. El guardián de The Drowned Nave."
 image: /img/og/the-censer-trio.jpg
+hide_title: true
+hide_table_of_contents: true
+displayed_sidebar: null
+pagination_prev: null
+pagination_next: null
+mdx:
+  format: mdx
 ---
 
-# The Censer Trio
+import {Bekci} from '@site/src/components/Gece';
+import defter from '@site/src/data/defter/es.json';
 
-> _Choir of the Drowned Smoke_ · Coro del Humo Ahogado
+<Bekci
+  slug="the-censer-trio"
+  unvan={"Coro del Humo Ahogado"}
+  bilgiler={[["Sala", "Choir Balcony"], ["Acorazado", "Sí, no se tambalea al recibir golpes"]]}
+  giris={"Tres voces y muchísimo humo."}
+  saldirilar={[["La vanguardia", "Uno de los tres toma la delantera, camina hacia ti y descarga un golpe de incensario de largo alcance. La vanguardia cambia cada pocos segundos."], ["Brasas", "Los otros dos guardan las distancias y lanzan brasas por turnos."], ["Humo", "Por turnos sueltan humo hasta llenar el balcón."]]}
+  veri={defter}>
 
-![The Censer Trio](/img/bekci/bekci-the-censer-trio.webp)
-
-| Característica | Datos |
-| --- | --- |
-| **Región** | [The Drowned Nave](/bolgeler/drowned-nave) |
-| **Sala** | Choir Balcony |
-| **Vida** | 3 × 18 |
-| **Acorazado** | Sí, no se tambalea al recibir golpes |
-
-Tres voces y muchísimo humo.
-
-## Ataques
-
-- **La vanguardia:** Uno de los tres toma la delantera, camina hacia ti y descarga un golpe de incensario de largo alcance. La vanguardia cambia cada pocos segundos.
-- **Brasas:** Los otros dos guardan las distancias y lanzan brasas por turnos.
-- **Humo:** Por turnos sueltan humo hasta llenar el balcón.
+<div className="nv-iki">
+<div>
 
 ## Cuando quedan menos
 
 Cuando quedan dos, todos aceleran y el humo y las brasas se vuelven más densos. Cuando queda uno, el último sacerdote se enfurece: muy rápido, siempre en vanguardia, lanza un abanico de tres brasas y el humo cubre todo el balcón.
+
+</div>
+<div>
 
 ## Táctica
 
@@ -39,4 +42,7 @@ Cuando quedan dos, todos aceleran y el humo y las brasas se vuelven más densos.
 
 Una ranura más para Wax Seal.
 
-[← Todos los guardianes](/dusmanlar/bekciler)
+</div>
+</div>
+
+</Bekci>

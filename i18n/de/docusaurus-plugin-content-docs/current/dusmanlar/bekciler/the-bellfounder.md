@@ -3,32 +3,36 @@ sidebar_position: 7
 title: "The Bellfounder"
 description: "Der die stummen Glocken goss. Der Hüter von Bellfounder's Hall."
 image: /img/og/the-bellfounder.jpg
+hide_title: true
+hide_table_of_contents: true
+displayed_sidebar: null
+pagination_prev: null
+pagination_next: null
+mdx:
+  format: mdx
 ---
 
-# The Bellfounder
+import {Bekci} from '@site/src/components/Gece';
+import defter from '@site/src/data/defter/de.json';
 
-> _Who Cast the Silent Bells_ · Der die stummen Glocken goss
+<Bekci
+  slug="the-bellfounder"
+  unvan={"Der die stummen Glocken goss"}
+  bilgiler={[["Raum", "The Founder's Heart"], ["Gepanzert", "Ja, Treffer bringen ihn nicht ins Wanken"]]}
+  saldirilar={[["Hammerschlag", "Er lässt den Hammer niedersausen, und Flammenzungen jagen zu beiden Seiten über den Boden. Spring darüber."], ["Kellenschwung", "Bist du nah, gießt er einen Bogen aus Bronze vor sich; Pfützen brennen ein paar Sekunden."], ["Schüren", "Ab und zu geht er zur Esse in der Mitte und glüht glutrot. Glühend ist er schnell, und deine Klinge macht nur halben Schaden."]]}
+  veri={defter}>
 
-![The Bellfounder](/img/bekci/bekci-the-bellfounder.webp)
-
-| Eigenschaft | Info |
-| --- | --- |
-| **Region** | [Bellfounder's Hall](/bolgeler/bellfounders-hall) |
-| **Raum** | The Founder's Heart |
-| **Lebenspunkte** | 64 |
-| **Gepanzert** | Ja, Treffer bringen ihn nicht ins Wanken |
-
-## Angriffe
-
-- **Hammerschlag:** Er lässt den Hammer niedersausen, und Flammenzungen jagen zu beiden Seiten über den Boden. Spring darüber.
-- **Kellenschwung:** Bist du nah, gießt er einen Bogen aus Bronze vor sich; Pfützen brennen ein paar Sekunden.
-- **Schüren:** Ab und zu geht er zur Esse in der Mitte und glüht glutrot. Glühend ist er schnell, und deine Klinge macht nur halben Schaden.
+<div className="nv-iki">
+<div>
 
 ## Zweite Hälfte
 
 _Sobald seine Lebenspunkte halbiert sind_
 
 Dem Hammerschlag folgt eine zweite Welle. Der Boden flutet abwechselnd von einer Seite, und die Tiegel an der Decke gießen auf dich herab.
+
+</div>
+<div>
 
 ## Taktik
 
@@ -40,4 +44,7 @@ Dem Hammerschlag folgt eine zweite Welle. Der Boden flutet abwechselnd von einer
 
 Das Founder's Mark (der Schlüssel zur nächsten Region) und das Siegel [Annealed Heart](/esyalar/wax-sealler).
 
-[← Alle Hüter](/dusmanlar/bekciler)
+</div>
+</div>
+
+</Bekci>

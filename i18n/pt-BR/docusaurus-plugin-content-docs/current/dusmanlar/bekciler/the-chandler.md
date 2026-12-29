@@ -3,33 +3,37 @@ sidebar_position: 1
 title: "The Chandler"
 description: "Guardião das Velas Afogadas. O guardião de The Drowned Nave."
 image: /img/og/the-chandler.jpg
+hide_title: true
+hide_table_of_contents: true
+displayed_sidebar: null
+pagination_prev: null
+pagination_next: null
+mdx:
+  format: mdx
 ---
 
-# The Chandler
+import {Bekci} from '@site/src/components/Gece';
+import defter from '@site/src/data/defter/pt-BR.json';
 
-> _Keeper of the Drowned Candles_ · Guardião das Velas Afogadas
+<Bekci
+  slug="the-chandler"
+  unvan={"Guardião das Velas Afogadas"}
+  bilgiler={[["Sala", "The Apse"]]}
+  giris={"Enquanto os braços existirem, o corpo está protegido."}
+  saldirilar={[["Golpe de braço", "Um braço se ergue acima de você, brilha e desaba."], ["Varrida de braço", "Um braço varre o chão de lado."], ["Corpo protegido", "Enquanto restam braços, os golpes ricocheteiam no corpo. Corte todos os braços e o corpo fica exposto por alguns segundos antes que os braços sejam fundidos de novo."]]}
+  veri={defter}>
 
-![The Chandler](/img/bekci/bekci-the-chandler.webp)
-
-| Característica | Informação |
-| --- | --- |
-| **Região** | [The Drowned Nave](/bolgeler/drowned-nave) |
-| **Sala** | The Apse |
-| **Vida** | 50 |
-
-Enquanto os braços existirem, o corpo está protegido.
-
-## Ataques
-
-- **Golpe de braço:** Um braço se ergue acima de você, brilha e desaba.
-- **Varrida de braço:** Um braço varre o chão de lado.
-- **Corpo protegido:** Enquanto restam braços, os golpes ricocheteiam no corpo. Corte todos os braços e o corpo fica exposto por alguns segundos antes que os braços sejam fundidos de novo.
+<div className="nv-iki">
+<div>
 
 ## Segunda metade
 
 _Quando a vida dele cai pela metade_
 
 A sala escurece, os braços passam de dois para quatro e gotas de cera caem do teto.
+
+</div>
+<div>
 
 ## Tática
 
@@ -40,4 +44,7 @@ A sala escurece, os braços passam de dois para quatro e gotas de cera caem do t
 
 O poder [Flare Dash](/mekanikler/gucler). A porta da arena se abre.
 
-[← Todos os guardiões](/dusmanlar/bekciler)
+</div>
+</div>
+
+</Bekci>

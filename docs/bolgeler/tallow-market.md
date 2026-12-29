@@ -3,36 +3,37 @@ sidebar_position: 3
 title: Tallow Market
 description: Mumun satıldığı, artık sessiz pazar.
 image: /img/og/tallow-market.jpg
+hide_title: true
+hide_table_of_contents: true
+displayed_sidebar: null
+pagination_prev: null
+pagination_next: null
+mdx:
+  format: mdx
 ---
 
-# Tallow Market
+import {Bolge} from '@site/src/components/Gece';
+import defter from '@site/src/data/defter/tr.json';
 
-> _Where the wax is sold._ Mumun satıldığı yer.
+<Bolge
+  slug="tallow-market"
+  soz={"Mumun satıldığı yer."}
+  notlar={{"6": "Kapısı sertleşmiş mumla mühürlü."}}
+  baglantilar={"[The Drowned Nave](/bolgeler/drowned-nave) (Tallow Gate)"}
+  veri={defter}>
 
-![Tallow Market](/img/ekran/tallow-market.webp)
-
-| Özellik | Bilgi |
-| --- | --- |
-| **Oda** | 6 |
-| **Altar** | 1 |
-| **Bekçi** | [The Waxwright](/dusmanlar/bekciler/the-waxwright) |
-| **Bağlantılar** | [The Drowned Nave](/bolgeler/drowned-nave) (Tallow Gate) |
+<div className="nv-iki">
+<div className="nv-anlati">
 
 Tezgâhlar, daldırma kazanları ve fitil tavan araları, hepsi sessizliğe gömülmüş. Kalbindeki **Foundry** kapısı, oraya girmeyi hak edene kadar sertleşmiş mumla mühürlü kalır.
 
 Tallow Gate'in ötesindedir. Basamaklar pazar salonuna iner. Doğuda Dipping Vats, dar Wick Lofts ise Hall of Moulds'a ve Foundry'ye yükselir.
 
+</div>
+</div>
+
 ## Harita
 
 ![Tallow Market haritası](/img/harita/tallow-market.webp)
 
-## Odalar
-
-| # | Oda | Not |
-| --- | --- | --- |
-| 1 | Tallow Steps | |
-| 2 | Tallow Market | Altar |
-| 3 | Dipping Vats | |
-| 4 | Wick Lofts | |
-| 5 | Hall of Moulds | |
-| 6 | The Foundry | Bekçi. Kapısı sertleşmiş mumla mühürlü. |
+</Bolge>

@@ -3,33 +3,37 @@ sidebar_position: 8
 title: "The Wickmother"
 description: "Who Tends the Candle Gardens. The keeper of The Candle Gardens."
 image: /img/og/the-wickmother.jpg
+hide_title: true
+hide_table_of_contents: true
+displayed_sidebar: null
+pagination_prev: null
+pagination_next: null
+mdx:
+  format: mdx
 ---
 
-# The Wickmother
+import {Bekci} from '@site/src/components/Gece';
+import defter from '@site/src/data/defter/en.json';
 
-> _Who Tends the Candle Gardens_
+<Bekci
+  slug="the-wickmother"
+  unvan={"Who Tends the Candle Gardens"}
+  bilgiler={[["Room", "The Wickmother's Bower"]]}
+  giris={"The vast thing sleeping beyond the hedge in the Candle Gardens."}
+  saldirilar={[["Wick whip", "She raises an arm, an ember line glows along it, then it cracks down on the floor like a whip. An arm lying on the floor burns: jump over it."], ["Bud rain", "Her crown glows and she throws wax buds in arcs. They leave puddles that burn for a moment."], ["Hot wax flood", "The floor reddens first, then boiling wax spreads from her roots. Open the candle flowers in the arena with a Flare or a hit and climb onto their petals."]]}
+  veri={defter}>
 
-![The Wickmother](/img/bekci/bekci-the-wickmother.webp)
-
-| Property | Info |
-| --- | --- |
-| **Region** | [The Candle Gardens](/bolgeler/candle-gardens) |
-| **Room** | The Wickmother's Bower |
-| **Health** | 72 |
-
-The vast thing sleeping beyond the hedge in the Candle Gardens.
-
-## Attacks
-
-- **Wick whip:** She raises an arm, an ember line glows along it, then it cracks down on the floor like a whip. An arm lying on the floor burns: jump over it.
-- **Bud rain:** Her crown glows and she throws wax buds in arcs. They leave puddles that burn for a moment.
-- **Hot wax flood:** The floor reddens first, then boiling wax spreads from her roots. Open the candle flowers in the arena with a Flare or a hit and climb onto their petals.
+<div className="nv-iki">
+<div>
 
 ## Second half
 
 _Once its health is halved_
 
-She tears up her roots and crawls across the arena. Her crown grows, the whips come in pairs, at range she flings an arm out to pull you in, and the floods come more often.
+She breaks free of her roots, rises and drifts across the arena. Her crown grows, the whips come in pairs, at range she flings an arm out to pull you in, and the floods come more often.
+
+</div>
+<div>
 
 ## Tactics
 
@@ -40,4 +44,7 @@ She tears up her roots and crawls across the arena. Her crown grows, the whips c
 
 [Wick Lash](/mekanikler/gucler#wick-lash).
 
-[← All keepers](/dusmanlar/bekciler)
+</div>
+</div>
+
+</Bekci>

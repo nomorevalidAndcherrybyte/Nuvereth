@@ -26,6 +26,8 @@ Golpear para baixo um inimigo ou um leito de espinhos faz você quicar de volta 
 
 Quase tudo aqui embaixo avisa antes de se mover. Olhos brilham, braços se erguem, um sino se inclina, a água começa a borbulhar. Aprenda o aviso e você raramente será atingido.
 
+Os golpes pesados, aqueles com preparo longo, custam **2 Cera** em vez de 1. Quanto maior o aviso, mais alto o preço.
+
 Depois de levar um golpe, você fica intocável por um breve instante; use-o para se afastar.
 
 ## Perigos
@@ -35,7 +37,7 @@ Depois de levar um golpe, você fica intocável por um breve instante; use-o par
 | Espinhos | 1 Cera |
 | Água negra | 1 Cera |
 | Fogo | 1 Cera |
-| Metal derretido | 1 Cera |
+| Bronze derretido | 2 Cera (1 com [Annealed Heart](/esyalar/wax-sealler)) |
 
 Se sobreviver, você volta para o último chão seguro em que pisou.
 

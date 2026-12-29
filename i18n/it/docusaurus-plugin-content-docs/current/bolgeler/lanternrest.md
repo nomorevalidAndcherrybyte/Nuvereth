@@ -3,41 +3,44 @@ sidebar_position: 2
 title: "Lanternrest"
 description: "Le ultime strade illuminate, dove ardono ancora alcune lampade."
 image: /img/og/lanternrest.jpg
+hide_title: true
+hide_table_of_contents: true
+displayed_sidebar: null
+pagination_prev: null
+pagination_next: null
+mdx:
+  format: mdx
 ---
 
-# Lanternrest
+import {Bolge} from '@site/src/components/Gece';
+import defter from '@site/src/data/defter/it.json';
 
-> _The last lit streets._ Le ultime strade illuminate.
+<Bolge
+  slug="lanternrest"
+  soz={"Le ultime strade illuminate."}
+  notlar={{"1": "La scala che sale da The Drowned Nave.", "2": "Il banco del [Sealwright](/karakterler/sealwright)."}}
+  baglantilar={"[The Drowned Nave](/bolgeler/drowned-nave)"}
+  veri={defter}>
 
-![Lanternrest](/img/ekran/lanternrest.webp)
-
-| Caratteristica | Info |
-| --- | --- |
-| **Stanze** | 6 |
-| **Altar** | 2 |
-| **Custode** | [The Lamplighter](/dusmanlar/bekciler/the-lamplighter) |
-| **Da sapere** | Il banco del Sealwright |
-| **Collegata a** | [The Drowned Nave](/bolgeler/drowned-nave) |
+<div className="nv-iki">
+<div className="nv-anlati">
 
 Una piccola piazza dove ardono ancora alcune lampade. Qui il Sealwright tiene il suo banco, e la torre del Lamplighter si alza sopra i tetti. Ci tornerai spesso.
 
 Si raggiunge dalla **Lantern Stair** sopra il Narthex. Una piazza di lampade, il banco del Sealwright, i tetti e la torre del Lamplighter che sale verso la Lantern Room.
 
-## Mappa
-
-![Mappa: Lanternrest](/img/harita/lanternrest.webp)
-
-## Stanze
-
-| # | Stanza | Nota |
-| --- | --- | --- |
-| 1 | Lantern Stair | La scala che sale da The Drowned Nave |
-| 2 | Lanternrest | Altar, il banco del Sealwright |
-| 3 | Lamplit Rooftops |  |
-| 4 | Old Lamphouse |  |
-| 5 | Lamplighter's Tower | Altar |
-| 6 | The Lantern Room | Custode |
+</div>
+<div className="nv-ipucu">
 
 ## Consigli
 
 - Al banco qui monti i tuoi [Wax Seal](/esyalar/wax-sealler). Passa di qui prima di affrontare un custode.
+
+</div>
+</div>
+
+## Mappa
+
+![Mappa: Lanternrest](/img/harita/lanternrest.webp)
+
+</Bolge>

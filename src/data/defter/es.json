@@ -1,0 +1,602 @@
+[
+{
+"id": "HollowAcolyte",
+"k": "hollow-acolyte",
+"ad": "Hollow Acolyte",
+"bolge": "drowned-nave",
+"tur": "",
+"soz": [
+"Agitaban sus velas en las procesiones para bendecir a la multitud.",
+"La procesión terminó hace mucho, pero nadie les dijo que pararan."
+],
+"zayif": [
+"Sus ojos brillan antes de cada golpe.",
+"Retrocede y ataca mientras se recupera."
+]
+},
+{
+"id": "Wickhound",
+"k": "wickhound",
+"ad": "Wickhound",
+"bolge": "drowned-nave",
+"tur": "",
+"soz": [
+"Antaño guardaba las puertas de los ricos y ladraba a quien no tuviera llama.",
+"Se fundió sobre cuatro patas y ahora corre hacia cada luz que ve."
+],
+"zayif": [
+"Los golpes no detienen su embestida.",
+"Sáltalo y atácalo mientras derrapa para girar."
+]
+},
+{
+"id": "Dripling",
+"k": "dripling",
+"ad": "Dripling",
+"bolge": "drowned-nave",
+"tur": "",
+"soz": [
+"Una gota de cera que nunca llegó a caer de la bóveda.",
+"Aprendió la paciencia y espera a quien pase por debajo."
+],
+"zayif": [
+"Mira arriba antes de pasar por debajo.",
+"Si la golpeas mientras cuelga, cae al instante."
+]
+},
+{
+"id": "Snuffmoth",
+"k": "snuffmoth",
+"ad": "Snuffmoth",
+"bolge": "drowned-nave",
+"tur": "",
+"soz": [
+"Polillas gris ceniza que amaban la luz más que nada.",
+"Y como todos esos amantes, apagaban lo que abrazaban."
+],
+"zayif": [
+"Un Flare la atrae desde el doble de distancia.",
+"Mantén tu llama baja y golpea cuando se lance."
+]
+},
+{
+"id": "CenserBearer",
+"k": "censer-bearer",
+"ad": "Censer Bearer",
+"bolge": "drowned-nave",
+"tur": "",
+"soz": [
+"El coro caminaba con incienso para que los sermones olieran a cielo.",
+"Ahora el humo solo oculta cuán poca luz queda."
+],
+"zayif": [
+"Mantiene la distancia y deja humo detrás.",
+"Respóndele desde lejos con Ember Shot."
+]
+},
+{
+"id": "GloamWisp",
+"k": "gloam-wisp",
+"ad": "Gloam Wisp",
+"bolge": "drowned-nave",
+"tur": "",
+"soz": [
+"No es una criatura, sino un trozo de oscuridad que aprendió a moverse.",
+"Vive en el borde mismo de tu luz y espera a que se encoja."
+],
+"zayif": [
+"Dentro de tu luz no se le puede tocar.",
+"Un Flare lo abrasa y lo deja expuesto dos segundos."
+]
+},
+{
+"id": "SconceSnail",
+"k": "sconce-snail",
+"ad": "Sconce Snail",
+"bolge": "drowned-nave",
+"tur": "",
+"soz": [
+"Los sacristanes ponían velas en sus conchas para que los muros se alumbraran solos.",
+"Los sacristanes se fueron, pero los caracoles siguen haciendo su lenta ronda."
+],
+"zayif": [
+"Dos golpes rápidos lo apagan antes de que se esconda.",
+"Con la concha cerrada, las hojas rebotan."
+]
+},
+{
+"id": "ChandlerBoss",
+"k": "the-chandler",
+"ad": "The Chandler",
+"bolge": "drowned-nave",
+"tur": "bekci",
+"soz": [
+"El cerero del reino, que fundía cada cabo que traían los pobres.",
+"Los vertió todos en sí mismo y se hizo brazos con lo que no pudo vender."
+],
+"zayif": [
+"Mientras sus brazos sigan en pie, el cuerpo está protegido.",
+"Corta cada brazo y golpea el cuerpo antes de que vuelvan a fundirse."
+]
+},
+{
+"id": "CenserTrio",
+"k": "the-censer-trio",
+"ad": "The Censer Trio",
+"bolge": "drowned-nave",
+"tur": "bekci",
+"soz": [
+"Tres sacerdotes que jamás discreparon.",
+"Cuando se acabó la luz siguieron cantando a oscuras, cada uno esperando que otro callara primero."
+],
+"zayif": [
+"Ninguno se inmuta al recibir un golpe.",
+"Derríbalos de uno en uno, el último se enfurece."
+]
+},
+{
+"id": "LampTender",
+"k": "lamp-tender",
+"ad": "Lamp Tender",
+"bolge": "lanternrest",
+"tur": "",
+"soz": [
+"Cada noche subía a la torre para despabilar las mechas de Lanternrest.",
+"Aún sube y arroja su aceite a quien pueda apagarlas."
+],
+"zayif": [
+"Alza su farol antes de cada lanzamiento.",
+"Sáltale encima entre lanzamientos, retrocede si te acercas demasiado."
+]
+},
+{
+"id": "WickCrow",
+"k": "wick-crow",
+"ad": "Wick Crow",
+"bolge": "lanternrest",
+"tur": "",
+"soz": [
+"Los cuervos del farolero llevaban mechas encendidas de tejado en tejado.",
+"Olvidaron los tejados, pero no las mechas sobre sus cabezas."
+],
+"zayif": [
+"Su mecha brilla antes de lanzarse.",
+"Apártate y golpéalo mientras vuelve a subir."
+]
+},
+{
+"id": "LamplighterBoss",
+"k": "the-lamplighter",
+"ad": "The Lamplighter",
+"bolge": "lanternrest",
+"tur": "bekci",
+"soz": [
+"Durante cien años encendió cada farol de Lanternrest, uno a uno.",
+"Cuando se acabó el aceite siguió haciendo su ronda sin encender nada."
+],
+"zayif": [
+"Uno de cada tres ataques es un salto sobre ti.",
+"Salta cuando aterrice y sigue moviéndote, nunca se inmuta."
+]
+},
+{
+"id": "TallowHulk",
+"k": "tallow-hulk",
+"ad": "Tallow Hulk",
+"bolge": "tallow-market",
+"tur": "",
+"soz": [
+"Nacido del sebo sobrante de la fundición, amontonado demasiado alto para venderse.",
+"La mecha de su cabeza no es de nadie."
+],
+"zayif": [
+"Alza los brazos largo rato antes de golpear.",
+"Salta por encima de las brasas del suelo y ponte detrás."
+]
+},
+{
+"id": "WaxSpitter",
+"k": "wax-spitter",
+"ad": "Wax Spitter",
+"bolge": "tallow-market",
+"tur": "",
+"soz": [
+"Una boca de latón empotrada en el muro para vender cera caliente a cucharadas.",
+"Aún hierve, aunque hace años que nadie viene con una cuchara."
+],
+"zayif": [
+"Escupe dos veces y muerde a quien se acerca.",
+"Esquiva la mordida y golpea cuando la mandíbula se cierre."
+]
+},
+{
+"id": "CombNest",
+"k": "comb-nest",
+"ad": "Comb Nest",
+"bolge": "tallow-market",
+"tur": "",
+"soz": [
+"Las abejas del mercado siguieron haciendo cera mucho después de que se acabaran las flores.",
+"Sin nada que recoger, aprendieron a picar."
+],
+"zayif": [
+"Las avispas no paran mientras cuelgue el nido, así que rómpelo primero.",
+"Luego enfurecen tres segundos y se apagan."
+]
+},
+{
+"id": "WaxwrightBoss",
+"k": "the-waxwright",
+"ad": "The Waxwright",
+"bolge": "tallow-market",
+"tur": "bekci",
+"soz": [
+"Fundió cada vela del reino y grabó un precio en cada molde.",
+"Al final, el precio de la luz fue mayor que la luz misma."
+],
+"zayif": [
+"Cuando el cucharón golpea el suelo, dos olas corren hacia fuera.",
+"Sáltalas y luego acércate."
+]
+},
+{
+"id": "Weeper",
+"k": "weeper",
+"ad": "Weeper",
+"bolge": "weeping-cistern",
+"tur": "",
+"soz": [
+"Plañideras pagadas para llorar en los funerales de los ricos.",
+"El dinero se acabó, pero las lágrimas nunca aprendieron a parar."
+],
+"zayif": [
+"Flota hasta tu lado y sus ojos brillan antes de lanzar una lágrima.",
+"Salta las gotas y luego golpea."
+]
+},
+{
+"id": "BrineLeech",
+"k": "brine-leech",
+"ad": "Brine Leech",
+"bolge": "weeping-cistern",
+"tur": "",
+"soz": [
+"Engordó con la cera que se hundió al fondo de la cisterna.",
+"Ahora espera allí algo más cálido."
+],
+"zayif": [
+"Bajo el agua no se le puede golpear.",
+"Espera las burbujas y golpéala mientras está en el aire."
+]
+},
+{
+"id": "Votary",
+"k": "votary",
+"ad": "Votary",
+"bolge": "weeping-cistern",
+"tur": "",
+"soz": [
+"Llevaba una plegaria en cada perla, una por cada vela que se apagó demasiado pronto.",
+"No hace daño a nadie, solo se niega a que algo quede a oscuras."
+],
+"zayif": [
+"Los enemigos que caen cerca de él se levantan una vez más.",
+"Apágalo primero con Ember Shot, o golpéalo mientras envía sus perlas."
+]
+},
+{
+"id": "MournerBoss",
+"k": "the-mourner",
+"ad": "The Mourner",
+"bolge": "weeping-cistern",
+"tur": "bekci",
+"soz": [
+"Lloró por todos los que perdió el reino, y el reino lo perdió todo.",
+"Las lágrimas nunca se acaban, solo la vela."
+],
+"zayif": [
+"Salta un barrido bajo, quédate en el suelo ante uno alto.",
+"Fíjate hacia dónde retrae el brazo."
+]
+},
+{
+"id": "Ropewalker",
+"k": "ropewalker",
+"ad": "Ropewalker",
+"bolge": "silent-belfry",
+"tur": "",
+"soz": [
+"Los campaneros se ataban a las cuerdas para no perder un solo toque.",
+"Un día nadie vino a desatarlos."
+],
+"zayif": [
+"Tiembla antes de dejarse caer sobre ti.",
+"Es más vulnerable abajo, mientras vuelve a trepar."
+]
+},
+{
+"id": "Bellmoth",
+"k": "bellmoth",
+"ad": "Bellmoth",
+"bolge": "silent-belfry",
+"tur": "",
+"soz": [
+"Polillas pesadas que anidaban en las grandes campanas y engordaban con su calor.",
+"Aún acuden a cada toque, como si llamara a la cena."
+],
+"zayif": [
+"Una campana que suena la atrae unos segundos.",
+"Te olvida mientras gira alrededor del sonido."
+]
+},
+{
+"id": "Toller",
+"k": "toller",
+"ad": "Toller",
+"bolge": "silent-belfry",
+"tur": "",
+"soz": [
+"Los guardianes tocaban la campana por cada deuda vencida.",
+"Sus yelmos se volvieron campanas, y sus deudas, las cadenas que arrastran."
+],
+"zayif": [
+"Las hojas rebotan en su frente.",
+"Golpea por detrás mientras gira, Cinder Rain le agrieta el yelmo."
+]
+},
+{
+"id": "BellwardenBoss",
+"k": "the-bellwarden",
+"ad": "The Bellwarden",
+"bolge": "silent-belfry",
+"tur": "bekci",
+"soz": [
+"Guardó la gran campana tanto tiempo que se convirtió en ella.",
+"Su corazón aún se balancea dentro, tañendo para un reino que no puede oír."
+],
+"zayif": [
+"Tras caer de las vigas no puede incorporarse por un momento.",
+"Cae sobre él con Cinder Rain y su campana se agrieta."
+]
+},
+{
+"id": "Slagborn",
+"k": "slagborn",
+"ad": "Slagborn",
+"bolge": "bellfounders-hall",
+"tur": "",
+"soz": [
+"Lo que la fundición vertía nunca se tiraba de verdad.",
+"Se juntó en los fosos y aprendió a arrastrarse."
+],
+"zayif": [
+"En movimiento brilla y sigue blando.",
+"Cuando se detiene se encostra y las hojas rebotan."
+]
+},
+{
+"id": "MouldKeeper",
+"k": "mould-keeper",
+"ad": "Mould Keeper",
+"bolge": "bellfounders-hall",
+"tur": "",
+"soz": [
+"El guardián de los moldes de arcilla, que daba forma a cada campana antes de fundirla.",
+"Aún lanza arcilla a todo lo que no está terminado."
+],
+"zayif": [
+"Echa el brazo atrás antes de cada lanzamiento.",
+"Retrocede cuando te acercas, así que acorrálalo."
+]
+},
+{
+"id": "HollowCast",
+"k": "hollow-cast",
+"ad": "Hollow Cast",
+"bolge": "bellfounders-hall",
+"tur": "",
+"soz": [
+"Un caballero fundido en bronce para guardar la galería de modelos, vacío salvo por un fuego en el pecho.",
+"Duerme en un molde igual a todos los demás."
+],
+"zayif": [
+"Su escudo desvía las hojas de frente.",
+"Tras la estocada la espada queda extendida, golpea por detrás."
+]
+},
+{
+"id": "Fusewick",
+"k": "fusewick",
+"ad": "Fusewick",
+"bolge": "bellfounders-hall",
+"tur": "",
+"soz": [
+"Los fundidores llenaban la cera de pólvora para despertar los hornos fríos.",
+"A este le crecieron piernas, y aún busca algo que encender."
+],
+"zayif": [
+"Golpéalo y saldrá volando hacia atrás, estallando en el primer enemigo o muro que encuentre.",
+"Si la mecha casi se acaba, corre."
+]
+},
+{
+"id": "BellfounderBoss",
+"k": "the-bellfounder",
+"ad": "The Bellfounder",
+"bolge": "bellfounders-hall",
+"tur": "bekci",
+"soz": [
+"Fundía las campanas que sonaban por cada deuda y derretía velas viejas para hacerlas más pesadas.",
+"Nunca terminó la última."
+],
+"zayif": [
+"Al rojo vivo es rápido y las hojas apenas muerden.",
+"Vierte sobre él una cadena de agua y su cuerpo se agrieta."
+]
+},
+{
+"id": "LumenMoth",
+"k": "lumen-moth",
+"ad": "Lumen Moth",
+"bolge": "candle-gardens",
+"tur": "",
+"soz": [
+"Pequeñas polillas con alas de hoja que el jardinero criaba para llevar luz entre las flores.",
+"Ahora solo la toman."
+],
+"zayif": [
+"Se beben tu Glow y muerden cuando se agota.",
+"Golpea a la que esté llena y la luz vuelve a ti."
+]
+},
+{
+"id": "Thornwick",
+"k": "thornwick",
+"ad": "Thornwick",
+"bolge": "candle-gardens",
+"tur": "",
+"soz": [
+"Un rosal de cera que el jardinero plantó con mechas en lugar de espinas.",
+"Era hermoso, hasta que aprendió a lanzarlas."
+],
+"zayif": [
+"Un Flare cerca lo prende y lo marchita.",
+"Durante un rato no puede disparar y recibe más daño."
+]
+},
+{
+"id": "Pruner",
+"k": "pruner",
+"ad": "Pruner",
+"bolge": "candle-gardens",
+"tur": "",
+"soz": [
+"Una estatua del viejo jardinero, dejada para vigilar los setos.",
+"Aún poda todo lo que crece demasiado cerca, y tú estás creciendo."
+],
+"zayif": [
+"Tras el corte, las tijeras se hunden en la tierra.",
+"Mientras las libera queda expuesto por todos lados."
+]
+},
+{
+"id": "WickmotherBoss",
+"k": "the-wickmother",
+"ad": "The Wickmother",
+"bolge": "candle-gardens",
+"tur": "bekci",
+"soz": [
+"Echó raíces en los jardines para que cada vela creciera de ella.",
+"Cuando el reino dejó de compartir la luz, ella dejó de soltar."
+],
+"zayif": [
+"Cuando un látigo se clava en el suelo, córtalo por la mitad.",
+"Su pecho se abre y el corazón de brasa queda al descubierto."
+]
+},
+{
+"id": "Husher",
+"k": "husher",
+"ad": "Husher",
+"bolge": "unlit-archive",
+"tur": "",
+"soz": [
+"El astrónomo del archivo siguió trazando el cielo cuando apagaron las lámparas.",
+"Un eclipse ocupó el lugar de su rostro, y la oscuridad aprendió a atraer."
+],
+"zayif": [
+"Evita las estrellas bajas.",
+"Huye del agujero negro, salta su última luz, golpea cuando esté apagado."
+]
+},
+{
+"id": "Bookwyrm",
+"k": "bookwyrm",
+"ad": "Bookwyrm",
+"bolge": "unlit-archive",
+"tur": "",
+"soz": [
+"Dos cintas de páginas que nadie leyó, enroscadas en una serpiente.",
+"Entra en un libro y sale de otro, y ningún estante puede retenerla."
+],
+"zayif": [
+"Los libros abiertos marcan su ruta, salta si viene bajo.",
+"Quédate entre las letras, golpea cuando un libro le atrape la cola."
+]
+},
+{
+"id": "Inkblot",
+"k": "inkblot",
+"ad": "Inkblot",
+"bolge": "unlit-archive",
+"tur": "",
+"soz": [
+"Tinta derramada en una página doblada la noche en que la mano del Archivero tembló por primera vez.",
+"A cada visitante le muestra otra forma, y todas tienen hambre."
+],
+"zayif": [
+"Corre bajo sus alas cuando sube, salta cuando se cierran los dedos y cuando llegan las púas.",
+"Golpea cuando la tinta se seque y palidezca."
+]
+},
+{
+"id": "ArchivistBoss",
+"k": "the-archivist",
+"ad": "The Archivist",
+"bolge": "unlit-archive",
+"tur": "bekci",
+"soz": [
+"Anotó cada llama que alguna vez se encendió, y luego quién le debía a quién.",
+"Siguió escribiendo cuando la luz se fue, y nunca leyó una palabra."
+],
+"zayif": [
+"Cuando baja a escribir queda a tu alcance.",
+"Ese es el momento de golpear, luego salta la línea que escribe."
+]
+},
+{
+"id": "Snuffer",
+"k": "snuffer",
+"ad": "Snuffer",
+"bolge": "wickless-deep",
+"tur": "",
+"soz": [
+"Los que se quedaron sin mecha bajaron al frío y aprendieron a respirar la luz ajena.",
+"Aún tiene hambre."
+],
+"zayif": [
+"Un Flare mientras bebe lo hace rebosar.",
+"Sal del anillo antes de la campana, salta cada rayo, golpea cuando se aflojen sus hilos."
+]
+},
+{
+"id": "Hoarfrost",
+"k": "hoarfrost",
+"ad": "Hoarfrost",
+"bolge": "wickless-deep",
+"tur": "",
+"soz": [
+"Una llama que bajó al frío y nunca volvió.",
+"La escarcha la conservó entera, y ahora bebe el calor de quien pasa."
+],
+"zayif": [
+"Sorbe tu llama, y cualquier golpe lo detiene.",
+"Tras dos golpes se desliza por su hielo, síguelo sin resbalar."
+]
+},
+{
+"id": "FirstCandleBoss",
+"k": "the-first-candle",
+"ad": "The First Candle",
+"bolge": "wickless-deep",
+"tur": "son",
+"soz": [
+"La primera vela del reino, de la que se encendió cada otra llama.",
+"Nunca se apagó, solo olvidó por qué ardía."
+],
+"zayif": [
+"Cuando el sello de su pecho se abre, el corazón de brasa late.",
+"Golpea cerca del corazón, el cuerpo apenas siente la hoja."
+]
+}
+]

@@ -3,36 +3,37 @@ sidebar_position: 3
 title: "Tallow Market"
 description: "Der verstummte Markt, auf dem das Wachs verkauft wurde."
 image: /img/og/tallow-market.jpg
+hide_title: true
+hide_table_of_contents: true
+displayed_sidebar: null
+pagination_prev: null
+pagination_next: null
+mdx:
+  format: mdx
 ---
 
-# Tallow Market
+import {Bolge} from '@site/src/components/Gece';
+import defter from '@site/src/data/defter/de.json';
 
-> _Where the wax is sold._ Wo das Wachs verkauft wurde.
+<Bolge
+  slug="tallow-market"
+  soz={"Wo das Wachs verkauft wurde."}
+  notlar={{"6": "Die Tür ist mit gehärtetem Wachs versiegelt."}}
+  baglantilar={"[The Drowned Nave](/bolgeler/drowned-nave)"}
+  veri={defter}>
 
-![Tallow Market](/img/ekran/tallow-market.webp)
-
-| Eigenschaft | Info |
-| --- | --- |
-| **Räume** | 6 |
-| **Altäre** | 1 |
-| **Hüter** | [The Waxwright](/dusmanlar/bekciler/the-waxwright) |
-| **Verbunden mit** | [The Drowned Nave](/bolgeler/drowned-nave) |
+<div className="nv-iki">
+<div className="nv-anlati">
 
 Stände, Tauchbottiche und Dochtböden, alle verstummt. In seinem Herzen bleibt die Tür der **Foundry** mit gehärtetem Wachs versiegelt, bis du dir den Weg hinein verdient hast.
 
 Hinter dem Tallow Gate. Stufen führen hinab in die Markthalle, mit den Dipping Vats im Osten und den schmalen Wick Lofts, die zur Hall of Moulds und zur Foundry hinaufsteigen.
 
+</div>
+</div>
+
 ## Karte
 
 ![Karte: Tallow Market](/img/harita/tallow-market.webp)
 
-## Räume
-
-| # | Raum | Hinweis |
-| --- | --- | --- |
-| 1 | Tallow Steps |  |
-| 2 | Tallow Market | Altar |
-| 3 | Dipping Vats |  |
-| 4 | Wick Lofts |  |
-| 5 | Hall of Moulds |  |
-| 6 | The Foundry | Hüter. Die Tür ist mit gehärtetem Wachs versiegelt. |
+</Bolge>

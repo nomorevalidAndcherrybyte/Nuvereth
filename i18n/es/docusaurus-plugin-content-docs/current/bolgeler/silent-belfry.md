@@ -3,45 +3,46 @@ sidebar_position: 5
 title: "The Silent Belfry"
 description: "El campanario donde las campanas olvidaron su voz."
 image: /img/og/silent-belfry.jpg
+hide_title: true
+hide_table_of_contents: true
+displayed_sidebar: null
+pagination_prev: null
+pagination_next: null
+mdx:
+  format: mdx
 ---
 
-# The Silent Belfry
+import {Bolge} from '@site/src/components/Gece';
+import defter from '@site/src/data/defter/es.json';
 
-> _Where the bells forgot their voice._ Donde las campanas olvidaron su voz.
+<Bolge
+  slug="silent-belfry"
+  soz={"Donde las campanas olvidaron su voz."}
+  notlar={{"1": "La subida desde la Bell Tower.", "5": "Ventoso. Espera a la calma."}}
+  baglantilar={"[The Drowned Nave](/bolgeler/drowned-nave)"}
+  veri={defter}>
 
-![The Silent Belfry](/img/ekran/silent-belfry.webp)
-
-| Característica | Datos |
-| --- | --- |
-| **Salas** | 9 |
-| **Altars** | 2 |
-| **Guardián** | [The Bellwarden](/dusmanlar/bekciler/the-bellwarden) |
-| **Conecta con** | [The Drowned Nave](/bolgeler/drowned-nave) |
+<div className="nv-iki">
+<div className="nv-anlati">
 
 Salas de cuerdas, suelos rotos y campanas que no quieren sonar. Solo una caída de fuego las despierta. En el paseo exterior el viento muerde, así que espera a la calma. Tres campanas cantan una sola canción; la piedra recuerda el orden.
 
 Se sube desde la Bell Tower. Una larga cadena de salas hacia el este: el Rope Hall, los suelos rotos, la First Bell, el ventoso Outer Walk, los carillones y, por último, la Great Bell Chamber.
 
-## Mapa
-
-![Mapa de The Silent Belfry](/img/harita/silent-belfry.webp)
-
-## Salas
-
-| # | Sala | Nota |
-| --- | --- | --- |
-| 1 | Bell Stair | La subida desde la Bell Tower |
-| 2 | The Rope Hall |  |
-| 3 | Broken Floors |  |
-| 4 | The First Bell | Altar |
-| 5 | The Outer Walk | Ventoso. Espera a la calma. |
-| 6 | Chime Loft |  |
-| 7 | Counterweight Shaft |  |
-| 8 | Ringer's Landing | Altar |
-| 9 | The Great Bell Chamber | Guardián |
+</div>
+<div className="nv-ipucu">
 
 ## Consejos
 
 - Despierta las campanas silenciosas con [Cinder Rain](/mekanikler/buyuler#cinder-rain).
 - Tres campanas cantan una sola canción. La piedra recuerda el orden.
 - Cuidado con lo que cuelga boca abajo de las cuerdas de las campanas (ver [Ropewalker](/dusmanlar/karanligin-sakinleri#ropewalker)).
+
+</div>
+</div>
+
+## Mapa
+
+![Mapa de The Silent Belfry](/img/harita/silent-belfry.webp)
+
+</Bolge>

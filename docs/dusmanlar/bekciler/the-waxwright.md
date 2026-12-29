@@ -3,34 +3,37 @@ sidebar_position: 4
 title: "The Waxwright"
 description: "Dökümhanenin Ustası. Tallow Market bölgesinin bekçisi."
 image: /img/og/the-waxwright.jpg
+hide_title: true
+hide_table_of_contents: true
+displayed_sidebar: null
+pagination_prev: null
+pagination_next: null
+mdx:
+  format: mdx
 ---
 
-# The Waxwright
+import {Bekci} from '@site/src/components/Gece';
+import defter from '@site/src/data/defter/tr.json';
 
-> _Master of the Foundry_ · Dökümhanenin Ustası
+<Bekci
+  slug="the-waxwright"
+  unvan={"Dökümhanenin Ustası"}
+  bilgiler={[["Oda", "The Foundry"], ["Zırhlı", "Evet, vurulunca sendelemez"]]}
+  giris={"Tallow Market'in kalbindeki Foundry'de, sertleşmiş mumla mühürlü kapının ardında bekler."}
+  saldirilar={[["Döküş", "Kepçeyi kaldırır ve önüne kaynar balmumu döker; yerde bir süre yanan bir gölcük kalır."], ["Kepçe darbesi", "Kepçeyi yere vurur; iki yana zeminde ilerleyen birer balmumu dalgası yollar. Üstünden atla."], ["Fırlatış", "Uzaktaysan üç damla atar."]]}
+  veri={defter}>
 
-![The Waxwright](/img/bekci/bekci-the-waxwright.webp)
-
-| Özellik | Bilgi |
-| --- | --- |
-| **Bölge** | [Tallow Market](/bolgeler/tallow-market) |
-| **Oda** | The Foundry |
-| **Can** | 44 |
-| **Zırhlı** | Evet, vurulunca sendelemez |
-
-Tallow Market'in kalbindeki Foundry'de, sertleşmiş mumla mühürlü kapının ardında bekler.
-
-## Saldırılar
-
-- **Döküş:** Kepçeyi kaldırır ve önüne kaynar balmumu döker; yerde bir süre yanan bir gölcük kalır.
-- **Kepçe darbesi:** Kepçeyi yere vurur; iki yana zeminde ilerleyen birer balmumu dalgası yollar. Üstünden atla.
-- **Fırlatış:** Uzaktaysan üç damla atar.
+<div className="nv-iki">
+<div>
 
 ## İkinci yarı
 
 _Canı yarıya inince_
 
 Daha hızlıdır ve fırlatış beş damla olur. Ara sıra kepçeyi tavana savurur; tavandan sana doğru altı damla yağar.
+
+</div>
+<div>
 
 ## Taktik
 
@@ -40,4 +43,7 @@ Daha hızlıdır ve fırlatış beş damla olur. Ara sıra kepçeyi tavana savur
 
 Dökümhanede [Smoke Leap](/mekanikler/gucler) sunağı belirir: havada ikinci zıplama.
 
-[← Tüm bekçiler](/dusmanlar/bekciler)
+</div>
+</div>
+
+</Bekci>

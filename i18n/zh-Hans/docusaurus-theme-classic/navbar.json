@@ -8,8 +8,11 @@
   "item.label.Mekanikler": {
     "message": "游戏机制"
   },
-  "item.label.Düşmanlar": {
-    "message": "敌人"
+  "item.label.Bekçiler": {
+    "message": "守护者"
+  },
+  "item.label.Canavarlar": {
+    "message": "生物图鉴"
   },
   "item.label.Rehberler": {
     "message": "指南"

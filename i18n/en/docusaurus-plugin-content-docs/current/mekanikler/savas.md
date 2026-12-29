@@ -26,6 +26,8 @@ Striking down onto an enemy or a bed of spikes bounces you back into the air. It
 
 Almost everything down here warns you before it moves. Eyes brighten, arms rise, a bell tips, water starts to bubble. Learn the warning and you will rarely be hit.
 
+Heavy blows, the ones with a long wind-up, cost **2 Wax** instead of 1. The longer the warning, the steeper the price.
+
 After you take a blow you are untouchable for a brief moment; use it to get clear.
 
 ## Hazards
@@ -35,7 +37,7 @@ After you take a blow you are untouchable for a brief moment; use it to get clea
 | Spikes | 1 Wax |
 | Black water | 1 Wax |
 | Fire | 1 Wax |
-| Molten metal | 1 Wax |
+| Molten bronze | 2 Wax (1 with [Annealed Heart](/esyalar/wax-sealler) equipped) |
 
 If you survive, you are set back on the last safe ground you stood on.
 

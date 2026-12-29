@@ -26,6 +26,8 @@ Colpire verso il basso un nemico o un letto di spuntoni ti fa rimbalzare in aria
 
 Quasi tutto, quaggiù, ti avverte prima di muoversi. Gli occhi si accendono, le braccia si alzano, una campana si inclina, l'acqua comincia a ribollire. Impara il segnale e verrai colpito di rado.
 
+I colpi pesanti, quelli con una lunga preparazione, costano **2 Cera** invece di 1. Più lungo è l'avviso, più alto è il prezzo.
+
 Dopo un colpo sei intoccabile per un breve istante; usalo per metterti al sicuro.
 
 ## Pericoli
@@ -35,7 +37,7 @@ Dopo un colpo sei intoccabile per un breve istante; usalo per metterti al sicuro
 | Spuntoni | 1 Cera |
 | Acqua nera | 1 Cera |
 | Fuoco | 1 Cera |
-| Metallo fuso | 1 Cera |
+| Bronzo fuso | 2 Cera (1 con [Annealed Heart](/esyalar/wax-sealler)) |
 
 Se sopravvivi, vieni rimesso sull'ultimo terreno sicuro su cui ti trovavi.
 

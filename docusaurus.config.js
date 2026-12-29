@@ -81,7 +81,7 @@ const config = {
 
   // Başlıklar için Cormorant Garamond, "Nuvereth Wiki" yazısı için logoya uyan Cinzel
   stylesheets: [
-    'https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&display=swap',
+    'https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&display=swap',
   ],
 
   // Mum ışığı imleç, sayfa geçişleri, kaydırınca belirme ve okuma çubuğu
@@ -178,7 +178,7 @@ const config = {
     ({
       // Link paylaşıldığında (Discord, X, WhatsApp...) görünen görsel
       image: 'img/marka/sosyal.jpg',
-      metadata: [{name: 'theme-color', content: '#0b1010'}],
+      metadata: [{name: 'theme-color', content: '#060a16'}],
       colorMode: {
         // Site her zaman koyu temayla açılır; ziyaretçi isterse açık temaya geçebilir.
         defaultMode: 'dark',
@@ -196,7 +196,8 @@ const config = {
         items: [
           {to: '/bolgeler', label: 'Bölgeler', position: 'left'},
           {to: '/mekanikler', label: 'Mekanikler', position: 'left'},
-          {to: '/dusmanlar', label: 'Düşmanlar', position: 'left'},
+          {to: '/dusmanlar/bekciler', label: 'Bekçiler', position: 'left'},
+          {to: '/dusmanlar/karanligin-sakinleri', label: 'Canavarlar', position: 'left'},
           {to: '/rehberler', label: 'Rehberler', position: 'left'},
           {to: '/guncellemeler', label: 'Güncellemeler', position: 'left'},
           {type: 'search', position: 'right'},

@@ -3,45 +3,46 @@ sidebar_position: 5
 title: The Silent Belfry
 description: Çanların sesini unuttuğu çan kulesi.
 image: /img/og/silent-belfry.jpg
+hide_title: true
+hide_table_of_contents: true
+displayed_sidebar: null
+pagination_prev: null
+pagination_next: null
+mdx:
+  format: mdx
 ---
 
-# The Silent Belfry
+import {Bolge} from '@site/src/components/Gece';
+import defter from '@site/src/data/defter/tr.json';
 
-> _Where the bells forgot their voice._ Çanların sesini unuttuğu yer.
+<Bolge
+  slug="silent-belfry"
+  soz={"Çanların sesini unuttuğu yer."}
+  notlar={{"1": "Bell Tower'dan çıkış.", "5": "Rüzgârlı. Durgunluğu bekle."}}
+  baglantilar={"[The Drowned Nave](/bolgeler/drowned-nave) (Bell Tower)"}
+  veri={defter}>
 
-![The Silent Belfry](/img/ekran/silent-belfry.webp)
-
-| Özellik | Bilgi |
-| --- | --- |
-| **Oda** | 9 |
-| **Altar** | 2 |
-| **Bekçi** | [The Bellwarden](/dusmanlar/bekciler/the-bellwarden) |
-| **Bağlantılar** | [The Drowned Nave](/bolgeler/drowned-nave) (Bell Tower) |
+<div className="nv-iki">
+<div className="nv-anlati">
 
 Halat salonları, kırık zeminler ve çalmayan çanlar. Onları yalnızca bir ateş düşüşü uyandırır. Dışarıdaki yürüyüş yolunda rüzgâr ısırır, o yüzden durgunluğu bekle. Üç çan tek bir şarkı söyler; taş sırayı hatırlar.
 
 Bell Tower'dan tırmanılır. Doğuya uzanan uzun bir salon zinciridir: Rope Hall, kırık zeminler, First Bell, rüzgârlı Outer Walk, çanlar ve en sonunda Great Bell Chamber.
 
-## Harita
-
-![Silent Belfry haritası](/img/harita/silent-belfry.webp)
-
-## Odalar
-
-| # | Oda | Not |
-| --- | --- | --- |
-| 1 | Bell Stair | Bell Tower'dan çıkış |
-| 2 | The Rope Hall | |
-| 3 | Broken Floors | |
-| 4 | The First Bell | Altar |
-| 5 | The Outer Walk | Rüzgârlı. Durgunluğu bekle. |
-| 6 | Chime Loft | |
-| 7 | Counterweight Shaft | |
-| 8 | Ringer's Landing | Altar |
-| 9 | The Great Bell Chamber | Bekçi |
+</div>
+<div className="nv-ipucu">
 
 ## İpuçları
 
 - Sessiz çanları [Cinder Rain](/mekanikler/buyuler#cinder-rain) ile uyandır.
 - Üç çan tek bir şarkı söyler. Sırası taşta yazılı.
 - Çan halatlarından baş aşağı sarkan şeylere dikkat et (bkz. [Ropewalker](/dusmanlar/karanligin-sakinleri#ropewalker)).
+
+</div>
+</div>
+
+## Harita
+
+![Silent Belfry haritası](/img/harita/silent-belfry.webp)
+
+</Bolge>

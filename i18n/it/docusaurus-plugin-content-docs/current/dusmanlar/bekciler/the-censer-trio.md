@@ -3,32 +3,35 @@ sidebar_position: 2
 title: "The Censer Trio"
 description: "Coro del Fumo Sommerso. Il custode di The Drowned Nave."
 image: /img/og/the-censer-trio.jpg
+hide_title: true
+hide_table_of_contents: true
+displayed_sidebar: null
+pagination_prev: null
+pagination_next: null
+mdx:
+  format: mdx
 ---
 
-# The Censer Trio
+import {Bekci} from '@site/src/components/Gece';
+import defter from '@site/src/data/defter/it.json';
 
-> _Choir of the Drowned Smoke_ · Coro del Fumo Sommerso
+<Bekci
+  slug="the-censer-trio"
+  unvan={"Coro del Fumo Sommerso"}
+  bilgiler={[["Stanza", "Choir Balcony"], ["Corazzato", "Sì, non vacilla quando viene colpito"]]}
+  giris={"Tre voci e un gran fumo."}
+  saldirilar={[["L'avanguardia", "Uno dei tre prende la guida, ti viene incontro e sferra un colpo di turibolo a lungo raggio. L'avanguardia cambia ogni pochi secondi."], ["Braci", "Gli altri due tengono le distanze e lanciano braci a turno."], ["Fumo", "A turno rilasciano fumo finché la balconata non è piena."]]}
+  veri={defter}>
 
-![The Censer Trio](/img/bekci/bekci-the-censer-trio.webp)
-
-| Caratteristica | Info |
-| --- | --- |
-| **Regione** | [The Drowned Nave](/bolgeler/drowned-nave) |
-| **Stanza** | Choir Balcony |
-| **Punti vita** | 3 × 18 |
-| **Corazzato** | Sì, non vacilla quando viene colpito |
-
-Tre voci e un gran fumo.
-
-## Attacchi
-
-- **L'avanguardia:** Uno dei tre prende la guida, ti viene incontro e sferra un colpo di turibolo a lungo raggio. L'avanguardia cambia ogni pochi secondi.
-- **Braci:** Gli altri due tengono le distanze e lanciano braci a turno.
-- **Fumo:** A turno rilasciano fumo finché la balconata non è piena.
+<div className="nv-iki">
+<div>
 
 ## Quando restano in meno
 
 Quando ne restano due, accelerano tutti e fumo e braci si infittiscono. Quando ne resta uno, l'ultimo sacerdote si infuria: velocissimo, sempre in avanguardia, lancia un ventaglio di tre braci e il fumo invade tutta la balconata.
+
+</div>
+<div>
 
 ## Tattica
 
@@ -39,4 +42,7 @@ Quando ne restano due, accelerano tutti e fumo e braci si infittiscono. Quando n
 
 Uno slot in più per i Wax Seal.
 
-[← Tutti i custodi](/dusmanlar/bekciler)
+</div>
+</div>
+
+</Bekci>

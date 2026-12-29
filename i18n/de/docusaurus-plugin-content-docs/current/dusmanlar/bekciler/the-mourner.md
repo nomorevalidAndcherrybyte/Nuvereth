@@ -3,32 +3,36 @@ sidebar_position: 5
 title: "The Mourner"
 description: "Die um die Ertrunkenen weint. Der Hüter von The Weeping Cistern."
 image: /img/og/the-mourner.jpg
+hide_title: true
+hide_table_of_contents: true
+displayed_sidebar: null
+pagination_prev: null
+pagination_next: null
+mdx:
+  format: mdx
 ---
 
-# The Mourner
+import {Bekci} from '@site/src/components/Gece';
+import defter from '@site/src/data/defter/de.json';
 
-> _She Who Weeps for the Drowned_ · Die um die Ertrunkenen weint
+<Bekci
+  slug="the-mourner"
+  unvan={"Die um die Ertrunkenen weint"}
+  bilgiler={[["Raum", "The Weeping Apse"], ["Gepanzert", "Ja, Treffer bringen ihn nicht ins Wanken"]]}
+  saldirilar={[["Tränenregen", "Sie hebt die Arme, der Raum wird dunkel, und Tränen fallen von der Decke. Im Regen bleibt immer eine Lücke: Geh hinein."], ["Trauerwelle", "Sie schlägt aufs Wasser vor sich, und zu beiden Seiten rollt eine Welle über den Boden. Spring darüber."], ["Schleierhieb", "Bist du nah, zieht sie den Arm zurück und fegt vor sich. Zieht sie tief aus, fegt sie tief: Spring."]]}
+  veri={defter}>
 
-![The Mourner](/img/bekci/bekci-the-mourner.webp)
-
-| Eigenschaft | Info |
-| --- | --- |
-| **Region** | [The Weeping Cistern](/bolgeler/weeping-cistern) |
-| **Raum** | The Weeping Apse |
-| **Lebenspunkte** | 52 |
-| **Gepanzert** | Ja, Treffer bringen ihn nicht ins Wanken |
-
-## Angriffe
-
-- **Tränenregen:** Sie hebt die Arme, der Raum wird dunkel, und Tränen fallen von der Decke. Im Regen bleibt immer eine Lücke: Geh hinein.
-- **Trauerwelle:** Sie schlägt aufs Wasser vor sich, und zu beiden Seiten rollt eine Welle über den Boden. Spring darüber.
-- **Schleierhieb:** Bist du nah, zieht sie den Arm zurück und fegt vor sich. Zieht sie tief aus, fegt sie tief: Spring.
+<div className="nv-iki">
+<div>
 
 ## Zweite Hälfte
 
 _Sobald seine Lebenspunkte halbiert sind_
 
 Sie wird schneller. Ein zweiter Regen folgt mit wandernder Lücke, und manchmal fegt sie hoch (bleib am Boden). Einmal ruft sie zwei Weeper.
+
+</div>
+<div>
 
 ## Taktik
 
@@ -39,4 +43,7 @@ Sie wird schneller. Ein zweiter Regen folgt mit wandernder Lücke, und manchmal 
 
 In der Apsis erscheint ein Altar mit [Cinder Rain](/mekanikler/buyuler#cinder-rain).
 
-[← Alle Hüter](/dusmanlar/bekciler)
+</div>
+</div>
+
+</Bekci>

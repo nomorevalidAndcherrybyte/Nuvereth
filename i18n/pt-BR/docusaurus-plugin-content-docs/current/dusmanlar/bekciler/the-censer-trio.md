@@ -3,32 +3,35 @@ sidebar_position: 2
 title: "The Censer Trio"
 description: "Coro da Fumaça Afogada. O guardião de The Drowned Nave."
 image: /img/og/the-censer-trio.jpg
+hide_title: true
+hide_table_of_contents: true
+displayed_sidebar: null
+pagination_prev: null
+pagination_next: null
+mdx:
+  format: mdx
 ---
 
-# The Censer Trio
+import {Bekci} from '@site/src/components/Gece';
+import defter from '@site/src/data/defter/pt-BR.json';
 
-> _Choir of the Drowned Smoke_ · Coro da Fumaça Afogada
+<Bekci
+  slug="the-censer-trio"
+  unvan={"Coro da Fumaça Afogada"}
+  bilgiler={[["Sala", "Choir Balcony"], ["Blindado", "Sim, não cambaleia ao ser atingido"]]}
+  giris={"Três vozes e muita fumaça."}
+  saldirilar={[["A vanguarda", "Um dos três assume a frente, anda até você e desfere um golpe de incensário de longo alcance. A vanguarda muda a cada poucos segundos."], ["Brasas", "Os outros dois mantêm distância e lançam brasas em turnos."], ["Fumaça", "Em turnos, soltam fumaça até encher a sacada."]]}
+  veri={defter}>
 
-![The Censer Trio](/img/bekci/bekci-the-censer-trio.webp)
-
-| Característica | Informação |
-| --- | --- |
-| **Região** | [The Drowned Nave](/bolgeler/drowned-nave) |
-| **Sala** | Choir Balcony |
-| **Vida** | 3 × 18 |
-| **Blindado** | Sim, não cambaleia ao ser atingido |
-
-Três vozes e muita fumaça.
-
-## Ataques
-
-- **A vanguarda:** Um dos três assume a frente, anda até você e desfere um golpe de incensário de longo alcance. A vanguarda muda a cada poucos segundos.
-- **Brasas:** Os outros dois mantêm distância e lançam brasas em turnos.
-- **Fumaça:** Em turnos, soltam fumaça até encher a sacada.
+<div className="nv-iki">
+<div>
 
 ## Quando restam menos
 
 Quando restam dois, todos ficam mais rápidos e a fumaça e as brasas ficam mais densas. Quando resta um, o último sacerdote se enfurece: muito rápido, sempre na vanguarda, lança um leque de três brasas e a fumaça toma a sacada inteira.
+
+</div>
+<div>
 
 ## Tática
 
@@ -39,4 +42,7 @@ Quando restam dois, todos ficam mais rápidos e a fumaça e as brasas ficam mais
 
 Mais um espaço para Wax Seal.
 
-[← Todos os guardiões](/dusmanlar/bekciler)
+</div>
+</div>
+
+</Bekci>

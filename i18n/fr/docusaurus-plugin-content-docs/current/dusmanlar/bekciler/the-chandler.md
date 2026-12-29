@@ -3,33 +3,37 @@ sidebar_position: 1
 title: "The Chandler"
 description: "Gardien des Bougies Noyées. Le gardien de The Drowned Nave."
 image: /img/og/the-chandler.jpg
+hide_title: true
+hide_table_of_contents: true
+displayed_sidebar: null
+pagination_prev: null
+pagination_next: null
+mdx:
+  format: mdx
 ---
 
-# The Chandler
+import {Bekci} from '@site/src/components/Gece';
+import defter from '@site/src/data/defter/fr.json';
 
-> _Keeper of the Drowned Candles_ · Gardien des Bougies Noyées
+<Bekci
+  slug="the-chandler"
+  unvan={"Gardien des Bougies Noyées"}
+  bilgiler={[["Salle", "The Apse"]]}
+  giris={"Tant que ses bras subsistent, son corps est protégé."}
+  saldirilar={[["Coup de bras", "Un bras se dresse au-dessus de toi, s'illumine et s'abat."], ["Balayage", "Un bras balaie le sol sur le côté."], ["Corps protégé", "Tant qu'il reste des bras, les coups ricochent sur le corps. Tranche tous les bras et le corps reste exposé quelques secondes, puis les bras sont recoulés."]]}
+  veri={defter}>
 
-![The Chandler](/img/bekci/bekci-the-chandler.webp)
-
-| Caractéristique | Infos |
-| --- | --- |
-| **Région** | [The Drowned Nave](/bolgeler/drowned-nave) |
-| **Salle** | The Apse |
-| **Points de vie** | 50 |
-
-Tant que ses bras subsistent, son corps est protégé.
-
-## Attaques
-
-- **Coup de bras:** Un bras se dresse au-dessus de toi, s'illumine et s'abat.
-- **Balayage:** Un bras balaie le sol sur le côté.
-- **Corps protégé:** Tant qu'il reste des bras, les coups ricochent sur le corps. Tranche tous les bras et le corps reste exposé quelques secondes, puis les bras sont recoulés.
+<div className="nv-iki">
+<div>
 
 ## Seconde moitié
 
-_Une fois sa vie réduite de moitié _
+_Une fois sa vie réduite de moitié_
 
 La salle s'assombrit, les bras passent de deux à quatre et des gouttes de cire tombent du plafond.
+
+</div>
+<div>
 
 ## Tactique
 
@@ -40,4 +44,7 @@ La salle s'assombrit, les bras passent de deux à quatre et des gouttes de cire 
 
 Le pouvoir [Flare Dash](/mekanikler/gucler). La porte de l'arène s'ouvre.
 
-[← Tous les gardiens](/dusmanlar/bekciler)
+</div>
+</div>
+
+</Bekci>

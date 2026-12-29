@@ -3,34 +3,37 @@ sidebar_position: 3
 title: "The Lamplighter"
 description: "Son Işığın Bekçisi. Lanternrest bölgesinin bekçisi."
 image: /img/og/the-lamplighter.jpg
+hide_title: true
+hide_table_of_contents: true
+displayed_sidebar: null
+pagination_prev: null
+pagination_next: null
+mdx:
+  format: mdx
 ---
 
-# The Lamplighter
+import {Bekci} from '@site/src/components/Gece';
+import defter from '@site/src/data/defter/tr.json';
 
-> _Keeper of the Last Light_ · Son Işığın Bekçisi
+<Bekci
+  slug="the-lamplighter"
+  unvan={"Son Işığın Bekçisi"}
+  bilgiler={[["Oda", "The Lantern Room"], ["Zırhlı", "Evet, vurulunca sendelemez"]]}
+  giris={"Kulenin tepesinde bekler."}
+  saldirilar={[["Kanca savuruşu", "Yakındaysan sırığı geri çeker ve önündeki geniş alanı süpürür."], ["Fener atışı", "Uzaktaysan feneri kaldırır ve üç kızgın kor fırlatır."], ["Sıçrayış", "Her üç saldırıdan birinde üstüne sıçrar; indiği yer sarsılır. Zıplayarak kaç."], ["Kor dalgası", "Uzaktaysan bazen sırığını yere vurur; zemin boyunca bir alev koşar. Üstünden atla."]]}
+  veri={defter}>
 
-![The Lamplighter](/img/bekci/bekci-the-lamplighter.webp)
-
-| Özellik | Bilgi |
-| --- | --- |
-| **Bölge** | [Lanternrest](/bolgeler/lanternrest) |
-| **Oda** | The Lantern Room |
-| **Can** | 34 |
-| **Zırhlı** | Evet, vurulunca sendelemez |
-
-Kulenin tepesinde bekler.
-
-## Saldırılar
-
-- **Kanca savuruşu:** Yakındaysan sırığı geri çeker ve önündeki geniş alanı süpürür.
-- **Fener atışı:** Uzaktaysan feneri kaldırır ve üç kızgın kor fırlatır.
-- **Sıçrayış:** Her üç saldırıdan birinde üstüne sıçrar; indiği yer sarsılır. Zıplayarak kaç.
+<div className="nv-iki">
+<div>
 
 ## İkinci yarı
 
 _Canı yarıya inince_
 
 Daha hızlıdır ve fener atışı beş kor olur. Ara sıra feneri yükseltir: oda kararır ve fener sekiz koru yelpaze gibi saçar.
+
+</div>
+<div>
 
 ## Taktik
 
@@ -40,4 +43,7 @@ Daha hızlıdır ve fener atışı beş kor olur. Ara sıra feneri yükseltir: o
 
 Bir Wax Seal yuvası daha. Lanternrest'in son ışığı yanar.
 
-[← Tüm bekçiler](/dusmanlar/bekciler)
+</div>
+</div>
+
+</Bekci>

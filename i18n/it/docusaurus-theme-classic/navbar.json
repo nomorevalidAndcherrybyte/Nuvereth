@@ -8,8 +8,11 @@
   "item.label.Mekanikler": {
     "message": "Meccaniche"
   },
-  "item.label.Düşmanlar": {
-    "message": "Nemici"
+  "item.label.Bekçiler": {
+    "message": "Custodi"
+  },
+  "item.label.Canavarlar": {
+    "message": "Bestiario"
   },
   "item.label.Rehberler": {
     "message": "Guide"

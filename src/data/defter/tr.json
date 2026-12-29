@@ -1,0 +1,602 @@
+[
+{
+"id": "HollowAcolyte",
+"k": "hollow-acolyte",
+"ad": "Hollow Acolyte",
+"bolge": "drowned-nave",
+"tur": "",
+"soz": [
+"Alaylarda kalabalığı kutsamak için mumlarını sallarlardı.",
+"Alay çoktan bitti ama kimse onlara durmalarını söylemedi."
+],
+"zayif": [
+"Her savuruştan önce gözleri parlar.",
+"Geri çekil, toparlanırken vur."
+]
+},
+{
+"id": "Wickhound",
+"k": "wickhound",
+"ad": "Wickhound",
+"bolge": "drowned-nave",
+"tur": "",
+"soz": [
+"Bir zamanlar zenginlerin kapısını bekler, alevi olmayana havlardı.",
+"Eriyip dört ayağa düştü, şimdi gördüğü her ışığa koşuyor."
+],
+"zayif": [
+"Hücumdayken vuruş onu durdurmaz.",
+"Üstünden atla, kayıp dönerken vur."
+]
+},
+{
+"id": "Dripling",
+"k": "dripling",
+"ad": "Dripling",
+"bolge": "drowned-nave",
+"tur": "",
+"soz": [
+"Kubbeli tavandan bir türlü düşmeyen bir mum damlası.",
+"Sabrı öğrendi, altından geçeni bekliyor."
+],
+"zayif": [
+"Altından geçmeden önce yukarı bak.",
+"Asılıyken vurulursa hemen düşer."
+]
+},
+{
+"id": "Snuffmoth",
+"k": "snuffmoth",
+"ad": "Snuffmoth",
+"bolge": "drowned-nave",
+"tur": "",
+"soz": [
+"Işığı her şeyden çok seven kül rengi güveler.",
+"Böyle bütün âşıklar gibi sarıldıkları her şeyi söndürdüler."
+],
+"zayif": [
+"Flare'i iki kat uzaktan fark eder.",
+"Alevini kısık tut, dalarken vur."
+]
+},
+{
+"id": "CenserBearer",
+"k": "censer-bearer",
+"ad": "Censer Bearer",
+"bolge": "drowned-nave",
+"tur": "",
+"soz": [
+"Vaazlar cennet koksun diye koro buhurla yürürdü.",
+"Şimdi duman yalnızca ne kadar az ışık kaldığını saklıyor."
+],
+"zayif": [
+"Mesafe tutar, ardında duman bırakır.",
+"Ona uzaktan Ember Shot ile karşılık ver."
+]
+},
+{
+"id": "GloamWisp",
+"k": "gloam-wisp",
+"ad": "Gloam Wisp",
+"bolge": "drowned-nave",
+"tur": "",
+"soz": [
+"Bir yaratık değil, kıpırdamayı öğrenmiş bir parça karanlık.",
+"Işığının tam kenarında yaşar, küçülmesini bekler."
+],
+"zayif": [
+"Işığının içindeyken ona dokunulmaz.",
+"Flare onu kavurur, iki saniye savunmasız bırakır."
+]
+},
+{
+"id": "SconceSnail",
+"k": "sconce-snail",
+"ad": "Sconce Snail",
+"bolge": "drowned-nave",
+"tur": "",
+"soz": [
+"Kilise bekçileri duvarlar kendi kendine aydınlansın diye kabuklarına mum koyardı.",
+"Bekçiler gitti, salyangozlar ağır ağır turlarını atmayı sürdürüyor."
+],
+"zayif": [
+"İki hızlı vuruş onu saklanamadan söndürür.",
+"Kabuğu kapandı mı bıçak seker."
+]
+},
+{
+"id": "ChandlerBoss",
+"k": "the-chandler",
+"ad": "The Chandler",
+"bolge": "drowned-nave",
+"tur": "bekci",
+"soz": [
+"Yoksulların geri getirdiği her mum artığını eriten krallığın mumcusu.",
+"Hepsini kendine döktü, satamadıklarından kollar büyüttü."
+],
+"zayif": [
+"Kolları ayaktayken gövdesi korunur.",
+"Bütün kolları kes, yeniden dökülmeden gövdeye vur."
+]
+},
+{
+"id": "CenserTrio",
+"k": "the-censer-trio",
+"ad": "The Censer Trio",
+"bolge": "drowned-nave",
+"tur": "bekci",
+"soz": [
+"Bir kez bile anlaşmazlığa düşmemiş üç rahip.",
+"Işık bitince karanlıkta söylemeye devam ettiler, her biri önce ötekinin susmasını bekledi."
+],
+"zayif": [
+"Hiçbiri vurulunca sendelemez.",
+"Onları teker teker indir, sonuncusu öfkelenir."
+]
+},
+{
+"id": "LampTender",
+"k": "lamp-tender",
+"ad": "Lamp Tender",
+"bolge": "lanternrest",
+"tur": "",
+"soz": [
+"Her akşam kuleye tırmanıp Lanternrest'in fitillerini düzeltirdi.",
+"Hâlâ tırmanıyor, onları söndürebilecek herkese yağını fırlatıyor."
+],
+"zayif": [
+"Her atıştan önce fenerini kaldırır.",
+"Atışların arasında üstüne atla, çok yaklaşırsan geri çekilir."
+]
+},
+{
+"id": "WickCrow",
+"k": "wick-crow",
+"ad": "Wick Crow",
+"bolge": "lanternrest",
+"tur": "",
+"soz": [
+"Fener yakıcının kargaları yanan fitilleri çatıdan çatıya taşırdı.",
+"Çatıları unuttular, başlarındaki fitilleri unutmadılar."
+],
+"zayif": [
+"Dalmadan önce fitili parlar.",
+"Yana kaç, tüneğine dönerken vur."
+]
+},
+{
+"id": "LamplighterBoss",
+"k": "the-lamplighter",
+"ad": "The Lamplighter",
+"bolge": "lanternrest",
+"tur": "bekci",
+"soz": [
+"Lanternrest'in bütün lambalarını yüz yıl boyunca teker teker yaktı.",
+"Yağ bitince de turunu atmaya devam etti, hiçbir şey yakmadan."
+],
+"zayif": [
+"Her üç saldırıdan birinde üstüne sıçrar.",
+"İnerken zıpla ve hareket et, hiç sendelemez."
+]
+},
+{
+"id": "TallowHulk",
+"k": "tallow-hulk",
+"ad": "Tallow Hulk",
+"bolge": "tallow-market",
+"tur": "",
+"soz": [
+"Dökümhanenin satılamayacak kadar yığılmış artık iç yağından doğdu.",
+"Tepesindeki fitil kimsenin değil."
+],
+"zayif": [
+"Vurmadan önce kollarını uzun süre kaldırır.",
+"Yerdeki korun üstünden atla, sonra arkasına geç."
+]
+},
+{
+"id": "WaxSpitter",
+"k": "wax-spitter",
+"ad": "Wax Spitter",
+"bolge": "tallow-market",
+"tur": "",
+"soz": [
+"Kaşık kaşık sıcak mum satmak için duvara gömülmüş pirinç bir ağız.",
+"Yıllardır kaşıkla gelen olmadı ama hâlâ kaynıyor."
+],
+"zayif": [
+"İki kez tükürür, yanına geleni ısırır.",
+"Isırığı boşa çıkar, çenesi kapanınca vur."
+]
+},
+{
+"id": "CombNest",
+"k": "comb-nest",
+"ad": "Comb Nest",
+"bolge": "tallow-market",
+"tur": "",
+"soz": [
+"Pazarın arıları çiçekler tükendikten çok sonra da balmumu yaptı.",
+"Toplayacak bir şey kalmayınca sokmayı öğrendiler."
+],
+"zayif": [
+"Yuva asılı kaldıkça arılar gelir, önce onu kır.",
+"Sonra üç saniye öfkelenir ve sönerler."
+]
+},
+{
+"id": "WaxwrightBoss",
+"k": "the-waxwright",
+"ad": "The Waxwright",
+"bolge": "tallow-market",
+"tur": "bekci",
+"soz": [
+"Krallığın bütün mumlarını o döktü, her kalıba bir fiyat kazıdı.",
+"Sonunda ışığın fiyatı ışığın kendisinden yüksek oldu."
+],
+"zayif": [
+"Kepçe yere inince iki dalga yürür.",
+"Üstünden atla, sonra yaklaş."
+]
+},
+{
+"id": "Weeper",
+"k": "weeper",
+"ad": "Weeper",
+"bolge": "weeping-cistern",
+"tur": "",
+"soz": [
+"Zenginlerin cenazelerinde ağlamaları için para alan yaslılar.",
+"Para bitti ama gözyaşları durmayı öğrenmedi."
+],
+"zayif": [
+"Yanına süzülür, gözyaşı fırlatmadan önce gözleri parlar.",
+"Sıçrayan damlaların üstünden atla, sonra vur."
+]
+},
+{
+"id": "BrineLeech",
+"k": "brine-leech",
+"ad": "Brine Leech",
+"bolge": "weeping-cistern",
+"tur": "",
+"soz": [
+"Sarnıcın dibine çöken mumla semirdi.",
+"Şimdi orada daha sıcak bir şey bekliyor."
+],
+"zayif": [
+"Suyun altındayken vurulamaz.",
+"Kabarcıkları bekle, havadayken vur."
+]
+},
+{
+"id": "Votary",
+"k": "votary",
+"ad": "Votary",
+"bolge": "weeping-cistern",
+"tur": "",
+"soz": [
+"Her incisinde bir dua taşırdı, erken sönen her mum için bir tane.",
+"Kimseye zarar vermez, yalnızca hiçbir şeyin karanlıkta kalmasına razı olmaz."
+],
+"zayif": [
+"Yakınında düşen canavarlar bir kez daha kalkar.",
+"Önce onu Ember Shot ile söndür ya da incilerini gönderirken vur."
+]
+},
+{
+"id": "MournerBoss",
+"k": "the-mourner",
+"ad": "The Mourner",
+"bolge": "weeping-cistern",
+"tur": "bekci",
+"soz": [
+"Krallığın kaybettiği herkes için ağladı, krallık da herkesi kaybetti.",
+"Gözyaşları hiç bitmiyor, biten yalnızca mum."
+],
+"zayif": [
+"Alçak süpürüşün üstünden atla, yükseğinde yerde kal.",
+"Kolunu nereye çektiğine bak."
+]
+},
+{
+"id": "Ropewalker",
+"k": "ropewalker",
+"ad": "Ropewalker",
+"bolge": "silent-belfry",
+"tur": "",
+"soz": [
+"Çan çalanlar hiçbir vuruşu kaçırmamak için kendilerini iplere bağladı.",
+"Bir gün onları çözmeye kimse gelmedi."
+],
+"zayif": [
+"Üstüne atılmadan önce titrer.",
+"Aşağıda, geri tırmanırken en savunmasızdır."
+]
+},
+{
+"id": "Bellmoth",
+"k": "bellmoth",
+"ad": "Bellmoth",
+"bolge": "silent-belfry",
+"tur": "",
+"soz": [
+"Büyük çanlara yuva yapıp onların sıcaklığıyla semiren ağır güveler.",
+"Her çan sesine hâlâ akşam yemeği çağrısıymış gibi gelirler."
+],
+"zayif": [
+"Çalan bir çan onu birkaç saniyeliğine çeker.",
+"Sesin etrafında dönerken seni unutur."
+]
+},
+{
+"id": "Toller",
+"k": "toller",
+"ad": "Toller",
+"bolge": "silent-belfry",
+"tur": "",
+"soz": [
+"Bekçiler vadesi gelen her borç için çanı çalardı.",
+"Miğferleri çana, borçları sürükledikleri zincire dönüştü."
+],
+"zayif": [
+"Bıçak önünden seker.",
+"Dönerken arkadan vur, Cinder Rain miğferini çatlatır."
+]
+},
+{
+"id": "BellwardenBoss",
+"k": "the-bellwarden",
+"ad": "The Bellwarden",
+"bolge": "silent-belfry",
+"tur": "bekci",
+"soz": [
+"Büyük çanı o kadar uzun bekledi ki ona dönüştü.",
+"Kalbi hâlâ içinde sallanıyor, duyamayan bir krallık için çalıyor."
+],
+"zayif": [
+"Kirişlerden indikten sonra bir süre doğrulamaz.",
+"O an Cinder Rain ile üstüne düş, çanı çatlar."
+]
+},
+{
+"id": "Slagborn",
+"k": "slagborn",
+"ad": "Slagborn",
+"bolge": "bellfounders-hall",
+"tur": "",
+"soz": [
+"Dökümhanenin döküp attığı şey hiçbir zaman gerçekten atılmadı.",
+"Çukurlarda toplandı ve sürünmeyi öğrendi."
+],
+"zayif": [
+"Akarken parlar ve yumuşaktır.",
+"Durunca kabuk bağlar, bıçak seker."
+]
+},
+{
+"id": "MouldKeeper",
+"k": "mould-keeper",
+"ad": "Mould Keeper",
+"bolge": "bellfounders-hall",
+"tur": "",
+"soz": [
+"Her çanı dökülmeden önce biçimlendiren kil kalıpların bekçisi.",
+"Henüz bitmemiş her şeye hâlâ kil fırlatıyor."
+],
+"zayif": [
+"Her atıştan önce kolunu geri çeker.",
+"Yaklaştıkça geri çekilir, onu bir köşeye sıkıştır."
+]
+},
+{
+"id": "HollowCast",
+"k": "hollow-cast",
+"ad": "Hollow Cast",
+"bolge": "bellfounders-hall",
+"tur": "",
+"soz": [
+"Kalıp galerisini korumak için bronzdan dökülmüş, göğsündeki ateş dışında bomboş bir şövalye.",
+"Ötekilere benzeyen bir kalıbın içinde uyur."
+],
+"zayif": [
+"Kalkanı önden gelen bıçağı seker.",
+"Saplayıştan sonra kılıcı uzanmış kalır, arkadan vur."
+]
+},
+{
+"id": "Fusewick",
+"k": "fusewick",
+"ad": "Fusewick",
+"bolge": "bellfounders-hall",
+"tur": "",
+"soz": [
+"Dökümcüler soğumuş fırınları uyandırmak için muma barut doldururdu.",
+"Bunun bacakları çıktı, hâlâ yakacak bir şey arıyor."
+],
+"zayif": [
+"Vurursan geri uçar, çarptığı ilk düşmanda ya da duvarda patlar.",
+"Fitili bitmek üzereyse kaç."
+]
+},
+{
+"id": "BellfounderBoss",
+"k": "the-bellfounder",
+"ad": "The Bellfounder",
+"bolge": "bellfounders-hall",
+"tur": "bekci",
+"soz": [
+"Her borç için çalan çanları o döktü, daha ağır olsunlar diye eski mumları eritti.",
+"Sonuncusunu hiç bitiremedi."
+],
+"zayif": [
+"Kızgınken hızlıdır, bıçak ona az işler.",
+"Üstüne bir su zincirinin suyunu dök, gövdesi çatlar."
+]
+},
+{
+"id": "LumenMoth",
+"k": "lumen-moth",
+"ad": "Lumen Moth",
+"bolge": "candle-gardens",
+"tur": "",
+"soz": [
+"Bahçıvanın çiçekler arasında ışık taşısınlar diye büyüttüğü, yaprak kanatlı küçük güveler.",
+"Şimdi yalnızca ışık alıyorlar."
+],
+"zayif": [
+"Glow'unu içerler, Glow bitince ısırırlar.",
+"Doymuş olanı vur, ışığın sana döner."
+]
+},
+{
+"id": "Thornwick",
+"k": "thornwick",
+"ad": "Thornwick",
+"bolge": "candle-gardens",
+"tur": "",
+"soz": [
+"Bahçıvanın diken yerine fitille diktiği balmumu bir gül çalısı.",
+"Güzeldi, ta ki onları fırlatmayı öğrenene kadar."
+],
+"zayif": [
+"Yakınında yaptığın Flare onu yakar ve soldurur.",
+"Bir süre ateş edemez, daha çok hasar alır."
+]
+},
+{
+"id": "Pruner",
+"k": "pruner",
+"ad": "Pruner",
+"bolge": "candle-gardens",
+"tur": "",
+"soz": [
+"Çitleri gözetsin diye bırakılmış yaşlı bahçıvanın heykeli.",
+"Hâlâ fazla yaklaşanı buduyor, sen de büyüyorsun."
+],
+"zayif": [
+"Kestikten sonra makasın uçları toprağa saplanır.",
+"Kurtarana kadar her yandan açıktır."
+]
+},
+{
+"id": "WickmotherBoss",
+"k": "the-wickmother",
+"ad": "The Wickmother",
+"bolge": "candle-gardens",
+"tur": "bekci",
+"soz": [
+"Her mum ondan büyüsün diye kendini bahçelere köklendirdi.",
+"Krallık ışığı paylaşmayı bırakınca o da bırakmayı bıraktı."
+],
+"zayif": [
+"Bir kolu zemine saplanınca ortasından kes.",
+"Göğsü yarılır, kor kalbi açığa çıkar."
+]
+},
+{
+"id": "Husher",
+"k": "husher",
+"ad": "Husher",
+"bolge": "unlit-archive",
+"tur": "",
+"soz": [
+"Arşivin gökbilimcisi, lambalar söndürüldükten sonra da göğün haritasını çizmeyi sürdürdü.",
+"Yüzünün yerine bir tutulma yerleşti, karanlık da çekmeyi öğrendi."
+],
+"zayif": [
+"Çizdiği alçak yıldızlardan uzak dur.",
+"Kara delikten kaç, son ışığının üstünden zıpla, sönükken vur."
+]
+},
+{
+"id": "Bookwyrm",
+"k": "bookwyrm",
+"ad": "Bookwyrm",
+"bolge": "unlit-archive",
+"tur": "",
+"soz": [
+"Hiç okunmamış sayfaların iki şeridi birbirine sarılıp bir ejdere dönüştü.",
+"Bir kitaba girer, başkasından çıkar, onu hiçbir raf tutamaz."
+],
+"zayif": [
+"Açılan kitaplar yolunu gösterir, alçaktan gelince zıpla.",
+"İnen harflerin arasında dur, kuyruğu kitaba sıkışınca vur."
+]
+},
+{
+"id": "Inkblot",
+"k": "inkblot",
+"ad": "Inkblot",
+"bolge": "unlit-archive",
+"tur": "",
+"soz": [
+"Arşivcinin elinin ilk kez titrediği gece katlanmış bir sayfaya dökülen mürekkep.",
+"Her gelene başka bir şekil gösterir, her şekli de açtır."
+],
+"zayif": [
+"Kanatlanıp yükselince altından koş; parmakları kapanırken ve dikenler sana gelince zıpla.",
+"Mürekkebi kuruyup solunca vur."
+]
+},
+{
+"id": "ArchivistBoss",
+"k": "the-archivist",
+"ad": "The Archivist",
+"bolge": "unlit-archive",
+"tur": "bekci",
+"soz": [
+"Yakılan her alevi yazdı, sonra kimin kime borçlu olduğunu.",
+"Işık gittikten sonra da yazmaya devam etti, tek kelime okumadan."
+],
+"zayif": [
+"Yazmak için yere inince ulaşılır.",
+"Vurma anı odur, sonra yazdığı satırın üstünden atla."
+]
+},
+{
+"id": "Snuffer",
+"k": "snuffer",
+"ad": "Snuffer",
+"bolge": "wickless-deep",
+"tur": "",
+"soz": [
+"Fitili kalmayanlar soğuğa indi ve başkalarının ışığını solumayı öğrendi.",
+"Hâlâ aç."
+],
+"zayif": [
+"Işığını içerken Flare yak, telleri boşalsın.",
+"Çan inmeden halkadan çık, her ışının üstünden zıpla, telleri gevşeyince vur."
+]
+},
+{
+"id": "Hoarfrost",
+"k": "hoarfrost",
+"ad": "Hoarfrost",
+"bolge": "wickless-deep",
+"tur": "",
+"soz": [
+"Soğuğa inip bir daha dönmeyen bir alev.",
+"Kırağı onu bozmadan sakladı, şimdi geçenlerin sıcağını içiyor."
+],
+"zayif": [
+"Alevini yudumlar, her vuruş onu durdurur.",
+"İki vuruştan sonra buzunun üstünde yer değiştirir, kaymadan peşinden git."
+]
+},
+{
+"id": "FirstCandleBoss",
+"k": "the-first-candle",
+"ad": "The First Candle",
+"bolge": "wickless-deep",
+"tur": "son",
+"soz": [
+"Krallığın ilk mumu, öteki her alev ondan yakıldı.",
+"Hiç sönmedi, yalnızca neden yandığını unuttu."
+],
+"zayif": [
+"Göğsündeki mühür yarılınca kor kalbi atar.",
+"Kalbe yakın vur, gövde bıçağı pek hissetmez."
+]
+}
+]

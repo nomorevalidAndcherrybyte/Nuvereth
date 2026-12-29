@@ -26,6 +26,8 @@ Golpear hacia abajo a un enemigo o un lecho de pinchos te hace rebotar en el air
 
 Casi todo lo que hay aquí abajo te avisa antes de moverse. Unos ojos se iluminan, unos brazos se alzan, una campana se inclina, el agua empieza a burbujear. Aprende el aviso y rara vez te darán.
 
+Los golpes pesados, los que se preparan durante un buen rato, cuestan **2 Cera** en lugar de 1. Cuanto más largo es el aviso, más alto es el precio.
+
 Tras recibir un golpe eres intocable durante un instante; aprovéchalo para apartarte.
 
 ## Peligros
@@ -35,7 +37,7 @@ Tras recibir un golpe eres intocable durante un instante; aprovéchalo para apar
 | Pinchos | 1 Cera |
 | Agua negra | 1 Cera |
 | Fuego | 1 Cera |
-| Metal fundido | 1 Cera |
+| Bronce fundido | 2 Cera (1 con [Annealed Heart](/esyalar/wax-sealler)) |
 
 Si sobrevives, vuelves al último suelo seguro que pisaste.
 

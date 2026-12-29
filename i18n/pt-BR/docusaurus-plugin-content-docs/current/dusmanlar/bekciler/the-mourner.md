@@ -3,32 +3,36 @@ sidebar_position: 5
 title: "The Mourner"
 description: "Aquela que chora pelos afogados. O guardião de The Weeping Cistern."
 image: /img/og/the-mourner.jpg
+hide_title: true
+hide_table_of_contents: true
+displayed_sidebar: null
+pagination_prev: null
+pagination_next: null
+mdx:
+  format: mdx
 ---
 
-# The Mourner
+import {Bekci} from '@site/src/components/Gece';
+import defter from '@site/src/data/defter/pt-BR.json';
 
-> _She Who Weeps for the Drowned_ · Aquela que chora pelos afogados
+<Bekci
+  slug="the-mourner"
+  unvan={"Aquela que chora pelos afogados"}
+  bilgiler={[["Sala", "The Weeping Apse"], ["Blindado", "Sim, não cambaleia ao ser atingido"]]}
+  saldirilar={[["Chuva de lágrimas", "Ela ergue os braços, a sala escurece e lágrimas caem do teto. Sempre sobra um vão na chuva: entre nele."], ["Onda de luto", "Ela golpeia a água à frente e uma onda rola pelo chão para cada lado. Pule por cima."], ["Golpe de véu", "Se você está perto, ela puxa o braço para trás e varre à frente. Se puxa baixo, o golpe é baixo: pule."]]}
+  veri={defter}>
 
-![The Mourner](/img/bekci/bekci-the-mourner.webp)
-
-| Característica | Informação |
-| --- | --- |
-| **Região** | [The Weeping Cistern](/bolgeler/weeping-cistern) |
-| **Sala** | The Weeping Apse |
-| **Vida** | 52 |
-| **Blindado** | Sim, não cambaleia ao ser atingido |
-
-## Ataques
-
-- **Chuva de lágrimas:** Ela ergue os braços, a sala escurece e lágrimas caem do teto. Sempre sobra um vão na chuva: entre nele.
-- **Onda de luto:** Ela golpeia a água à frente e uma onda rola pelo chão para cada lado. Pule por cima.
-- **Golpe de véu:** Se você está perto, ela puxa o braço para trás e varre à frente. Se puxa baixo, o golpe é baixo: pule.
+<div className="nv-iki">
+<div>
 
 ## Segunda metade
 
 _Quando a vida dele cai pela metade_
 
 Ela fica mais rápida. Vem uma segunda chuva com o vão se deslocando, e às vezes ela varre alto (fique no chão). Uma vez, chama dois Weepers.
+
+</div>
+<div>
 
 ## Tática
 
@@ -39,4 +43,7 @@ Ela fica mais rápida. Vem uma segunda chuva com o vão se deslocando, e às vez
 
 Um altar de [Cinder Rain](/mekanikler/buyuler#cinder-rain) aparece na abside.
 
-[← Todos os guardiões](/dusmanlar/bekciler)
+</div>
+</div>
+
+</Bekci>

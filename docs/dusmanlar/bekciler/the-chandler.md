@@ -3,33 +3,37 @@ sidebar_position: 1
 title: "The Chandler"
 description: "Batık Mumların Bekçisi. The Drowned Nave bölgesinin bekçisi."
 image: /img/og/the-chandler.jpg
+hide_title: true
+hide_table_of_contents: true
+displayed_sidebar: null
+pagination_prev: null
+pagination_next: null
+mdx:
+  format: mdx
 ---
 
-# The Chandler
+import {Bekci} from '@site/src/components/Gece';
+import defter from '@site/src/data/defter/tr.json';
 
-> _Keeper of the Drowned Candles_ · Batık Mumların Bekçisi
+<Bekci
+  slug="the-chandler"
+  unvan={"Batık Mumların Bekçisi"}
+  bilgiler={[["Oda", "The Apse"]]}
+  giris={"Kolları ayakta kaldıkça gövdesi korunur."}
+  saldirilar={[["Kol darbesi", "Bir kol üstüne kalkar, parlar ve yere çakılır."], ["Kol süpürmesi", "Bir kol zeminde yatay olarak süpürür."], ["Kalkan gövde", "Kollar ayaktayken gövdeye vuruşlar seker. Bütün kollar kesilince gövde birkaç saniye açık kalır, sonra kollar yeniden dökülür."]]}
+  veri={defter}>
 
-![The Chandler](/img/bekci/bekci-the-chandler.webp)
-
-| Özellik | Bilgi |
-| --- | --- |
-| **Bölge** | [The Drowned Nave](/bolgeler/drowned-nave) |
-| **Oda** | The Apse |
-| **Can** | 50 |
-
-Kolları ayakta kaldıkça gövdesi korunur.
-
-## Saldırılar
-
-- **Kol darbesi:** Bir kol üstüne kalkar, parlar ve yere çakılır.
-- **Kol süpürmesi:** Bir kol zeminde yatay olarak süpürür.
-- **Kalkan gövde:** Kollar ayaktayken gövdeye vuruşlar seker. Bütün kollar kesilince gövde birkaç saniye açık kalır, sonra kollar yeniden dökülür.
+<div className="nv-iki">
+<div>
 
 ## İkinci yarı
 
 _Canı yarıya inince_
 
 Oda kararır, kolların sayısı ikiden dörde çıkar ve tavandan mum damlaları yağar.
+
+</div>
+<div>
 
 ## Taktik
 
@@ -40,4 +44,7 @@ Oda kararır, kolların sayısı ikiden dörde çıkar ve tavandan mum damlalar�
 
 [Flare Dash](/mekanikler/gucler) gücü. Arena kapısı açılır.
 
-[← Tüm bekçiler](/dusmanlar/bekciler)
+</div>
+</div>
+
+</Bekci>

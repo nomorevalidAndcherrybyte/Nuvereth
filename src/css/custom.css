@@ -1,13 +1,13 @@
 /*
  * Nuvereth Wiki teması
- * Renkler oyunun logosundan (altın) ve sanat çalışmalarından (koyu teal) alınmıştır.
+ * Renkler oyunun logosundan (altın) ve menülerinden (gece laciverti) alınmıştır.
  */
 
 :root {
   --nv-gold: #e5c88c;
   --nv-gold-light: #f2de9d;
   --nv-gold-deep: #cfa672;
-  --nv-ink: #0b1010;
+  --nv-ink: #060a16;
   /* Cinzel küçük harfleri büyük harf gibi çizdiği için yalnızca İngilizce logo yazısında kullanılır;
      Türkçe 'i/İ' ayrımı bozulmasın diye başlıklarda gerçek küçük harfli Cormorant Garamond var. */
   --nv-logo-font: 'Cinzel', 'Trajan Pro', 'Times New Roman', serif;
@@ -26,7 +26,7 @@
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
 }
 
-[data-theme='dark'] {
+html[data-theme='dark'] {
   --ifm-color-primary: #e5c88c;
   --ifm-color-primary-dark: #ddb96f;
   --ifm-color-primary-darker: #d9b261;
@@ -36,9 +36,9 @@
   --ifm-color-primary-lightest: #fbf3e2;
 
   --ifm-background-color: var(--nv-ink);
-  --ifm-background-surface-color: #0f1514;
-  --ifm-navbar-background-color: rgba(9, 14, 14, 0.82);
-  --ifm-footer-background-color: #070c0c;
+  --ifm-background-surface-color: #0c1224;
+  --ifm-navbar-background-color: rgba(6, 10, 22, 0.82);
+  --ifm-footer-background-color: #040711;
   --ifm-font-color-base: #e6e1d6;
   --ifm-heading-color: var(--nv-gold-light);
   --ifm-hr-background-color: rgba(229, 200, 140, 0.15);
@@ -47,16 +47,25 @@
   --ifm-table-stripe-background: rgba(229, 200, 140, 0.03);
   --ifm-menu-color-background-active: rgba(229, 200, 140, 0.09);
   --ifm-menu-color-background-hover: rgba(229, 200, 140, 0.06);
-  --ifm-card-background-color: rgba(15, 21, 20, 0.85);
+  --ifm-card-background-color: rgba(12, 18, 36, 0.85);
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
 }
 
-/* Sayfa arka planı: batık katedral, üstünde okunabilirlik için koyu bir perde */
-[data-theme='dark'] body {
+/* Sayfa arka planı: krallığın gece manzarası, üstünde okunabilirlik için koyu bir perde */
+[data-theme='dark'] body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
   background:
-    linear-gradient(rgba(8, 12, 12, 0.88), rgba(8, 12, 12, 0.94)),
-    url('../../static/img/marka/arkaplan.webp') center top / cover fixed,
-    var(--nv-ink);
+    linear-gradient(rgba(6, 10, 22, 0.88), rgba(6, 10, 22, 0.94)),
+    url('../../static/img/gece/krallik.webp') center top / cover;
+  pointer-events: none;
+}
+
+/* Gece sayfalarında (ana sayfa, bölgeler, bekçiler, defter) manzara zaten sayfanın kendisinde */
+[data-theme='dark'] body:has(.nv-gece)::before {
+  display: none;
 }
 
 [data-theme='dark'] .main-wrapper {
@@ -163,6 +172,16 @@
   text-align: left;
 }
 
+/* Not kutuları: gece zemini, altın çizgi (uyarı ve tehlike kendi rengini korur) */
+[data-theme='dark'] .theme-admonition-tip,
+[data-theme='dark'] .theme-admonition-note,
+[data-theme='dark'] .theme-admonition-info {
+  --ifm-alert-background-color: rgba(120, 146, 220, 0.08);
+  --ifm-alert-background-color-highlight: rgba(120, 146, 220, 0.14);
+  --ifm-alert-border-color: #e5c88c;
+  --ifm-alert-foreground-color: #e6e1d6;
+}
+
 /* Kategori kartları */
 [data-theme='dark'] .card {
   border: 1px solid rgba(229, 200, 140, 0.12);
@@ -176,7 +195,7 @@
 
 /* Alt bilgi */
 .footer--dark {
-  --ifm-footer-background-color: #070c0c;
+  --ifm-footer-background-color: #040711;
 }
 
 .footer__logo {
@@ -212,7 +231,7 @@
 }
 
 [data-theme='dark'] {
-  scrollbar-color: #2a3230 #0b1010;
+  scrollbar-color: #26304c #060a16;
 }
 
 /* Wickling portresi sayfada çok büyük görünmesin */
@@ -334,10 +353,10 @@
 [data-theme='dark'] {
   --ifm-navbar-search-input-background-color: rgba(229, 200, 140, 0.07);
   --ifm-navbar-search-input-placeholder-color: #a39a86;
-  --search-local-modal-background: #0f1514;
-  --search-local-hit-background: #141c1a;
+  --search-local-modal-background: #0c1224;
+  --search-local-hit-background: #111a30;
   --search-local-hit-color: #e6e1d6;
-  --search-local-hit-active-color: #0b1010;
+  --search-local-hit-active-color: #060a16;
   --search-local-highlight-color: #e5c88c;
   --search-local-muted-color: #a39a86;
   --search-local-modal-shadow: 0 20px 60px rgba(0, 0, 0, 0.6), inset 0 0 0 1px rgba(229, 200, 140, 0.15);
@@ -362,7 +381,7 @@
 /* Arama sonuçlarında vurgulanan kelimeler */
 [data-theme='dark'] mark {
   background: rgba(229, 200, 140, 0.9);
-  color: #0b1010;
+  color: #060a16;
   border-radius: 3px;
   padding: 0 0.15em;
 }
@@ -375,8 +394,50 @@
 }
 
 /* Masaüstünde menü kalabalıklaşınca "Nuvereth Wiki" yazısı gizlenir, simge kalır */
-@media (min-width: 997px) and (max-width: 1360px) {
+@media (min-width: 997px) and (max-width: 1540px) {
   .navbar__title {
+    display: none;
+  }
+}
+
+.navbar__items .navbar__link {
+  white-space: nowrap;
+}
+
+/* Küçük dizüstü ekranlarında menü yazıları arama kutusunun altına girmesin:
+   arama tıklanana kadar yalnız simgedir, tıklanınca açılır */
+@media (min-width: 997px) and (max-width: 1360px) {
+  .navbar__items .navbar__link:not(.dropdown__link) {
+    padding-inline: 0.55rem;
+  }
+
+  .navbar__search-input {
+    transition: width 0.3s ease, border-color 0.35s, box-shadow 0.35s;
+  }
+
+  .navbar__search-input:not(:focus) {
+    width: 2.35rem;
+    padding-inline-end: 0;
+    color: transparent;
+    cursor: pointer;
+  }
+
+  .navbar__search-input:not(:focus)::placeholder {
+    color: transparent;
+  }
+
+  .navbar__search-input:focus {
+    background-color: var(--ifm-background-surface-color);
+  }
+
+  .navbar__search [class*='searchHintContainer'] {
+    display: none;
+  }
+}
+
+@media (min-width: 997px) and (max-width: 1160px) {
+  /* Steam ve GitHub bağlantıları alt bilgide de var */
+  .navbar__items--right > a.navbar__link {
     display: none;
   }
 }
@@ -645,7 +706,7 @@
 [data-theme='light'] .nv-cat--kat { --nv-ic: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238a6a2f' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 20h4L19 9l-4-4L4 16v4zM13 7l4 4'/%3E%3C/svg%3E"); }
 
 [data-theme='dark'] .theme-doc-sidebar-container {
-  background: linear-gradient(180deg, rgba(13, 19, 18, 0.88), rgba(11, 16, 16, 0.35));
+  background: linear-gradient(180deg, rgba(12, 18, 36, 0.88), rgba(6, 10, 22, 0.35));
   border-right-color: rgba(229, 200, 140, 0.12) !important;
 }
 
@@ -1141,7 +1202,7 @@
   padding: 1.5rem 1.75rem;
   border: 1px solid var(--nv-menu-line);
   border-radius: 16px;
-  background: rgba(15, 21, 20, 0.6);
+  background: rgba(12, 18, 36, 0.6);
 }
 
 .blog-wrapper article header h2 a,

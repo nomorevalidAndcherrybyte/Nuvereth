@@ -3,32 +3,36 @@ sidebar_position: 5
 title: "The Mourner"
 description: "Celle qui pleure les noyés. Le gardien de The Weeping Cistern."
 image: /img/og/the-mourner.jpg
+hide_title: true
+hide_table_of_contents: true
+displayed_sidebar: null
+pagination_prev: null
+pagination_next: null
+mdx:
+  format: mdx
 ---
 
-# The Mourner
+import {Bekci} from '@site/src/components/Gece';
+import defter from '@site/src/data/defter/fr.json';
 
-> _She Who Weeps for the Drowned_ · Celle qui pleure les noyés
+<Bekci
+  slug="the-mourner"
+  unvan={"Celle qui pleure les noyés"}
+  bilgiler={[["Salle", "The Weeping Apse"], ["Cuirassé", "Oui, il ne bronche pas sous les coups"]]}
+  saldirilar={[["Pluie de larmes", "Elle lève les bras, la salle s'assombrit et des larmes tombent du plafond. Il reste toujours une brèche dans la pluie : glisse-toi dedans."], ["Vague de deuil", "Elle frappe l'eau devant elle et une vague roule le long du sol de chaque côté. Saute par-dessus."], ["Coup de voile", "Si tu es près, elle ramène son bras en arrière et balaie devant elle. Bras bas, coup bas : saute."]]}
+  veri={defter}>
 
-![The Mourner](/img/bekci/bekci-the-mourner.webp)
-
-| Caractéristique | Infos |
-| --- | --- |
-| **Région** | [The Weeping Cistern](/bolgeler/weeping-cistern) |
-| **Salle** | The Weeping Apse |
-| **Points de vie** | 52 |
-| **Cuirassé** | Oui, il ne bronche pas sous les coups |
-
-## Attaques
-
-- **Pluie de larmes:** Elle lève les bras, la salle s'assombrit et des larmes tombent du plafond. Il reste toujours une brèche dans la pluie : glisse-toi dedans.
-- **Vague de deuil:** Elle frappe l'eau devant elle et une vague roule le long du sol de chaque côté. Saute par-dessus.
-- **Coup de voile:** Si tu es près, elle ramène son bras en arrière et balaie devant elle. Bras bas, coup bas : saute.
+<div className="nv-iki">
+<div>
 
 ## Seconde moitié
 
-_Une fois sa vie réduite de moitié _
+_Une fois sa vie réduite de moitié_
 
 Elle accélère. Une seconde pluie suit avec une brèche qui se déplace, et parfois elle balaie en hauteur (reste au sol). Une fois, elle appelle deux Weepers.
+
+</div>
+<div>
 
 ## Tactique
 
@@ -39,4 +43,7 @@ Elle accélère. Une seconde pluie suit avec une brèche qui se déplace, et par
 
 Un autel de [Cinder Rain](/mekanikler/buyuler#cinder-rain) apparaît dans l'abside.
 
-[← Tous les gardiens](/dusmanlar/bekciler)
+</div>
+</div>
+
+</Bekci>

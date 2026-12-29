@@ -8,8 +8,11 @@
   "item.label.Mekanikler": {
     "message": "システム"
   },
-  "item.label.Düşmanlar": {
-    "message": "敵"
+  "item.label.Bekçiler": {
+    "message": "番人"
+  },
+  "item.label.Canavarlar": {
+    "message": "生き物"
   },
   "item.label.Rehberler": {
     "message": "ガイド"

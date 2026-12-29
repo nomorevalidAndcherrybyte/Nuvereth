@@ -1,9 +1,9 @@
 ---
 slug: /
 sidebar_position: 1
-title: ホーム
-sidebar_label: ホーム
-description: Nuvereth 公式 Wiki。地域、番人、力、システム、ガイド。
+title: "ホーム"
+sidebar_label: "ホーム"
+description: "Nuvereth 公式 Wiki。地域、番人、力、システム、ガイド。"
 sidebar_class_name: nv-cat nv-cat--ana
 hide_title: true
 hide_table_of_contents: true
@@ -12,39 +12,50 @@ pagination_prev: null
 pagination_next: null
 ---
 
-import {NvHero, NvStats, NvRegions} from '@site/src/components/NvHome';
+import {Bekciler, Kapilar, Krallik} from '@site/src/components/Gece';
 
-<NvHero />
+<Krallik
+  sozler={{
+    "drowned-nave": "溺れた者たちの最初の広間。",
+    "lanternrest": "最後に灯る街並み。",
+    "tallow-market": "蝋が売られていた場所。",
+    "weeping-cistern": "大聖堂が泣く場所。",
+    "silent-belfry": "鐘が声を忘れた場所。",
+    "bellfounders-hall": "鐘が生まれた場所。",
+    "candle-gardens": "蝋が野に茂る場所。",
+    "unlit-archive": "光が禁じられた場所。",
+    "wickless-deep": "芯が燃え尽きた場所。"
+  }}
+/>
 
-<NvStats />
+<Kapilar
+  kapilar={[
+    ["はじめてガイド", "はじめて遊ぶなら、まずここから。", "/rehberler/baslangic-rehberi"],
+    ["操作方法", "キーボードとゲームパッドを一ページに。", "/oyun-hakkinda/kontroller"],
+    ["生き物の手帳", "闇に棲むすべてのものと、その弱点。", "/dusmanlar/karanligin-sakinleri"],
+    ["力と術", "何ができて、どこで見つかるか。", "/mekanikler/gucler"],
+  ]}
+/>
 
-# Nuvereth Wiki へようこそ
+<Bekciler
+  baslik
+  unvanlar={{
+    "the-chandler": "沈みし蝋燭の番人",
+    "the-censer-trio": "沈みし煙の聖歌隊",
+    "the-lamplighter": "最後の灯の守り手",
+    "the-waxwright": "鋳造所の主",
+    "the-mourner": "溺れし者のために泣く者",
+    "the-bellwarden": "沈黙の鐘の番人",
+    "the-bellfounder": "沈黙の鐘を鋳た者",
+    "the-wickmother": "燭の庭を守る者",
+    "the-archivist": "灯なき書架の番人"
+  }}
+/>
+
+## Nuvereth とは？
 
 **Nuvereth** は、水に沈んだ王国を舞台にした 2D アクションプラットフォーマーです。あなたは **Wickling**、小さな生きた蝋燭。王国のほかの灯はすべて消え、残るのはあなたの炎だけです。水底の九つの地域を降りてゆき、炎を絶やさず、王国の底にある **最初の蝋燭** まで届けましょう。
 
 Nuvereth は Windows、macOS、Linux、Steam Deck で遊べます。
-
-## どこから読む？
-
-- はじめて遊ぶなら [はじめてガイド](/rehberler/baslangic-rehberi) から。
-- ボタンを探しているなら [操作方法](/oyun-hakkinda/kontroller) へ。
-- 地域で迷ったら [地域](/bolgeler) のマップを見てみましょう。
-- 番人に勝てないなら、[番人たち](/dusmanlar/bekciler) のページに全員そろっています。
-
-<NvRegions />
-
-## コンテンツ
-
-| セクション | 内容 |
-| --- | --- |
-| [ゲームについて](/oyun-hakkinda) | 物語、はじめに、操作方法、設定、アクセシビリティ、カスタムルーム |
-| [システム](/mekanikler) | 蝋と Glow、戦闘、術、力、Altar と Cinder、探索 |
-| [地域](/bolgeler) | 王国の九つの地域、81 の部屋とそのマップ |
-| [敵](/dusmanlar) | 番人たちと、そのほかの闇の住人 |
-| [アイテム](/esyalar) | 収集アイテムと Wax Seal |
-| [キャラクター](/karakterler) | Wickling と王国のそのほかのキャラクター |
-| [ガイド](/rehberler) | はじめてガイドと灯守りの助言 |
-
-## Wiki に協力する
 
 まちがいを見つけた、何か書き足したい、という場合は、各ページの下にある **「このページを編集」** リンクから変更を提案できます。くわしくは [協力のしかた](/katki/wikiye-katki) をご覧ください。

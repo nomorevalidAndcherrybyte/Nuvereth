@@ -38,6 +38,8 @@ i18n/                 Diğer dillerin çevirileri
 sablonlar/            Yeni sayfa açmak için boş şablonlar
 static/img/           Görseller (sayfalarda /img/dosya.png olarak kullanılır)
 src/css/custom.css    Renkler ve stil
+src/components/Gece/  Ana sayfa, bölge, bekçi ve Canavar Defteri sayfalarının görünümü
+src/data/             Bu sayfaların okuduğu bilgiler (odalar, canavarlar, can değerleri)
 docusaurus.config.js  Site ayarları (başlık, menü, alt bilgi)
 ```
 
@@ -75,3 +77,11 @@ Gizli içerik burada.
 ```
 
 Kutu tıklanınca açılır; kapalıyken ekran okuyucular ve klavye içeriğe girmez.
+
+## Bölge, bekçi ve Canavar Defteri sayfaları
+
+Bu sayfalar `src/components/Gece/` içindeki parçalarla çizilir. Metinler yine sayfa dosyalarındadır (`docs/bolgeler/`, `docs/dusmanlar/bekciler/` ve `i18n/` içindeki karşılıkları); ortak bilgiler ise tek yerdedir:
+
+- `src/data/oyun.json`: bölgelerin odaları, odalardaki canavarlar ve bekçilerin can değerleri. Burada değişen bir sayı dokuz dilde birden değişir.
+- `src/data/defter/<dil>.json`: Canavar Defteri'ndeki ad, hikâye ve zayıf yan metinleri.
+- `src/components/Gece/strings.js`: düğme ve başlık metinlerinin çevirileri.

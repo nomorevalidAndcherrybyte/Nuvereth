@@ -3,7 +3,7 @@ slug: /
 sidebar_position: 1
 title: Ana Sayfa
 sidebar_label: Ana Sayfa
-description: Nuvereth'in resmi wikisi. Bölgeler, bekçiler, güçler, mekanikler ve rehberler.
+description: Nuvereth'in resmi wikisi. Bölgeler, bekçiler, canavarlar, güçler, mekanikler ve rehberler.
 sidebar_class_name: nv-cat nv-cat--ana
 hide_title: true
 hide_table_of_contents: true
@@ -12,39 +12,50 @@ pagination_prev: null
 pagination_next: null
 ---
 
-import {NvHero, NvStats, NvRegions} from '@site/src/components/NvHome';
+import {Bekciler, Kapilar, Krallik} from '@site/src/components/Gece';
 
-<NvHero />
+<Krallik
+  sozler={{
+    'drowned-nave': 'Batıkların ilk salonu.',
+    'lanternrest': 'Son aydınlık sokaklar.',
+    'tallow-market': 'Mumun satıldığı yer.',
+    'weeping-cistern': 'Katedralin ağladığı yer.',
+    'silent-belfry': 'Çanların sesini unuttuğu yer.',
+    'bellfounders-hall': 'Çanların doğduğu yer.',
+    'candle-gardens': 'Mumun yabani büyüdüğü yer.',
+    'unlit-archive': 'Işığın yasak olduğu yer.',
+    'wickless-deep': 'Fitillerin yanıp bittiği yer.',
+  }}
+/>
 
-<NvStats />
+<Kapilar
+  kapilar={[
+    ['Başlangıç Rehberi', 'Oyuna yeni başladıysan ilk durak.', '/rehberler/baslangic-rehberi'],
+    ['Kontroller', 'Klavye ve kumanda, tek sayfada.', '/oyun-hakkinda/kontroller'],
+    ['Canavar Defteri', 'Karanlıkta yaşayan herkes ve zayıf yanları.', '/dusmanlar/karanligin-sakinleri'],
+    ['Güçler ve büyüler', 'Ne işe yarar, nerede bulunur.', '/mekanikler/gucler'],
+  ]}
+/>
 
-# Nuvereth Wiki'ye hoş geldin
+<Bekciler
+  baslik
+  unvanlar={{
+    'the-chandler': 'Batık Mumların Bekçisi',
+    'the-censer-trio': 'Batık Dumanın Korosu',
+    'the-lamplighter': 'Son Işığın Bekçisi',
+    'the-waxwright': 'Dökümhanenin Ustası',
+    'the-mourner': 'Batıklar İçin Ağlayan',
+    'the-bellwarden': 'Sessiz Çanların Bekçisi',
+    'the-bellfounder': 'Sessiz Çanları Döken',
+    'the-wickmother': 'Mum Bahçelerine Bakan',
+    'the-archivist': 'Işıksız Rafların Bekçisi',
+  }}
+/>
+
+## Nuvereth nedir?
 
 **Nuvereth**, sular altında kalmış bir krallıkta geçen 2D bir aksiyon-platform oyunudur. Sen **Wickling**'sin, yani küçük, yaşayan bir mum. Krallıktaki tüm ışıklar söndü, bir tek seninki kaldı. Dokuz batık bölgeden aşağı inecek, alevini canlı tutacak ve onu krallığın en dibindeki **First Candle**'a (İlk Mum) ulaştıracaksın.
 
-Oyun Windows, macOS, Linux ve Steam Deck'te oynanabilir.
+Oyun Windows, macOS, Linux ve Steam Deck'te oynanabilir. Hikâye, ayarlar ve özel odalar için [Oyun Hakkında](/oyun-hakkinda) bölümüne, eşyalar için [Eşyalar](/esyalar) bölümüne bak.
 
-## Nereden başlamalı?
-
-- Oyuna yeni mi başladın? [Başlangıç Rehberi](/rehberler/baslangic-rehberi) ile başla.
-- Tuşları mı arıyorsun? [Kontroller](/oyun-hakkinda/kontroller) sayfasına bak.
-- Bir bölgede mi kayboldun? [Bölgeler](/bolgeler) altındaki haritalara göz at.
-- Bir bekçiyi mi geçemiyorsun? [Bekçiler](/dusmanlar/bekciler) sayfasında hepsi var.
-
-<NvRegions />
-
-## Bölümler
-
-| Bölüm | İçerik |
-| --- | --- |
-| [Oyun Hakkında](/oyun-hakkinda) | Hikâye, başlarken, kontroller, ayarlar, erişilebilirlik, özel odalar |
-| [Mekanikler](/mekanikler) | Wax ve Glow, savaş, büyüler, güçler, Altar ve Cinder, keşif |
-| [Bölgeler](/bolgeler) | Krallığın dokuz bölgesi, 81 oda ve haritaları |
-| [Düşmanlar](/dusmanlar) | Bekçiler (boss'lar) ve karanlığın diğer sakinleri |
-| [Eşyalar](/esyalar) | Toplanabilir eşyalar ve Wax Seal'lar |
-| [Karakterler](/karakterler) | Wickling ve krallıkta karşılaşacağın diğer karakterler |
-| [Rehberler](/rehberler) | Başlangıç rehberi ve bir Lamplighter'ın tavsiyeleri |
-
-## Wikiye katkı ver
-
-Bir hata mı gördün ya da eklemek istediğin bir bilgi mi var? Her sayfanın altındaki **"Bu sayfayı düzenle"** bağlantısından değişiklik önerebilirsin. Ayrıntılar için [Wikiye Nasıl Katkı Verilir?](/katki/wikiye-katki) sayfasına bak.
+Bir hata mı gördün ya da eklemek istediğin bir bilgi mi var? Her sayfanın altındaki **"Bu sayfayı düzenle"** bağlantısından değişiklik önerebilirsin. Ayrıntılar [Wikiye Nasıl Katkı Verilir?](/katki/wikiye-katki) sayfasında.

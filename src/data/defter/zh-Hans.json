@@ -1,0 +1,602 @@
+[
+{
+"id": "HollowAcolyte",
+"k": "hollow-acolyte",
+"ad": "Hollow Acolyte",
+"bolge": "drowned-nave",
+"tur": "",
+"soz": [
+"他们曾在游行中挥动蜡烛，为人群祝福。",
+"游行早已结束，却没有人叫他们停下。"
+],
+"zayif": [
+"每次挥击前它的眼睛都会发亮。",
+"后撤，趁它收势时出手。"
+]
+},
+{
+"id": "Wickhound",
+"k": "wickhound",
+"ad": "Wickhound",
+"bolge": "drowned-nave",
+"tur": "",
+"soz": [
+"它曾守在富人门前，对没有火焰的人狂吠。",
+"它融化成四足之物，如今扑向所见的每一束光。"
+],
+"zayif": [
+"攻击挡不住它的冲锋。",
+"从它头上跳过，趁它打滑转身时出手。"
+]
+},
+{
+"id": "Dripling",
+"k": "dripling",
+"ad": "Dripling",
+"bolge": "drowned-nave",
+"tur": "",
+"soz": [
+"一滴始终没能从拱顶落下的蜡。",
+"它学会了耐心，等着从下方经过的人。"
+],
+"zayif": [
+"从它下面走过前先抬头看。",
+"趁它悬挂时击中，它会立刻掉落。"
+]
+},
+{
+"id": "Snuffmoth",
+"k": "snuffmoth",
+"ad": "Snuffmoth",
+"bolge": "drowned-nave",
+"tur": "",
+"soz": [
+"灰色的飞蛾，爱光胜过一切。",
+"正如所有这样的爱人，它们拥抱什么，便熄灭什么。"
+],
+"zayif": [
+"Flare 会把它从两倍远处引来。",
+"压低你的火焰，在它俯冲时出手。"
+]
+},
+{
+"id": "CenserBearer",
+"k": "censer-bearer",
+"ad": "Censer Bearer",
+"bolge": "drowned-nave",
+"tur": "",
+"soz": [
+"唱诗班持香而行，好让布道闻起来像天堂。",
+"如今烟雾只是掩盖着所剩无几的光。"
+],
+"zayif": [
+"它保持距离，身后留下烟雾。",
+"用 Ember Shot 远远地回敬它。"
+]
+},
+{
+"id": "GloamWisp",
+"k": "gloam-wisp",
+"ad": "Gloam Wisp",
+"bolge": "drowned-nave",
+"tur": "",
+"soz": [
+"它不是生物，而是一块学会了移动的黑暗。",
+"它住在你光芒的边缘，等着光缩小。"
+],
+"zayif": [
+"在你的光芒内它无法被触及。",
+"Flare 会灼烧它，让它毫无防备两秒钟。"
+]
+},
+{
+"id": "SconceSnail",
+"k": "sconce-snail",
+"ad": "Sconce Snail",
+"bolge": "drowned-nave",
+"tur": "",
+"soz": [
+"守堂人把蜡烛放在它们的壳上，好让墙壁自己亮起来。",
+"守堂人已经不在，蜗牛却仍在慢慢地巡行。"
+],
+"zayif": [
+"快速连击两下，能在它躲进去之前熄灭它。",
+"壳一合上，刀刃就会弹开。"
+]
+},
+{
+"id": "ChandlerBoss",
+"k": "the-chandler",
+"ad": "The Chandler",
+"bolge": "drowned-nave",
+"tur": "bekci",
+"soz": [
+"王国的制烛匠，熔化穷人带回的每一截残烛。",
+"他把它们全都浇进自己体内，用卖不掉的蜡长出了手臂。"
+],
+"zayif": [
+"只要手臂还在，身体就受到保护。",
+"砍断每一条手臂，在它们重新浇铸前攻击身体。"
+]
+},
+{
+"id": "CenserTrio",
+"k": "the-censer-trio",
+"ad": "The Censer Trio",
+"bolge": "drowned-nave",
+"tur": "bekci",
+"soz": [
+"三位从未有过分歧的祭司。",
+"光耗尽后，他们仍在黑暗中歌唱，各自等着别人先停下。"
+],
+"zayif": [
+"他们挨打都不会退缩。",
+"一个一个地击倒，最后一个会暴怒。"
+]
+},
+{
+"id": "LampTender",
+"k": "lamp-tender",
+"ad": "Lamp Tender",
+"bolge": "lanternrest",
+"tur": "",
+"soz": [
+"它每晚爬上高塔，修剪 Lanternrest 的灯芯。",
+"它仍在攀爬，把油泼向任何可能熄灭它们的人。"
+],
+"zayif": [
+"每次投掷前它都会举起灯笼。",
+"在两次投掷之间扑上去，靠得太近它会后退。"
+]
+},
+{
+"id": "WickCrow",
+"k": "wick-crow",
+"ad": "Wick Crow",
+"bolge": "lanternrest",
+"tur": "",
+"soz": [
+"点灯人的乌鸦把燃着的灯芯从一个屋顶衔到另一个屋顶。",
+"它们忘了屋顶，却没忘头上的灯芯。"
+],
+"zayif": [
+"俯冲前它的灯芯会发亮。",
+"闪到一旁，趁它飞回时出手。"
+]
+},
+{
+"id": "LamplighterBoss",
+"k": "the-lamplighter",
+"ad": "The Lamplighter",
+"bolge": "lanternrest",
+"tur": "bekci",
+"soz": [
+"一百年来，他一盏一盏点亮 Lanternrest 的每一盏灯。",
+"油尽之后，他仍走着自己的巡路，什么也不点亮。"
+],
+"zayif": [
+"每三次攻击就有一次扑向你。",
+"在他落地时跳起并保持移动，他从不退缩。"
+]
+},
+{
+"id": "TallowHulk",
+"k": "tallow-hulk",
+"ad": "Tallow Hulk",
+"bolge": "tallow-market",
+"tur": "",
+"soz": [
+"它生于铸坊剩下的牛脂，堆得太高，卖都卖不掉。",
+"它头上的灯芯不属于任何人。"
+],
+"zayif": [
+"它出手前会长时间举起双臂。",
+"跳过地上的余烬，再绕到它背后。"
+]
+},
+{
+"id": "WaxSpitter",
+"k": "wax-spitter",
+"ad": "Wax Spitter",
+"bolge": "tallow-market",
+"tur": "",
+"soz": [
+"嵌在墙里的黄铜之口，用来一勺一勺地卖热蜡。",
+"多年来没人拿着勺子来过，它却仍在沸腾。"
+],
+"zayif": [
+"它会连吐两次，还会扑向靠近的人。",
+"躲开这一扑，等它合上口再出手。"
+]
+},
+{
+"id": "CombNest",
+"k": "comb-nest",
+"ad": "Comb Nest",
+"bolge": "tallow-market",
+"tur": "",
+"soz": [
+"花都没了以后，市集的蜂仍在长久地造蜡。",
+"再也没有东西可采，它们便学会了刺人。"
+],
+"zayif": [
+"只要巢还挂着，蜂就会不断飞来，先打碎它。",
+"之后它们会狂怒三秒，然后熄灭。"
+]
+},
+{
+"id": "WaxwrightBoss",
+"k": "the-waxwright",
+"ad": "The Waxwright",
+"bolge": "tallow-market",
+"tur": "bekci",
+"soz": [
+"王国的每一支蜡烛都由他浇铸，他在每个模子上刻下价格。",
+"到最后，光的价格比光本身还要高。"
+],
+"zayif": [
+"长勺砸地时，两道波浪向外涌去。",
+"跳过它们，再贴近。"
+]
+},
+{
+"id": "Weeper",
+"k": "weeper",
+"ad": "Weeper",
+"bolge": "weeping-cistern",
+"tur": "",
+"soz": [
+"受雇在富人葬礼上哭泣的哭丧者。",
+"钱已用尽，眼泪却从未学会停下。"
+],
+"zayif": [
+"它会漂到你身边，抛出泪滴前眼睛会发光。",
+"跳过溅起的水滴，再出手。"
+]
+},
+{
+"id": "BrineLeech",
+"k": "brine-leech",
+"ad": "Brine Leech",
+"bolge": "weeping-cistern",
+"tur": "",
+"soz": [
+"它靠沉到蓄水池底的蜡养肥了自己。",
+"如今它在那里等着更温暖的东西。"
+],
+"zayif": [
+"它在水下时无法被击中。",
+"等待气泡，趁它在空中时出手。"
+]
+},
+{
+"id": "Votary",
+"k": "votary",
+"ad": "Votary",
+"bolge": "weeping-cistern",
+"tur": "",
+"soz": [
+"它的每颗珍珠里都装着一句祷告，献给每一支熄灭得太早的蜡烛。",
+"它不伤害任何人，只是不肯让任何东西留在黑暗里。"
+],
+"zayif": [
+"倒在它附近的敌人会再站起来一次。",
+"先用 Ember Shot 熄灭它，或趁它送出珍珠时出手。"
+]
+},
+{
+"id": "MournerBoss",
+"k": "the-mourner",
+"ad": "The Mourner",
+"bolge": "weeping-cistern",
+"tur": "bekci",
+"soz": [
+"她为王国失去的每一个人哭泣，而王国失去了所有人。",
+"眼泪从不枯竭，枯竭的只有蜡烛。"
+],
+"zayif": [
+"低扫就跳过，高扫就留在地上。",
+"留意她把手臂往哪里收。"
+]
+},
+{
+"id": "Ropewalker",
+"k": "ropewalker",
+"ad": "Ropewalker",
+"bolge": "silent-belfry",
+"tur": "",
+"soz": [
+"敲钟人把自己绑在绳上，好不错过任何一次钟响。",
+"有一天，再没人来为他们松绑。"
+],
+"zayif": [
+"它扑下来之前会颤抖。",
+"在低处、往回爬的时候最脆弱。"
+]
+},
+{
+"id": "Bellmoth",
+"k": "bellmoth",
+"ad": "Bellmoth",
+"bolge": "silent-belfry",
+"tur": "",
+"soz": [
+"在大钟里筑巢、靠钟的温暖养肥的沉重飞蛾。",
+"每当钟响，它们仍会飞来，仿佛那是开饭的召唤。"
+],
+"zayif": [
+"钟声会把它引开几秒。",
+"它绕着声音打转时会忘了你。"
+]
+},
+{
+"id": "Toller",
+"k": "toller",
+"ad": "Toller",
+"bolge": "silent-belfry",
+"tur": "",
+"soz": [
+"看守们每逢一笔债务到期便敲响钟声。",
+"他们的头盔成了钟，他们的债成了拖在身后的锁链。"
+],
+"zayif": [
+"刀刃会从它正面弹开。",
+"趁它转身从背后出手，Cinder Rain 能震裂它的头盔。"
+]
+},
+{
+"id": "BellwardenBoss",
+"k": "the-bellwarden",
+"ad": "The Bellwarden",
+"bolge": "silent-belfry",
+"tur": "bekci",
+"soz": [
+"他守护大钟太久，终于变成了它。",
+"他的心仍在体内摆动，为一个听不见的王国鸣响。"
+],
+"zayif": [
+"从横梁落下后，他有一阵起不来。",
+"此时用 Cinder Rain 落在他身上，他的钟会裂开。"
+]
+},
+{
+"id": "Slagborn",
+"k": "slagborn",
+"ad": "Slagborn",
+"bolge": "bellfounders-hall",
+"tur": "",
+"soz": [
+"铸坊倒掉的东西从未真正被丢弃。",
+"它们在坑里聚集，学会了爬行。"
+],
+"zayif": [
+"流动时它发光且柔软。",
+"停下时会结壳，刀刃会被弹开。"
+]
+},
+{
+"id": "MouldKeeper",
+"k": "mould-keeper",
+"ad": "Mould Keeper",
+"bolge": "bellfounders-hall",
+"tur": "",
+"soz": [
+"黏土模具的看守，每口钟浇铸前都由他塑形。",
+"他仍向一切尚未完成之物投掷黏土。"
+],
+"zayif": [
+"每次投掷前它会把手臂往后收。",
+"你靠近它就后退，把它逼进角落。"
+]
+},
+{
+"id": "HollowCast",
+"k": "hollow-cast",
+"ad": "Hollow Cast",
+"bolge": "bellfounders-hall",
+"tur": "",
+"soz": [
+"为守护模具长廊而以青铜铸成的骑士，除胸中一团火外空无一物。",
+"它沉睡在一个与其他毫无二致的模子里。"
+],
+"zayif": [
+"它的盾会弹开正面的刀刃。",
+"突刺之后剑会停在外面，从背后出手。"
+]
+},
+{
+"id": "Fusewick",
+"k": "fusewick",
+"ad": "Fusewick",
+"bolge": "bellfounders-hall",
+"tur": "",
+"soz": [
+"铸钟匠把火药填进蜡里，用来唤醒冷掉的熔炉。",
+"这一支长出了腿，至今仍在寻找可以点燃的东西。"
+],
+"zayif": [
+"击中它，它会向后飞去，在撞上的第一个敌人或墙上炸开。",
+"引线快烧完时，快跑。"
+]
+},
+{
+"id": "BellfounderBoss",
+"k": "the-bellfounder",
+"ad": "The Bellfounder",
+"bolge": "bellfounders-hall",
+"tur": "bekci",
+"soz": [
+"他铸造为每笔债务鸣响的钟，熔化旧蜡烛让它们更沉。",
+"最后那一口，他始终没能完成。"
+],
+"zayif": [
+"烧红时他很快，刀刃几乎伤不了他。",
+"拉动水链把水浇在他身上，他的身体会裂开。"
+]
+},
+{
+"id": "LumenMoth",
+"k": "lumen-moth",
+"ad": "Lumen Moth",
+"bolge": "candle-gardens",
+"tur": "",
+"soz": [
+"园丁养来在花间传递光的叶翼小飞蛾。",
+"如今它们只会夺走光。"
+],
+"zayif": [
+"它们会吸走你的 Glow，Glow 耗尽后就会咬你。",
+"击落吸饱的那只，光便会回到你身上。"
+]
+},
+{
+"id": "Thornwick",
+"k": "thornwick",
+"ad": "Thornwick",
+"bolge": "candle-gardens",
+"tur": "",
+"soz": [
+"园丁种下的蜡制玫瑰丛，长的不是刺而是灯芯。",
+"它曾经很美，直到学会把它们射出去。"
+],
+"zayif": [
+"在它附近使用 Flare 会让它燃烧枯萎。",
+"一段时间内它无法射击，受到的伤害更多。"
+]
+},
+{
+"id": "Pruner",
+"k": "pruner",
+"ad": "Pruner",
+"bolge": "candle-gardens",
+"tur": "",
+"soz": [
+"老园丁的雕像，被留下来看守树篱。",
+"它仍在修剪一切长得太近的东西，而你正在长大。"
+],
+"zayif": [
+"剪下之后，剪刀尖会插进土里。",
+"在它拔出之前，从任何方向都能攻击。"
+]
+},
+{
+"id": "WickmotherBoss",
+"k": "the-wickmother",
+"ad": "The Wickmother",
+"bolge": "candle-gardens",
+"tur": "bekci",
+"soz": [
+"她把自己扎根在花园里，让每一支蜡烛都从她身上长出。",
+"当王国不再分享光，她也不再放手。"
+],
+"zayif": [
+"当一条鞭臂插进地面时，从中间砍断。",
+"她的胸口会裂开，余烬之心暴露出来。"
+]
+},
+{
+"id": "Husher",
+"k": "husher",
+"ad": "Husher",
+"bolge": "unlit-archive",
+"tur": "",
+"soz": [
+"灯火熄灭之后，档案馆的天文学家仍在绘制星空。",
+"日食占据了面容的位置，黑暗也学会了牵引。"
+],
+"zayif": [
+"远离它画出的低处星星。",
+"逃离黑洞，跳过最后的光，趁它黯淡时出手。"
+]
+},
+{
+"id": "Bookwyrm",
+"k": "bookwyrm",
+"ad": "Bookwyrm",
+"bolge": "unlit-archive",
+"tur": "",
+"soz": [
+"两条从未有人读过的书页彼此缠绕，化作一条蛇。",
+"它钻进一本书，又从另一本里出来，没有书架关得住它。"
+],
+"zayif": [
+"打开的书会显示它的路线，低飞时跳过去。",
+"站在落下的文字之间，书夹住它尾巴时出手。"
+]
+},
+{
+"id": "Inkblot",
+"k": "inkblot",
+"ad": "Inkblot",
+"bolge": "unlit-archive",
+"tur": "",
+"soz": [
+"记录官的手第一次颤抖的那一夜，洒在折页上的墨。",
+"它给每个来客看不同的形状，而每个形状都饿着。"
+],
+"zayif": [
+"它升起时从翅膀下跑过，手指合拢和尖刺逼近时跳起。",
+"墨迹变干发白时出手。"
+]
+},
+{
+"id": "ArchivistBoss",
+"k": "the-archivist",
+"ad": "The Archivist",
+"bolge": "unlit-archive",
+"tur": "bekci",
+"soz": [
+"他记下每一团曾被点燃的火焰，再记下谁欠了谁。",
+"光熄灭之后他仍在写，却一个字也没读过。"
+],
+"zayif": [
+"他降下书写时便在你够得着的地方。",
+"那就是出手的时机，然后跳过他写下的那一行。"
+]
+},
+{
+"id": "Snuffer",
+"k": "snuffer",
+"ad": "Snuffer",
+"bolge": "wickless-deep",
+"tur": "",
+"soz": [
+"失去灯芯的人走入寒冷深处，学会了吸食别人的光。",
+"它依然饥饿。"
+],
+"zayif": [
+"它吸光时用 Flare 会让它撑破。",
+"钟落下前离开光圈，跳过每道光束，丝线松开时出手。"
+]
+},
+{
+"id": "Hoarfrost",
+"k": "hoarfrost",
+"ad": "Hoarfrost",
+"bolge": "wickless-deep",
+"tur": "",
+"soz": [
+"一团走进寒冷、再也没有回来的火焰。",
+"霜让它保持完整，如今它饮着路过者的温暖。"
+],
+"zayif": [
+"它会饮你的火焰，任何一击都能让它停下。",
+"挨过两下后它会飘到冰面另一端，当心脚下，跟上去。"
+]
+},
+{
+"id": "FirstCandleBoss",
+"k": "the-first-candle",
+"ad": "The First Candle",
+"bolge": "wickless-deep",
+"tur": "son",
+"soz": [
+"王国的第一支蜡烛，其他所有火焰都由它点燃。",
+"它从未熄灭，只是忘了自己为何燃烧。"
+],
+"zayif": [
+"当它胸前的封印裂开，余烬之心便会跳动。",
+"靠近心脏出手，身躯几乎感觉不到刀刃。"
+]
+}
+]

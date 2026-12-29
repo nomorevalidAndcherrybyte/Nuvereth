@@ -3,33 +3,37 @@ sidebar_position: 8
 title: "The Wickmother"
 description: "Die die Kerzengärten hegt. Der Hüter von The Candle Gardens."
 image: /img/og/the-wickmother.jpg
+hide_title: true
+hide_table_of_contents: true
+displayed_sidebar: null
+pagination_prev: null
+pagination_next: null
+mdx:
+  format: mdx
 ---
 
-# The Wickmother
+import {Bekci} from '@site/src/components/Gece';
+import defter from '@site/src/data/defter/de.json';
 
-> _Who Tends the Candle Gardens_ · Die die Kerzengärten hegt
+<Bekci
+  slug="the-wickmother"
+  unvan={"Die die Kerzengärten hegt"}
+  bilgiler={[["Raum", "The Wickmother's Bower"]]}
+  giris={"Das Gewaltige, das in den Candle Gardens hinter der Hecke schläft."}
+  saldirilar={[["Dochtpeitsche", "Sie hebt einen Arm, eine Glutlinie leuchtet darauf, dann knallt er wie eine Peitsche auf den Boden. Ein liegender Arm brennt: Spring darüber."], ["Knospenregen", "Ihre Krone leuchtet, und sie wirft Wachsknospen im Bogen. Sie hinterlassen kurz brennende Pfützen."], ["Heiße Wachsflut", "Erst rötet sich der Boden, dann breitet sich kochendes Wachs von ihren Wurzeln aus. Öffne die Kerzenblumen der Arena mit einem Flare oder einem Schlag und kletter auf ihre Blätter."]]}
+  veri={defter}>
 
-![The Wickmother](/img/bekci/bekci-the-wickmother.webp)
-
-| Eigenschaft | Info |
-| --- | --- |
-| **Region** | [The Candle Gardens](/bolgeler/candle-gardens) |
-| **Raum** | The Wickmother's Bower |
-| **Lebenspunkte** | 72 |
-
-Das Gewaltige, das in den Candle Gardens hinter der Hecke schläft.
-
-## Angriffe
-
-- **Dochtpeitsche:** Sie hebt einen Arm, eine Glutlinie leuchtet darauf, dann knallt er wie eine Peitsche auf den Boden. Ein liegender Arm brennt: Spring darüber.
-- **Knospenregen:** Ihre Krone leuchtet, und sie wirft Wachsknospen im Bogen. Sie hinterlassen kurz brennende Pfützen.
-- **Heiße Wachsflut:** Erst rötet sich der Boden, dann breitet sich kochendes Wachs von ihren Wurzeln aus. Öffne die Kerzenblumen der Arena mit einem Flare oder einem Schlag und kletter auf ihre Blätter.
+<div className="nv-iki">
+<div>
 
 ## Zweite Hälfte
 
 _Sobald seine Lebenspunkte halbiert sind_
 
-Sie reißt ihre Wurzeln aus und kriecht durch die Arena. Ihre Krone wächst, die Peitschen kommen paarweise, auf Distanz schleudert sie einen Arm nach dir und zieht dich heran, und die Fluten kommen häufiger.
+Sie löst sich von ihren Wurzeln, erhebt sich und schwebt durch die Arena. Ihre Krone wächst, die Peitschen kommen paarweise, auf Distanz schleudert sie einen Arm nach dir und zieht dich heran, und die Fluten kommen häufiger.
+
+</div>
+<div>
 
 ## Taktik
 
@@ -40,4 +44,7 @@ Sie reißt ihre Wurzeln aus und kriecht durch die Arena. Ihre Krone wächst, die
 
 [Wick Lash](/mekanikler/gucler#wick-lash).
 
-[← Alle Hüter](/dusmanlar/bekciler)
+</div>
+</div>
+
+</Bekci>

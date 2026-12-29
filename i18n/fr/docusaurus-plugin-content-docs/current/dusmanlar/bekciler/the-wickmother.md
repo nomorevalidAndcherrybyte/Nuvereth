@@ -3,33 +3,37 @@ sidebar_position: 8
 title: "The Wickmother"
 description: "Celle qui veille sur les jardins de bougies. Le gardien de The Candle Gardens."
 image: /img/og/the-wickmother.jpg
+hide_title: true
+hide_table_of_contents: true
+displayed_sidebar: null
+pagination_prev: null
+pagination_next: null
+mdx:
+  format: mdx
 ---
 
-# The Wickmother
+import {Bekci} from '@site/src/components/Gece';
+import defter from '@site/src/data/defter/fr.json';
 
-> _Who Tends the Candle Gardens_ · Celle qui veille sur les jardins de bougies
+<Bekci
+  slug="the-wickmother"
+  unvan={"Celle qui veille sur les jardins de bougies"}
+  bilgiler={[["Salle", "The Wickmother's Bower"]]}
+  giris={"La chose immense qui dort derrière la haie, dans The Candle Gardens."}
+  saldirilar={[["Fouet de mèche", "Elle lève un bras, une ligne de braise s'y allume, puis il claque au sol comme un fouet. Un bras couché au sol brûle : saute par-dessus."], ["Pluie de boutons", "Sa couronne s'illumine et elle lance des boutons de cire en arc. Ils laissent des flaques qui brûlent un instant."], ["Crue de cire chaude", "Le sol rougit d'abord, puis la cire bouillante se répand depuis ses racines. Ouvre les fleurs-bougies de l'arène avec un Flare ou un coup et grimpe sur leurs pétales."]]}
+  veri={defter}>
 
-![The Wickmother](/img/bekci/bekci-the-wickmother.webp)
-
-| Caractéristique | Infos |
-| --- | --- |
-| **Région** | [The Candle Gardens](/bolgeler/candle-gardens) |
-| **Salle** | The Wickmother's Bower |
-| **Points de vie** | 72 |
-
-La chose immense qui dort derrière la haie, dans The Candle Gardens.
-
-## Attaques
-
-- **Fouet de mèche:** Elle lève un bras, une ligne de braise s'y allume, puis il claque au sol comme un fouet. Un bras couché au sol brûle : saute par-dessus.
-- **Pluie de boutons:** Sa couronne s'illumine et elle lance des boutons de cire en arc. Ils laissent des flaques qui brûlent un instant.
-- **Crue de cire chaude:** Le sol rougit d'abord, puis la cire bouillante se répand depuis ses racines. Ouvre les fleurs-bougies de l'arène avec un Flare ou un coup et grimpe sur leurs pétales.
+<div className="nv-iki">
+<div>
 
 ## Seconde moitié
 
-_Une fois sa vie réduite de moitié _
+_Une fois sa vie réduite de moitié_
 
-Elle arrache ses racines et rampe dans l'arène. Sa couronne grandit, les fouets vont par deux, à distance elle projette un bras pour t'attirer à elle et les crues sont plus fréquentes.
+Elle se libère de ses racines, s'élève et flotte dans l'arène. Sa couronne grandit, les fouets vont par deux, à distance elle projette un bras pour t'attirer à elle et les crues sont plus fréquentes.
+
+</div>
+<div>
 
 ## Tactique
 
@@ -40,4 +44,7 @@ Elle arrache ses racines et rampe dans l'arène. Sa couronne grandit, les fouets
 
 [Wick Lash](/mekanikler/gucler#wick-lash).
 
-[← Tous les gardiens](/dusmanlar/bekciler)
+</div>
+</div>
+
+</Bekci>

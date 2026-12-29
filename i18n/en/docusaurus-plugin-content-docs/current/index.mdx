@@ -1,9 +1,9 @@
 ---
 slug: /
 sidebar_position: 1
-title: Home
-sidebar_label: Home
-description: The official Nuvereth wiki. Regions, keepers, powers, mechanics and guides.
+title: "Home"
+sidebar_label: "Home"
+description: "The official Nuvereth wiki. Regions, keepers, powers, mechanics and guides."
 sidebar_class_name: nv-cat nv-cat--ana
 hide_title: true
 hide_table_of_contents: true
@@ -12,39 +12,50 @@ pagination_prev: null
 pagination_next: null
 ---
 
-import {NvHero, NvStats, NvRegions} from '@site/src/components/NvHome';
+import {Bekciler, Kapilar, Krallik} from '@site/src/components/Gece';
 
-<NvHero />
+<Krallik
+  sozler={{
+    "drowned-nave": "The first hall of the drowned.",
+    "lanternrest": "The last lit streets.",
+    "tallow-market": "Where the wax is sold.",
+    "weeping-cistern": "Where the cathedral weeps.",
+    "silent-belfry": "Where the bells forgot their voice.",
+    "bellfounders-hall": "Where the bells were born.",
+    "candle-gardens": "Where the wax grows wild.",
+    "unlit-archive": "Where the light is forbidden.",
+    "wickless-deep": "Where the wicks burned out."
+  }}
+/>
 
-<NvStats />
+<Kapilar
+  kapilar={[
+    ["Beginner's Guide", "New to the game? Your first stop.", "/rehberler/baslangic-rehberi"],
+    ["Controls", "Keyboard and gamepad on one page.", "/oyun-hakkinda/kontroller"],
+    ["Bestiary", "Everyone who lives in the dark, and where they are weak.", "/dusmanlar/karanligin-sakinleri"],
+    ["Powers and spells", "What they do and where to find them.", "/mekanikler/gucler"],
+  ]}
+/>
 
-# Welcome to the Nuvereth Wiki
+<Bekciler
+  baslik
+  unvanlar={{
+    "the-chandler": "Keeper of the Drowned Candles",
+    "the-censer-trio": "Choir of the Drowned Smoke",
+    "the-lamplighter": "Keeper of the Last Light",
+    "the-waxwright": "Master of the Foundry",
+    "the-mourner": "She Who Weeps for the Drowned",
+    "the-bellwarden": "Keeper of the Silent Bells",
+    "the-bellfounder": "Who Cast the Silent Bells",
+    "the-wickmother": "Who Tends the Candle Gardens",
+    "the-archivist": "Keeper of the Unlit Stacks"
+  }}
+/>
+
+## What is Nuvereth?
 
 **Nuvereth** is a 2D action platformer set in a drowned kingdom. You are the **Wickling**, a small living candle. Every other light in the kingdom has gone out; only yours remains. Go down through nine drowned regions, keep your flame alive, and carry it to the **First Candle** at the bottom of the kingdom.
 
 Nuvereth is available on Windows, macOS, Linux and Steam Deck.
-
-## Where to start
-
-- New to the game? Start with the [Beginner's Guide](/rehberler/baslangic-rehberi).
-- Looking for a button? See [Controls](/oyun-hakkinda/kontroller).
-- Lost in a region? Check the maps under [Regions](/bolgeler).
-- Stuck on a keeper? They are all on the [Keepers](/dusmanlar/bekciler) page.
-
-<NvRegions />
-
-## Sections
-
-| Section | Contents |
-| --- | --- |
-| [About the Game](/oyun-hakkinda) | Story, getting started, controls, settings, accessibility, custom rooms |
-| [Mechanics](/mekanikler) | Wax and Glow, combat, spells, powers, Altars and the Cinder, exploration |
-| [Regions](/bolgeler) | The kingdom's nine regions, 81 rooms and their maps |
-| [Enemies](/dusmanlar) | The keepers and the other denizens of the dark |
-| [Items](/esyalar) | Collectibles and Wax Seals |
-| [Characters](/karakterler) | The Wickling and the other characters in the kingdom |
-| [Guides](/rehberler) | A beginner's guide and a Lamplighter's advice |
-
-## Contribute to the wiki
 
 Spotted a mistake, or have something to add? Use the **"Edit this page"** link at the bottom of any page to suggest a change. See [How to Contribute](/katki/wikiye-katki) for details.

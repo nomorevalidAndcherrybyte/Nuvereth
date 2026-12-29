@@ -3,32 +3,36 @@ sidebar_position: 7
 title: "The Bellfounder"
 description: "Colui che fuse le campane silenti. Il custode di Bellfounder's Hall."
 image: /img/og/the-bellfounder.jpg
+hide_title: true
+hide_table_of_contents: true
+displayed_sidebar: null
+pagination_prev: null
+pagination_next: null
+mdx:
+  format: mdx
 ---
 
-# The Bellfounder
+import {Bekci} from '@site/src/components/Gece';
+import defter from '@site/src/data/defter/it.json';
 
-> _Who Cast the Silent Bells_ · Colui che fuse le campane silenti
+<Bekci
+  slug="the-bellfounder"
+  unvan={"Colui che fuse le campane silenti"}
+  bilgiler={[["Stanza", "The Founder's Heart"], ["Corazzato", "Sì, non vacilla quando viene colpito"]]}
+  saldirilar={[["Colpo di martello", "Abbatte il martello e lingue di fuoco corrono lungo il pavimento da entrambi i lati. Saltale."], ["Colpo di mestolo", "Se sei vicino, versa un arco di bronzo davanti a sé; restano pozze che bruciano per qualche secondo."], ["Attizzata", "Ogni tanto va alla forgia al centro e diventa rosso brace. Rovente è veloce e la tua lama fa metà danno."]]}
+  veri={defter}>
 
-![The Bellfounder](/img/bekci/bekci-the-bellfounder.webp)
-
-| Caratteristica | Info |
-| --- | --- |
-| **Regione** | [Bellfounder's Hall](/bolgeler/bellfounders-hall) |
-| **Stanza** | The Founder's Heart |
-| **Punti vita** | 64 |
-| **Corazzato** | Sì, non vacilla quando viene colpito |
-
-## Attacchi
-
-- **Colpo di martello:** Abbatte il martello e lingue di fuoco corrono lungo il pavimento da entrambi i lati. Saltale.
-- **Colpo di mestolo:** Se sei vicino, versa un arco di bronzo davanti a sé; restano pozze che bruciano per qualche secondo.
-- **Attizzata:** Ogni tanto va alla forgia al centro e diventa rosso brace. Rovente è veloce e la tua lama fa metà danno.
+<div className="nv-iki">
+<div>
 
 ## Seconda metà
 
 _Quando i suoi punti vita sono dimezzati_
 
 Al colpo di martello segue una seconda onda. Il pavimento si allaga prima da un lato poi dall'altro, e i crogioli sul soffitto si rovesciano su di te.
+
+</div>
+<div>
 
 ## Tattica
 
@@ -40,4 +44,7 @@ Al colpo di martello segue una seconda onda. Il pavimento si allaga prima da un 
 
 Il Founder's Mark (la chiave della regione successiva) e il sigillo [Annealed Heart](/esyalar/wax-sealler).
 
-[← Tutti i custodi](/dusmanlar/bekciler)
+</div>
+</div>
+
+</Bekci>

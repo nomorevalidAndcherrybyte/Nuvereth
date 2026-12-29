@@ -8,8 +8,11 @@
   "item.label.Mekanikler": {
     "message": "Spielmechanik"
   },
-  "item.label.Düşmanlar": {
-    "message": "Gegner"
+  "item.label.Bekçiler": {
+    "message": "Hüter"
+  },
+  "item.label.Canavarlar": {
+    "message": "Bestiarium"
   },
   "item.label.Rehberler": {
     "message": "Ratgeber"

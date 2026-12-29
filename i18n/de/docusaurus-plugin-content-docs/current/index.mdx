@@ -1,9 +1,9 @@
 ---
 slug: /
 sidebar_position: 1
-title: Startseite
-sidebar_label: Startseite
-description: Das offizielle Nuvereth-Wiki. Regionen, Hüter, Kräfte, Spielmechanik und Ratgeber.
+title: "Startseite"
+sidebar_label: "Startseite"
+description: "Das offizielle Nuvereth-Wiki. Regionen, Hüter, Kräfte, Spielmechanik und Ratgeber."
 sidebar_class_name: nv-cat nv-cat--ana
 hide_title: true
 hide_table_of_contents: true
@@ -12,39 +12,50 @@ pagination_prev: null
 pagination_next: null
 ---
 
-import {NvHero, NvStats, NvRegions} from '@site/src/components/NvHome';
+import {Bekciler, Kapilar, Krallik} from '@site/src/components/Gece';
 
-<NvHero />
+<Krallik
+  sozler={{
+    "drowned-nave": "Die erste Halle der Ertrunkenen.",
+    "lanternrest": "Die letzten beleuchteten Straßen.",
+    "tallow-market": "Wo das Wachs verkauft wurde.",
+    "weeping-cistern": "Wo die Kathedrale weint.",
+    "silent-belfry": "Wo die Glocken ihre Stimme vergaßen.",
+    "bellfounders-hall": "Wo die Glocken geboren wurden.",
+    "candle-gardens": "Wo das Wachs wild wächst.",
+    "unlit-archive": "Wo das Licht verboten ist.",
+    "wickless-deep": "Wo die Dochte verbrannten."
+  }}
+/>
 
-<NvStats />
+<Kapilar
+  kapilar={[
+    ["Einsteigerratgeber", "Neu im Spiel? Hier fängst du an.", "/rehberler/baslangic-rehberi"],
+    ["Steuerung", "Tastatur und Controller auf einer Seite.", "/oyun-hakkinda/kontroller"],
+    ["Bestiarium", "Alle, die im Dunkeln leben, und ihre Schwächen.", "/dusmanlar/karanligin-sakinleri"],
+    ["Kräfte und Zauber", "Was sie bewirken und wo du sie findest.", "/mekanikler/gucler"],
+  ]}
+/>
 
-# Willkommen im Nuvereth-Wiki
+<Bekciler
+  baslik
+  unvanlar={{
+    "the-chandler": "Hüter der ertrunkenen Kerzen",
+    "the-censer-trio": "Chor des ertrunkenen Rauchs",
+    "the-lamplighter": "Hüter des letzten Lichts",
+    "the-waxwright": "Meister der Gießerei",
+    "the-mourner": "Die um die Ertrunkenen weint",
+    "the-bellwarden": "Hüter der stummen Glocken",
+    "the-bellfounder": "Der die stummen Glocken goss",
+    "the-wickmother": "Die die Kerzengärten hegt",
+    "the-archivist": "Hüter der lichtlosen Regale"
+  }}
+/>
+
+## Was ist Nuvereth?
 
 **Nuvereth** ist ein 2D-Action-Platformer in einem ertrunkenen Königreich. Du bist der **Wickling**, eine kleine lebendige Kerze. Alle anderen Lichter im Königreich sind erloschen; nur deines brennt noch. Steig durch neun versunkene Regionen hinab, halte deine Flamme am Leben und trage sie zur **Ersten Kerze** am Grund des Königreichs.
 
 Nuvereth ist für Windows, macOS, Linux und Steam Deck erhältlich.
-
-## Wo anfangen?
-
-- Neu im Spiel? Beginne mit dem [Einsteigerratgeber](/rehberler/baslangic-rehberi).
-- Suchst du eine Taste? Sieh unter [Steuerung](/oyun-hakkinda/kontroller) nach.
-- In einer Region verirrt? Wirf einen Blick auf die Karten unter [Regionen](/bolgeler).
-- Hängst du bei einem Hüter fest? Alle stehen auf der Seite [Die Hüter](/dusmanlar/bekciler).
-
-<NvRegions />
-
-## Bereiche
-
-| Bereich | Inhalt |
-| --- | --- |
-| [Über das Spiel](/oyun-hakkinda) | Geschichte, erste Schritte, Steuerung, Einstellungen, Barrierefreiheit, eigene Räume |
-| [Spielmechanik](/mekanikler) | Wachs und Glow, Kampf, Zauber, Kräfte, Altäre und der Cinder, Erkundung |
-| [Regionen](/bolgeler) | Die neun Regionen des Königreichs, 81 Räume und ihre Karten |
-| [Gegner](/dusmanlar) | Die Hüter und die anderen Bewohner der Dunkelheit |
-| [Gegenstände](/esyalar) | Sammelobjekte und Wax Seals |
-| [Figuren](/karakterler) | Der Wickling und die anderen Figuren im Königreich |
-| [Ratgeber](/rehberler) | Ein Einsteigerratgeber und der Rat eines Laternenanzünders |
-
-## Mach mit
 
 Einen Fehler entdeckt oder etwas zu ergänzen? Über den Link **„Diese Seite bearbeiten“** unten auf jeder Seite kannst du eine Änderung vorschlagen. Mehr dazu unter [So kannst du mitmachen](/katki/wikiye-katki).

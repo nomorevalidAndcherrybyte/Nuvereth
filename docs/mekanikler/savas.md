@@ -26,6 +26,8 @@ Bir düşmana ya da diken yatağına aşağı doğru vurmak seni tekrar havaya s
 
 Aşağıdaki neredeyse her şey hareket etmeden önce seni uyarır: gözler parlar, kollar kalkar, bir çan devrilir, su köpürmeye başlar. Uyarıyı öğrenirsen nadiren darbe alırsın.
 
+Uzun hazırlıkla gelen ağır vuruşlar 1 yerine **2 Wax** götürür. Uyarısı ne kadar uzunsa bedeli o kadar ağırdır.
+
 Bir darbe aldıktan sonra kısa bir süre dokunulmaz olursun. Bu anı uzaklaşmak için kullan.
 
 ## Tehlikeler
@@ -35,7 +37,7 @@ Bir darbe aldıktan sonra kısa bir süre dokunulmaz olursun. Bu anı uzaklaşma
 | Dikenler | 1 Wax |
 | Kara su | 1 Wax |
 | Ateş | 1 Wax |
-| Erimiş metal | 1 Wax |
+| Erimiş bronz | 2 Wax ([Annealed Heart](/esyalar/wax-sealler) takılıyken 1) |
 
 Hayatta kalırsan üzerinde durduğun son güvenli zemine geri konursun.
 

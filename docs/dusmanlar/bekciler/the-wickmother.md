@@ -3,33 +3,37 @@ sidebar_position: 8
 title: "The Wickmother"
 description: "Mum Bahçelerine Bakan. The Candle Gardens bölgesinin bekçisi."
 image: /img/og/the-wickmother.jpg
+hide_title: true
+hide_table_of_contents: true
+displayed_sidebar: null
+pagination_prev: null
+pagination_next: null
+mdx:
+  format: mdx
 ---
 
-# The Wickmother
+import {Bekci} from '@site/src/components/Gece';
+import defter from '@site/src/data/defter/tr.json';
 
-> _Who Tends the Candle Gardens_ · Mum Bahçelerine Bakan
+<Bekci
+  slug="the-wickmother"
+  unvan={"Mum Bahçelerine Bakan"}
+  bilgiler={[["Oda", "The Wickmother's Bower"]]}
+  giris={"Candle Gardens'ta çitin ötesinde uyuyan devasa şey."}
+  saldirilar={[["Fitil kırbacı", "Kolunu kaldırır, üstünde kor bir çizgi yanar, sonra kamçı gibi zemine şaklar. Yere yatan kol yakar: üstünden atla."], ["Tomurcuk yağmuru", "Tacı parlar; yay çizerek düşen balmumu tomurcukları fırlatır. Düştükleri yerde kısa süre yanan birikintiler kalır."], ["Sıcak balmumu seli", "Zemin önce kızarır, sonra köklerinden kaynar balmumu yayılır. Arenadaki mum çiçeklerini Flare ya da vuruşla açıp yapraklarına çık."]]}
+  veri={defter}>
 
-![The Wickmother](/img/bekci/bekci-the-wickmother.webp)
-
-| Özellik | Bilgi |
-| --- | --- |
-| **Bölge** | [The Candle Gardens](/bolgeler/candle-gardens) |
-| **Oda** | The Wickmother's Bower |
-| **Can** | 72 |
-
-Candle Gardens'ta çitin ötesinde uyuyan devasa şey.
-
-## Saldırılar
-
-- **Fitil kırbacı:** Kolunu kaldırır, üstünde kor bir çizgi yanar, sonra kamçı gibi zemine şaklar. Yere yatan kol yakar: üstünden atla.
-- **Tomurcuk yağmuru:** Tacı parlar; yay çizerek düşen balmumu tomurcukları fırlatır. Düştükleri yerde kısa süre yanan birikintiler kalır.
-- **Sıcak balmumu seli:** Zemin önce kızarır, sonra köklerinden kaynar balmumu yayılır. Arenadaki mum çiçeklerini Flare ya da vuruşla açıp yapraklarına çık.
+<div className="nv-iki">
+<div>
 
 ## İkinci yarı
 
 _Canı yarıya inince_
 
-Köklerini söküp ayağa kalkar ve arenada sürünür. Tacı büyür, kırbaçları çift gelir, uzaktaysan bir kolunu fırlatıp seni kendine çeker ve seller sıklaşır.
+Köklerinden kurtulup yükselir ve arenada süzülür. Tacı büyür, kırbaçları çift gelir, uzaktaysan bir kolunu fırlatıp seni kendine çeker ve seller sıklaşır.
+
+</div>
+<div>
 
 ## Taktik
 
@@ -40,4 +44,7 @@ Köklerini söküp ayağa kalkar ve arenada sürünür. Tacı büyür, kırbaçl
 
 [Wick Lash](/mekanikler/gucler#wick-lash).
 
-[← Tüm bekçiler](/dusmanlar/bekciler)
+</div>
+</div>
+
+</Bekci>

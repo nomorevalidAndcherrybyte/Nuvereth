@@ -1,9 +1,9 @@
 ---
 slug: /
 sidebar_position: 1
-title: Home
-sidebar_label: Home
-description: La wiki ufficiale di Nuvereth. Regioni, custodi, poteri, meccaniche e guide.
+title: "Home"
+sidebar_label: "Home"
+description: "La wiki ufficiale di Nuvereth. Regioni, custodi, poteri, meccaniche e guide."
 sidebar_class_name: nv-cat nv-cat--ana
 hide_title: true
 hide_table_of_contents: true
@@ -12,39 +12,50 @@ pagination_prev: null
 pagination_next: null
 ---
 
-import {NvHero, NvStats, NvRegions} from '@site/src/components/NvHome';
+import {Bekciler, Kapilar, Krallik} from '@site/src/components/Gece';
 
-<NvHero />
+<Krallik
+  sozler={{
+    "drowned-nave": "La prima sala degli annegati.",
+    "lanternrest": "Le ultime strade illuminate.",
+    "tallow-market": "Dove si vendeva la cera.",
+    "weeping-cistern": "Dove piange la cattedrale.",
+    "silent-belfry": "Dove le campane dimenticarono la voce.",
+    "bellfounders-hall": "Dove nacquero le campane.",
+    "candle-gardens": "Dove la cera cresce selvatica.",
+    "unlit-archive": "Dove la luce è proibita.",
+    "wickless-deep": "Dove gli stoppini si consumarono."
+  }}
+/>
 
-<NvStats />
+<Kapilar
+  kapilar={[
+    ["Guida per iniziare", "Sei alle prime armi? La tua prima tappa.", "/rehberler/baslangic-rehberi"],
+    ["Comandi", "Tastiera e controller in una sola pagina.", "/oyun-hakkinda/kontroller"],
+    ["Bestiario", "Tutti quelli che vivono nel buio e i loro punti deboli.", "/dusmanlar/karanligin-sakinleri"],
+    ["Poteri e incantesimi", "A cosa servono e dove trovarli.", "/mekanikler/gucler"],
+  ]}
+/>
 
-# Benvenuto nella wiki di Nuvereth
+<Bekciler
+  baslik
+  unvanlar={{
+    "the-chandler": "Custode delle Candele Sommerse",
+    "the-censer-trio": "Coro del Fumo Sommerso",
+    "the-lamplighter": "Custode dell'Ultima Luce",
+    "the-waxwright": "Maestro della Fonderia",
+    "the-mourner": "Colei che piange gli annegati",
+    "the-bellwarden": "Custode delle campane silenti",
+    "the-bellfounder": "Colui che fuse le campane silenti",
+    "the-wickmother": "Colei che cura i giardini di candele",
+    "the-archivist": "Custode degli scaffali senza luce"
+  }}
+/>
+
+## Che cos'è Nuvereth?
 
 **Nuvereth** è un platform d'azione in 2D ambientato in un regno sommerso. Sei il **Wickling**, una piccola candela vivente. Tutte le altre luci del regno si sono spente; resta solo la tua. Scendi attraverso nove regioni sommerse, tieni viva la tua fiamma e portala fino alla **Prima Candela**, in fondo al regno.
 
 Nuvereth è disponibile per Windows, macOS, Linux e Steam Deck.
-
-## Da dove cominciare
-
-- Sei alle prime armi? Comincia dalla [Guida per iniziare](/rehberler/baslangic-rehberi).
-- Cerchi un tasto? Consulta i [Comandi](/oyun-hakkinda/kontroller).
-- Ti sei perso in una regione? Guarda le mappe in [Regioni](/bolgeler).
-- Bloccato con un custode? Li trovi tutti nella pagina [I Custodi](/dusmanlar/bekciler).
-
-<NvRegions />
-
-## Sezioni
-
-| Sezione | Contenuto |
-| --- | --- |
-| [Il gioco](/oyun-hakkinda) | Storia, primi passi, comandi, impostazioni, accessibilità, stanze personalizzate |
-| [Meccaniche](/mekanikler) | Cera e Glow, combattimento, incantesimi, poteri, Altar e Cinder, esplorazione |
-| [Regioni](/bolgeler) | Le nove regioni del regno, le sue 81 stanze e le mappe |
-| [Nemici](/dusmanlar) | I custodi e gli altri abitanti del buio |
-| [Oggetti](/esyalar) | Oggetti da raccogliere e Wax Seal |
-| [Personaggi](/karakterler) | Il Wickling e gli altri personaggi del regno |
-| [Guide](/rehberler) | Una guida per iniziare e i consigli di un lampionaio |
-
-## Contribuisci alla wiki
 
 Hai notato un errore o vuoi aggiungere qualcosa? Usa il link **«Modifica questa pagina»** in fondo a ogni pagina per proporre una modifica. Tutti i dettagli in [Come contribuire](/katki/wikiye-katki).

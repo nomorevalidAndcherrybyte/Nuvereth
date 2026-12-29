@@ -26,6 +26,8 @@ Ein Schlag nach unten auf einen Gegner oder ein Stachelbett lässt dich wieder i
 
 Fast alles hier unten warnt dich, bevor es sich bewegt. Augen leuchten auf, Arme heben sich, eine Glocke kippt, Wasser beginnt zu brodeln. Lerne die Warnung, und du wirst selten getroffen.
 
+Schwere Schläge, also die mit langem Ausholen, kosten **2 Wachs** statt 1. Je länger die Warnung, desto höher der Preis.
+
 Nach einem Treffer bist du kurz unverwundbar; nutze das, um Abstand zu gewinnen.
 
 ## Gefahren
@@ -35,7 +37,7 @@ Nach einem Treffer bist du kurz unverwundbar; nutze das, um Abstand zu gewinnen.
 | Stacheln | 1 Wachs |
 | Schwarzes Wasser | 1 Wachs |
 | Feuer | 1 Wachs |
-| Geschmolzenes Metall | 1 Wachs |
+| Geschmolzene Bronze | 2 Wachs (1 mit [Annealed Heart](/esyalar/wax-sealler)) |
 
 Überlebst du, wirst du auf den letzten sicheren Boden zurückgesetzt, auf dem du standest.
 

@@ -3,32 +3,36 @@ sidebar_position: 5
 title: "The Mourner"
 description: "Batıklar İçin Ağlayan. The Weeping Cistern bölgesinin bekçisi."
 image: /img/og/the-mourner.jpg
+hide_title: true
+hide_table_of_contents: true
+displayed_sidebar: null
+pagination_prev: null
+pagination_next: null
+mdx:
+  format: mdx
 ---
 
-# The Mourner
+import {Bekci} from '@site/src/components/Gece';
+import defter from '@site/src/data/defter/tr.json';
 
-> _She Who Weeps for the Drowned_ · Batıklar İçin Ağlayan
+<Bekci
+  slug="the-mourner"
+  unvan={"Batıklar İçin Ağlayan"}
+  bilgiler={[["Oda", "The Weeping Apse"], ["Zırhlı", "Evet, vurulunca sendelemez"]]}
+  saldirilar={[["Gözyaşı yağmuru", "Kollarını kaldırır, oda kararır ve tavandan gözyaşları yağar. Yağmurun içinde bir boşluk kalır: oraya geç."], ["Yas dalgası", "Ellerini önündeki suya vurur; iki yana zeminde dalga yuvarlanır. Üstünden atla."], ["Peçe savuruşu", "Yakındaysan kolunu arkaya çekip önünü süpürür. Alçaktan çekerse alçak süpürür: zıpla."]]}
+  veri={defter}>
 
-![The Mourner](/img/bekci/bekci-the-mourner.webp)
-
-| Özellik | Bilgi |
-| --- | --- |
-| **Bölge** | [The Weeping Cistern](/bolgeler/weeping-cistern) |
-| **Oda** | The Weeping Apse |
-| **Can** | 52 |
-| **Zırhlı** | Evet, vurulunca sendelemez |
-
-## Saldırılar
-
-- **Gözyaşı yağmuru:** Kollarını kaldırır, oda kararır ve tavandan gözyaşları yağar. Yağmurun içinde bir boşluk kalır: oraya geç.
-- **Yas dalgası:** Ellerini önündeki suya vurur; iki yana zeminde dalga yuvarlanır. Üstünden atla.
-- **Peçe savuruşu:** Yakındaysan kolunu arkaya çekip önünü süpürür. Alçaktan çekerse alçak süpürür: zıpla.
+<div className="nv-iki">
+<div>
 
 ## İkinci yarı
 
 _Canı yarıya inince_
 
 Daha hızlıdır. Boşluk kayarak ikinci bir yağmur gelir ve peçeyi bazen yüksekten savurur (o zaman yerde kal). Bir kez iki Weeper çağırır.
+
+</div>
+<div>
 
 ## Taktik
 
@@ -39,4 +43,7 @@ Daha hızlıdır. Boşluk kayarak ikinci bir yağmur gelir ve peçeyi bazen yük
 
 Apsiste [Cinder Rain](/mekanikler/buyuler#cinder-rain) sunağı belirir.
 
-[← Tüm bekçiler](/dusmanlar/bekciler)
+</div>
+</div>
+
+</Bekci>

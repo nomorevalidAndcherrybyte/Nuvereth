@@ -1,9 +1,9 @@
 ---
 slug: /
 sidebar_position: 1
-title: Inicio
-sidebar_label: Inicio
-description: La wiki oficial de Nuvereth. Regiones, guardianes, poderes, mecánicas y guías.
+title: "Inicio"
+sidebar_label: "Inicio"
+description: "La wiki oficial de Nuvereth. Regiones, guardianes, poderes, mecánicas y guías."
 sidebar_class_name: nv-cat nv-cat--ana
 hide_title: true
 hide_table_of_contents: true
@@ -12,39 +12,50 @@ pagination_prev: null
 pagination_next: null
 ---
 
-import {NvHero, NvStats, NvRegions} from '@site/src/components/NvHome';
+import {Bekciler, Kapilar, Krallik} from '@site/src/components/Gece';
 
-<NvHero />
+<Krallik
+  sozler={{
+    "drowned-nave": "La primera sala de los ahogados.",
+    "lanternrest": "Las últimas calles iluminadas.",
+    "tallow-market": "Donde se vendía la cera.",
+    "weeping-cistern": "Donde llora la catedral.",
+    "silent-belfry": "Donde las campanas olvidaron su voz.",
+    "bellfounders-hall": "Donde nacieron las campanas.",
+    "candle-gardens": "Donde la cera crece salvaje.",
+    "unlit-archive": "Donde la luz está prohibida.",
+    "wickless-deep": "Donde se consumieron las mechas."
+  }}
+/>
 
-<NvStats />
+<Kapilar
+  kapilar={[
+    ["Guía para empezar", "¿Acabas de empezar? Tu primera parada.", "/rehberler/baslangic-rehberi"],
+    ["Controles", "Teclado y mando en una sola página.", "/oyun-hakkinda/kontroller"],
+    ["Bestiario", "Todos los que viven en la oscuridad y sus puntos débiles.", "/dusmanlar/karanligin-sakinleri"],
+    ["Poderes y hechizos", "Para qué sirven y dónde encontrarlos.", "/mekanikler/gucler"],
+  ]}
+/>
 
-# Bienvenido a la wiki de Nuvereth
+<Bekciler
+  baslik
+  unvanlar={{
+    "the-chandler": "Guardián de las Velas Ahogadas",
+    "the-censer-trio": "Coro del Humo Ahogado",
+    "the-lamplighter": "Guardián de la Última Luz",
+    "the-waxwright": "Maestro de la Fundición",
+    "the-mourner": "La que llora por los ahogados",
+    "the-bellwarden": "Guardián de las campanas silenciosas",
+    "the-bellfounder": "Quien fundió las campanas silenciosas",
+    "the-wickmother": "Quien cuida los jardines de velas",
+    "the-archivist": "Guardián de los estantes sin luz"
+  }}
+/>
+
+## ¿Qué es Nuvereth?
 
 **Nuvereth** es un juego de acción y plataformas en 2D ambientado en un reino ahogado. Eres el **Wickling**, una pequeña vela viva. Todas las demás luces del reino se han apagado; solo queda la tuya. Desciende por nueve regiones sumergidas, mantén viva tu llama y llévala hasta la **Primera Vela**, en el fondo del reino.
 
 Nuvereth está disponible para Windows, macOS, Linux y Steam Deck.
-
-## Por dónde empezar
-
-- ¿Acabas de empezar? Lee la [Guía para empezar](/rehberler/baslangic-rehberi).
-- ¿Buscas un botón? Consulta los [Controles](/oyun-hakkinda/kontroller).
-- ¿Te has perdido en una región? Mira los mapas en [Regiones](/bolgeler).
-- ¿Atascado con un guardián? Están todos en [Los Guardianes](/dusmanlar/bekciler).
-
-<NvRegions />
-
-## Secciones
-
-| Sección | Contenido |
-| --- | --- |
-| [Sobre el juego](/oyun-hakkinda) | Historia, primeros pasos, controles, ajustes, accesibilidad, salas personalizadas |
-| [Mecánicas](/mekanikler) | Cera y Glow, combate, hechizos, poderes, Altars y el Cinder, exploración |
-| [Regiones](/bolgeler) | Las nueve regiones del reino, sus 81 salas y sus mapas |
-| [Enemigos](/dusmanlar) | Los guardianes y los demás moradores de la oscuridad |
-| [Objetos](/esyalar) | Coleccionables y Wax Seals |
-| [Personajes](/karakterler) | El Wickling y los demás personajes del reino |
-| [Guías](/rehberler) | Una guía para empezar y los consejos de un farolero |
-
-## Colabora con la wiki
 
 ¿Has visto un error o quieres añadir algo? Usa el enlace **«Editar esta página»** al pie de cualquier página para proponer un cambio. Más detalles en [Cómo colaborar](/katki/wikiye-katki).
